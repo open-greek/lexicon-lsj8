@@ -832997,6 +832997,170 @@
      "text": "ῖ"
     }
    }
+  },
+  {
+   "id": "lsj8-1901-c20319",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 78,
+    "col": "b",
+    "line": 15,
+    "offset": 0
+   },
+   "original": {
+    "text": "ἄ"
+   },
+   "correction": {
+    "text": "ἅ"
+   },
+   "summary": "Headword misread by the OCR, read on the scans: ἄμμα for ἅμμα.",
+   "scan": {
+    "vol": null,
+    "page": 78,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 100
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 78,
+     "col": "b",
+     "line": 15,
+     "offset": 0
+    },
+    "original": {
+     "text": "ἅ"
+    },
+    "correction": {
+     "text": "ἄ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c20320",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 684,
+    "col": "a",
+    "line": 46,
+    "offset": 2
+   },
+   "original": {
+    "text": "σ"
+   },
+   "correction": {
+    "text": "ε"
+   },
+   "summary": "Headword misread by the OCR, read on the scans: θυσία for θυεία.",
+   "scan": {
+    "vol": null,
+    "page": 684,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 706
+   },
+   "date": "2026-11-28",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 684,
+     "col": "a",
+     "line": 46,
+     "offset": 2
+    },
+    "original": {
+     "text": "ε"
+    },
+    "correction": {
+     "text": "σ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c20321",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 684,
+    "col": "a",
+    "line": 50,
+    "offset": 2
+   },
+   "original": {
+    "text": "σ"
+   },
+   "correction": {
+    "text": "ε"
+   },
+   "summary": "Headword misread by the OCR, read on the scans: θυσίδιον for θυείδιον.",
+   "scan": {
+    "vol": null,
+    "page": 684,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 706
+   },
+   "date": "2026-11-28",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 684,
+     "col": "a",
+     "line": 50,
+     "offset": 2
+    },
+    "original": {
+     "text": "ε"
+    },
+    "correction": {
+     "text": "σ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c20322",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 700,
+    "col": "b",
+    "line": 76,
+    "offset": 0
+   },
+   "original": {
+    "text": "ἱ"
+   },
+   "correction": {
+    "text": "ἴ"
+   },
+   "summary": "Headword misread by the OCR, read on the scans: ἱκταρ for ἴκταρ.",
+   "scan": {
+    "vol": null,
+    "page": 700,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 722
+   },
+   "date": "2026-11-28",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 700,
+     "col": "b",
+     "line": 76,
+     "offset": 0
+    },
+    "original": {
+     "text": "ἴ"
+    },
+    "correction": {
+     "text": "ἱ"
+    }
+   }
   }
  ]
 }

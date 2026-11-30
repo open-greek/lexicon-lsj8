@@ -1,6 +1,6 @@
 # Lexicon entry format (open-greek-lexica 0.3.0)
 
-> This copy of the format comes with release `lsj8-2026-11-27` of
+> This copy of the format comes with release `lsj8-2026-11-30` of
 > `lsj8-1901`. The programs it names under `scripts/` build the lexica and
 > are not part of this repository, and neither is `lookup/`, the lemma
 > lookup. The JSON Schemas are in `schema/` and the test vectors in
@@ -633,7 +633,14 @@ the corpus means the word a pointer names but the rule puts another
 homograph first, since it follows a pointer only when every entry is one
 (εἰλέω, to roll up, under εἶλω; οὐρία, the fair wind, under οὔριος), or the
 word margin names none of a word's homographs (πόμα, the drink πῶμα, not
-the lid). LSJ8's ἔσκε is pinned to εἰμί, which its note prints εἶμί. LSJ8's
+the lid). LSJ8's θυία, the later spelling of θυεία, the mortar, is pinned to
+that entry; κλῆθρον and Κώϊος to the entries they reached before a head
+among those entries was read on the scans, and Κῶος to the Coan and the caves,
+which it reached that way, with κῶας, the fleece, between them; and ἴσμα,
+which reached ἵσμα that way, to ᾆσμα and ἵσμα, the two words 10 of its 21
+tokens are. Cunliffe's ἅψις is pinned
+absent: with the head ἀψίς read, the letters would send it to the mesh of a
+net, but its tokens are mostly ἅψις, touch. LSJ8's
 εὀ is pinned to the reflexive οὗ, whose word its note prints without marks.
 
 `lemmas.json` records the rule as `entry_order`: `rule`, `lead_margin`,

@@ -1,11 +1,12 @@
 # Lexicon entry format (open-greek-lexica 0.3.0)
 
-> This copy of the format comes with release `lsj8-2026-11-30` of
+> This copy of the format comes with release `lsj8-2026-12-02` of
 > `lsj8-1901`. The programs it names under `scripts/` build the lexica and
 > are not part of this repository, and neither is `lookup/`, the lemma
 > lookup. The JSON Schemas are in `schema/` and the test vectors in
-> `vectors/`. `corrections.json` here leaves out the `evidence` of each
-> record; `schema/lexicon-public-corrections.schema.json` describes it.
+> `vectors/`. `corrections.json` here, with any parts it names under
+> `parts`, leaves out the `evidence` of each record;
+> `schema/lexicon-public-corrections.schema.json` describes it.
 
 One format for every public-domain lexicon in the lexica dataset: Cunliffe's
 *Lexicon of the Homeric Dialect* first, then LSJ (8th edition), Greenfield's
@@ -33,7 +34,7 @@ Each lexicon is one directory named by its id (`cunliffe-1924`):
 | `manifest.json` | title, edition, licence, attribution, pinned sources, scans, counts, and every file with its size and SHA-256 |
 | `entries/0001.jsonl`, ... | entries in printed order, one JSON object per line, 500 per file |
 | `keys.json` | lookup key -> entry ids, for headword search |
-| `corrections.json` | the reversible corrections applied to the source |
+| `corrections.json` | the reversible corrections applied to the source (and `corrections-2.json`, ... where they are kept in parts) |
 | `pages.json` | one row per printed page and column: its scan image, access and the entries on it |
 | `aliases.json` | retired ids -> the ids that replace them |
 | `reverse/<work>.json` | corpus locus -> ids of the entries that cite it |
@@ -257,14 +258,29 @@ no mark in any entry, or a mark other than a removal's covers no text.
 
 `corrections.json` lists the changes made to the source before conversion,
 in the order applied. Every record has `id` (the lexicon id, `-c` and a
-number of four or more digits, as `cunliffe-1924-c0019`), `kind`, `error_in` (`print`
+number of four or more digits, as `cunliffe-1924-c0019`; the numbers run
+1, 2, 3, ... in that order without a gap, and a released record is never
+removed or renumbered: a change undone is a new record), `kind`, `error_in` (`print`
 or `encoding`), `target`, `original`, `correction`, `summary` (one line for
 readers), `evidence`, `scan` (where the evidence can be seen), `date` and
 `inverse`, which is the same change with `original` and `correction`
 exchanged. The build fails when a record no longer matches its original,
 and the tests apply all records and their inverses to the pinned source and
 check that serializing the reverted tree gives the same XML as the pinned
-source. Kinds:
+source. A lexicon's configuration may keep its records in parts, since
+GitHub refuses a file over 100 MB: its `corrections.json` names the others
+under `parts` (`corrections-2.json`, `corrections-3.json`, ... in that
+order, beside it), each a corrections document of the same lexicon without
+`parts`, and the ids run upward across them in the order the records apply. A build reads the parts as one
+sequence and writes one `corrections.json` without `parts`, so a lexicon
+directory always has the records in one file. The LSJ8 build reads parts
+and refuses ids out of order across them; the Cunliffe build reads one
+file and refuses parts. A lexicon's public dataset repository keeps its
+`corrections.json` in parts in the same way wherever one file would be
+over 40 MiB (GitHub warns about a file over 50 MiB): each file takes as
+many records, in order, as fit in 40 MiB less 8 KiB kept for the fields
+before them, the first file's `description` says so, and the manifest
+lists the further parts, in order, under `files.correction_parts`. Kinds:
 
 - `element`: change an element's attributes and text (a wrong book number,
   a misencoded sign); `target` names the entry and element, and `nth` the
@@ -454,7 +470,15 @@ under their own heads):
 The letter stages (`lsj9-align` and `letters`) compare letters only, so a
 match is kept only when the candidates are one entry or one homograph
 group, and refused when their key is itself an LSJ headword: the lemma,
-with other marks, is then another word (ὅρος is not ὄρος). They never
+with other marks, is then another word (ὅρος is not ὄρος). The iota
+subscript and the diaeresis are spelling conventions, not marks of another
+word: a key that differs from a lemma that is not itself an LSJ headword
+only in them (and in hyphens and spaces; every other mark the same, in the
+same order) is not refused (μονωδία reaches
+μονῳδία, ἡρωΐνη ἡρωίνη, οὐδέπω οὐδέ πω), except
+at a final ω, where -ω and -ῳ are other forms (τέω does not reach τέῳ), and
+for a lemma with a sign other than letters, marks and hyphens or with a
+subscript under a letter that takes none. They never
 reach an affix from a word, and never take a numeral: a form with a
 numeral sign (ʹ, ͵, or ΄ written for one) or a numeral letter (ϛ, ϟ, ϡ), or
 one whose letters have no accent or breathing, stand in the order of a

@@ -15,6 +15,15 @@
   "description": {
    "type": "string"
   },
+  "parts": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^corrections-[0-9]+\\.json$"
+   },
+   "description": "Only where the records are kept in parts (format.md): the names of the further parts, corrections-2.json, corrections-3.json, ... in that order, beside this file. Each part is a corrections document of the same lexicon without parts; the records are this file's, then each part's in turn."
+  },
   "corrections": {
    "type": "array",
    "items": {

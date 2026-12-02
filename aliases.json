@@ -97,6 +97,13 @@
   "reason": "Read as an entry; the line belongs to ἐπιφαίνω.",
   "retired_in": "lsj8-2026-11-25"
  },
+ "lsj8-1901:665-a-59": {
+  "successors": [
+   "lsj8-1901:665-a-51"
+  ],
+  "reason": "Read as an entry; the line belongs to θέλγω.",
+  "retired_in": "lsj8-2026-12-02"
+ },
  "lsj8-1901:866-b-3": {
   "successors": [
    "lsj8-1901:866-a-82"

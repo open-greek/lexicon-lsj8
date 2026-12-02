@@ -2,17 +2,17 @@
 
 > **Uncorrected OCR.** The entries are text read by machine from scans of
 > the printed book. The headwords have been checked and many of them
-> corrected, but the rest of each entry has not been proofread. Check
-> anything that matters against the page image, which `pages.json` links
-> for every page and column.
+> corrected, and many words inside the entries too, but most of the text
+> has not been proofread. Check anything that matters against the page
+> image, which `pages.json` links for every page and column.
 
 Henry George Liddell and Robert Scott, *A Greek-English Lexicon*, eighth
 edition, revised throughout (Oxford: Clarendon Press, 1897), in the
 printing of 1901: the lexicon, pages 1 to 1774, and the Addenda, pages
 1774 to 1776, as structured data. Every entry is a JSON object with its
 text, its sense labels, its cross-references and the page, column and line
-where it is printed. This is release `lsj8-2026-11-30`, with 99,837
-entries: 99,545 from the lexicon and 292
+where it is printed. This is release `lsj8-2026-12-02`, with 99,843
+entries: 99,551 from the lexicon and 292
 from the Addenda.
 
 Not included: the preface, the list of authors and abbreviations and the
@@ -59,7 +59,7 @@ serves them).
    with a headword. Where a line could not be measured, the text and the
    alphabetical order decide. Where the scans show the split wrong (an
    entry run on inside the one before, or a quotation read as an entry of
-   its own), a record in `corrections.json` sets or removes the start at
+   its own), a record of the corrections sets or removes the start at
    that line, and an entry id that goes is kept in `aliases.json`. Running
    heads, page numbers, the printer's signatures and the letter headings
    are left out.
@@ -78,38 +78,48 @@ serves them).
    from the print, and after them the flagged headwords that serve the most
    words of the corpus and every headword with Latin or Cyrillic letters.
    No headword or key has a Latin or Cyrillic letter or a middle dot now:
-   the build stops on one. There are 20,322 corrections, all in
-   `corrections.json`.
-   Each one that changes an entry's text or references is marked at that place in the entry, with the reading before it and the reason. The 21 that change no entry's text (21 entry starts set or removed: c16833-c16843, c17547-c17552, c18442-c18443, c20253-c20254) have no mark.
+   the build stops on one. Words inside the entries, and more headwords,
+   were corrected where the OCR differs from the word LSJ9 prints at the
+   same place and the scans of both copies, read again, give LSJ9's form,
+   and where two readings of the scans agree on a form. There are
+   87,686 corrections, all in `corrections.json` and `corrections-2.json`.
+   Each one that changes an entry's text or references is marked at that place in the entry, with the reading before it and the reason. The 23 that change no entry's text (23 entry starts set or removed: c16833-c16843, c17547-c17552, c18442-c18443, c20253-c20254, c87681, c87686) have no mark.
 4. Each entry of the lexicon is matched to its entry in the Perseus
    encoding of LSJ9 where one can be found in the same alphabetical place
-   (83,852 entries), and has its id as `source.perseus_id`,
+   (85,379 entries), and has its id as `source.perseus_id`,
    so that the two editions can be compared entry by entry.
 
-The OCR text itself is not otherwise changed. Lines are joined, words
+The OCR text is not otherwise changed: many words inside the entries
+keep the OCR's misreadings. Lines are joined, words
 hyphenated at a line end are joined, and the sense labels (`A.`, `II.`,
 `3.`, `b.`) are found in the text and nested, but citations of authors
 are not yet parsed or linked.
+
+Like the OCR, most of the readings of the scans that the corrections rest
+on were made by AI models that read images (vision-language models).
 
 ## Quality
 
 The text of every entry is OCR. `quality` says how far the headword was
 checked:
 
-- `ocr-headword-checked` (90,926 entries):
+- `ocr-headword-checked` (94,680 entries):
   the headword and the start of the entry pass the checks above;
-- `ocr` (8,911 entries): something makes the entry
+- `ocr` (5,163 entries): something makes the entry
   doubtful, and `source.review` says what:
-  - `headword` (12): the headword cannot be right as
+  - `headword` (15): the headword cannot be right as
     read (two accents, or a missing or misplaced breathing);
-  - `no-accent` (1,515): a word of two or more
+  - `no-accent` (768): a word of two or more
     syllables without an accent;
-  - `lsj9-key` (7,064): its breathing, accent or
-    another mark differs from its LSJ9 entry. Many of these are misread,
-    but some words are printed otherwise in the two editions;
-  - `out-of-order` (1,609): the start breaks the
+  - `lsj9-key` (4,442): its headword is not the
+    headword of its LSJ9 entry. Mostly a breathing, accent or another mark
+    differs; a few heads have other letters, such as `Φόρκυν`, which LSJ9
+    enters as `Φόρκυς`, and `πρόδος`, the OCR's head for `πρόοδος`. Many of
+    these are misread, but some words are printed otherwise in the two
+    editions;
+  - `out-of-order` (512): the start breaks the
     alphabetical order, mostly because its headword is misread;
-  - `indent` (34): a start at a line the scan shows
+  - `indent` (35): a start at a line the scan shows
     flush.
 
 The checks catch misread headwords; they do not prove a headword right.
@@ -122,26 +132,27 @@ letter, breathing or accent.
 
 ## Known problems
 
-- The text of the entries is uncorrected OCR: letters, accents and
+- Most of the text of the entries is uncorrected OCR: letters, accents and
   breathings are misread, and an OCR slip can hide a sense label or add one
   (`I. IO` for `l. 10`). A few lines still have letters of other scripts
   (Arabic, Hebrew) where the OCR misread Greek.
-- The 12 headwords flagged `headword` are not
+- The 15 headwords flagged `headword` are not
   corrected, and the `no-accent` and `lsj9-key` entries have not been
   checked on the scans yet, apart from those the corpus's most frequent
   lemmas reach.
-- A headword settled with LSJ9 follows LSJ9 where the 1901 print differs
-  from it, mostly in long and short marks.
+- A headword settled with LSJ9, and the two pointer words LSJ9 decides,
+  follow LSJ9 where the 1901 print differs from it, mostly in long and
+  short marks.
 - Where the indent of a line could not be measured (about one line in
   twenty), or was measured wrong, an entry can start in the wrong place or
   a derivative can be run into the entry before it.
-- 139 cross-references do not find their entry,
+- 88 cross-references do not find their entry,
   among them a few amendments in the Addenda whose headword is read
   differently.
 - Citations are not parsed: `citations` is empty in every entry.
 
 Please report a misreading as an issue on this repository, with the
-entry's id. Corrections are made as new records in `corrections.json`.
+entry's id. Corrections are made as new records, after the last one.
 
 ## Files
 
@@ -154,7 +165,7 @@ The format is open-greek-lexica 0.3.0, described in
 | `entries/0001.jsonl` to `entries/0200.jsonl` | the entries in printed order, one JSON object per line, 500 per file |
 | `keys.json` | lookup key -> entry ids, for headword search |
 | `pages.json` | one row per printed page and column: scan, leaf, links, access, credit and the entries on it |
-| `corrections.json` | every correction, in the order applied, with its inverse |
+| `corrections.json` and `corrections-2.json` | every correction, in the order applied, with its inverse (in 2 files of at most 40 MiB, since GitHub warns about a file over 50 MiB: `corrections.json` holds the first records and names the other parts under `parts`, in order) |
 | `aliases.json` | retired entry ids -> the ids that replace them |
 | `scans/` | the Toronto copy's leaf list and page labels, as the Internet Archive serves them |
 | `vectors/` | test vectors for the lookup key, the letters-only fold, the Latin transliteration and the corpus reader's words |
@@ -170,7 +181,7 @@ the scan and leaf they were read from and the strip of the leaf the OCR
 read. The OCR's base text and its strip images are not published; the
 manifest identifies the base text by its SHA-256.
 
-`corrections.json` keeps, for each record, the reading before and after, a
+The corrections keep, for each record, the reading before and after, a
 one-line reason, the page, column, line and offset it changes, the scan
 and leaf where it can be seen, and the inverse change. The working
 evidence behind each record (the individual readings compared) is not part
@@ -181,8 +192,8 @@ of this repository.
 Cite the release you used, by its tag:
 
 > Henry George Liddell and Robert Scott, A Greek-English Lexicon, 8th
-> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-11-30`
-> (2026-11-30), https://github.com/open-greek/lexicon-lsj8.
+> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-02`
+> (2026-12-02), https://github.com/open-greek/lexicon-lsj8.
 
 `CITATION.cff` has the same in machine-readable form. Cite an entry by its
 id and the release.
@@ -193,7 +204,7 @@ The 1901 printing is in the public domain. The OCR text, its corrections
 and the entry structure are released under CC BY-SA 4.0: see `LICENSE`.
 Credit them as follows:
 
-> Henry George Liddell and Robert Scott, A Greek-English Lexicon, eighth edition (Oxford: Clarendon Press, 1897; printing of 1901). OCR from the University of Toronto copy (Internet Archive), with pages from an undated American Book Company issue and the University of Illinois copies of the 1901 printing (HathiTrust), by the Open Greek project, CC BY-SA 4.0. Some headword breathings, accents, breves, macrons and letters are taken from Henry George Liddell, Robert Scott, Henry Stuart Jones and Roderick McKenzie, A Greek-English Lexicon, ninth edition (Oxford: Clarendon Press, 1940), as encoded by the Perseus Digital Library, Tufts University (http://www.perseus.tufts.edu/; https://github.com/PerseusDL/lexica), CC BY-SA 4.0.
+> Henry George Liddell and Robert Scott, A Greek-English Lexicon, eighth edition (Oxford: Clarendon Press, 1897; printing of 1901). OCR from the University of Toronto copy (Internet Archive), with pages from an undated American Book Company issue and the University of Illinois copies of the 1901 printing (HathiTrust), by the Open Greek project, CC BY-SA 4.0. Some headword breathings, accents, breves, macrons and letters, and the corrected form of some words in the entries, are taken from Henry George Liddell, Robert Scott, Henry Stuart Jones and Roderick McKenzie, A Greek-English Lexicon, ninth edition (Oxford: Clarendon Press, 1940), as encoded by the Perseus Digital Library, Tufts University (http://www.perseus.tufts.edu/; https://github.com/PerseusDL/lexica), CC BY-SA 4.0.
 
 Some corrected headwords take their breathing, accent, long and short
 marks, and a few their letters, from Henry George Liddell, Robert Scott,
@@ -205,9 +216,15 @@ Cerrato and David Smith with funding from the National Endowment for the
 Humanities: the files `grc.lsj.perseus-eng1.xml` to
 `grc.lsj.perseus-eng27.xml` in `CTS_XML_TEI/perseus/pdllex/grc/lsj/` of
 https://github.com/PerseusDL/lexica at commit `b1f73c08`,
-released under CC BY-SA 4.0. The `source.perseus_id` of an entry is the id
-of its entry in that encoding. Apart from those headword forms, nothing of
-LSJ9 is included.
+released under CC BY-SA 4.0. Some corrected words, inside the entries
+and in the headwords, take the form that LSJ9 prints at the same place:
+the OCR differs from LSJ9 there, and a reading of the 1901 scans gives
+LSJ9's form (the summary of each such record says "set from LSJ9"). A
+few words that the readings of the scans do not settle, most of them
+headwords and two in pointers to other entries, take LSJ9's form (the
+summary says "LSJ9 decides"). The `source.perseus_id` of an entry is the
+id of its entry in that encoding. Apart from those marks and forms,
+nothing of LSJ9 is included.
 
 The page images are the University of Toronto copy, digitized by the
 Internet Archive (not in copyright); the American Book Company issue in the

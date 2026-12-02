@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this dataset, cite the release you used by its tag, and credit the printed book and the digital sources as README.md says (Licence and attribution)."
 title: "Liddell and Scott, A Greek-English Lexicon, 8th edition (1901 printing): OCR edition"
-abstract: "Liddell and Scott's Greek-English Lexicon, eighth edition (1897), in its 1901 printing, read by OCR from the public scans of the book and split into structured JSON entries. The headwords are checked and many corrected with reversible records; the rest of the text is uncorrected OCR."
+abstract: "Liddell and Scott's Greek-English Lexicon, eighth edition (1897), in its 1901 printing, read by OCR from the public scans of the book and split into structured JSON entries. The headwords are checked, and many headwords and words inside the entries are corrected with reversible records; most of the text is uncorrected OCR."
 type: "dataset"
 authors:
   - name: "The Open Greek project"
 repository-code: "https://github.com/open-greek/lexicon-lsj8"
-version: "lsj8-2026-11-30"
-date-released: "2026-11-30"
+version: "lsj8-2026-12-02"
+date-released: "2026-12-02"
 license: "CC-BY-SA-4.0"
 keywords:
   - "ancient Greek"
@@ -42,4 +42,4 @@ references:
     commit: "b1f73c0867bd8e8be0bd6ca4e97b5f36df935827"
     license: "CC-BY-SA-4.0"
     url: "http://www.perseus.tufts.edu/"
-    notes: "Prepared under the supervision of Lisa Cerrato and David Smith, with funding from the National Endowment for the Humanities. Some corrected headwords take their breathing, accent, long and short marks, and a few their letters, from it."
+    notes: "Prepared under the supervision of Lisa Cerrato and David Smith, with funding from the National Endowment for the Humanities. Some corrected headwords take their breathing, accent, long and short marks, and a few their letters, from it, and some corrected words, in the entries and in the headwords, the form it prints at the same place."

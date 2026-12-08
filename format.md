@@ -1,6 +1,6 @@
 # Lexicon entry format (open-greek-lexica 0.3.0)
 
-> This copy of the format comes with release `lsj8-2026-12-02` of
+> This copy of the format comes with release `lsj8-2026-12-08` of
 > `lsj8-1901`. The programs it names under `scripts/` build the lexica and
 > are not part of this repository, and neither is `lookup/`, the lemma
 > lookup. The JSON Schemas are in `schema/` and the test vectors in
@@ -131,7 +131,17 @@ vector is a new normalization version.
 - **`xrefs`**: cross-references to other entries (`target` id and `sense`
   path), with their spans, and `encoded`, the reference as the source
   encoding writes it, when the text gives it in the printed form (`ἐπι- 7`
-  for the printed `(7)` of `ἐπι- (1) (7)`).
+  for the printed `(7)` of `ἐπι- (1) (7)`). In LSJ8, a cross-reference
+  whose word is the key of more than one entry goes to the first of them,
+  unless `data/lexica/lsj8-1901/xref_pins.json` sends it to the entry it
+  means, with the reason read in the entries ("*ἄχω, v. sub ἀχέω" goes to
+  ἀχεύω and ἀχέω, the verb of grieving, not to ἀχέω for ἰαχέω). The build
+  stops on a pin that does not name exactly one reference of its entry by
+  its word, names an entry that is not there, is an Addenda note or lacks
+  the word as a key, changes nothing, or is listed twice. An Addenda
+  amendment links to every entry with the key of the word it amends, or,
+  when it names a sense (`III. 1`), to those that have it (the longest, when
+  none has). Cunliffe's references go where the encoding sends them.
 - **`marks`**: typographic or editorial spans: `headword`, `italic`, `bold`,
   `gloss` (the encoder's tagging of a definition), `greek`, `latin`, `sup`,
   and `correction` (below).
@@ -434,7 +444,8 @@ main entry (*Order of a lemma's entries*, below). `methods` gives, for each
 lemma, the stage that matched it, and `absent` lists the lemmas pinned as
 absent from the lexicon. The file records the annotation revision (with a
 digest of the sidecars it read), the Dilemma version, the hashes of the
-convention files and pins it used, and the order rule (`entry_order`). The
+convention files, the lemma pins and the cross-reference pins it used, and
+the order rule (`entry_order`). The
 build refuses a lookup in another format version.
 
 The stages run in order, and the first that finds an entry decides. A
@@ -502,10 +513,11 @@ lookup does not try to read, and `coverage.json` lists them apart
 
 ### Order of a lemma's entries
 
-The stages find a lemma's entries; the rule `open-greek-lexica-entry-order/4`
+The stages find a lemma's entries; the rule `open-greek-lexica-entry-order/5`
 (in `build_lexicon_lemma_lookup.py`) puts them in order, so that the first
 is the entry a reader looking up the word wants: the article on the word,
-not a note on one of its forms. It reads only the entries.
+not a note on one of its forms. It reads the entries, and the
+cross-reference pins the build applied (`xref_pins.json`, under `xrefs`).
 
 A **pointer** is an entry that only sends the reader to another: an entry
 of the kind `cross-reference` (LSJ8's "ἀγεννία, v. sub ἀγέννεια."), or one
@@ -600,7 +612,8 @@ in words too.
 
 The entry a pointer names is read from the word it prints as well as from
 the cross-reference's target, which the build takes as the first entry
-with the word's key, whatever homograph the pointer prints. Of the entries
+with the word's key, whatever homograph the pointer prints, unless a pin
+sends it to another (under `xrefs`): a pinned target stands. Of the entries
 with the printed key, the pointer names the one with the homograph mark it
 prints: a letter after the word (LSJ8's "χράομαι, v. sub χράω C." names
 χράω (C), to use, not χράω (A), to graze) or a superscript number in it

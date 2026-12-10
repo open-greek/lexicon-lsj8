@@ -1322252,6 +1322252,211 @@
      "text": "’'"
     }
    }
+  },
+  {
+   "id": "lsj8-1901-c145807",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 580,
+    "col": "b",
+    "line": 16,
+    "offset": 41
+   },
+   "original": {
+    "text": "ὄ"
+   },
+   "correction": {
+    "text": "ὅ"
+   },
+   "summary": "Word misread by the OCR, read on the scans: ὄρμος for ὅρμος.",
+   "scan": {
+    "vol": null,
+    "page": 580,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 602
+   },
+   "date": "2026-12-10",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 580,
+     "col": "b",
+     "line": 16,
+     "offset": 41
+    },
+    "original": {
+     "text": "ὅ"
+    },
+    "correction": {
+     "text": "ὄ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145808",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 637,
+    "col": "b",
+    "line": 75,
+    "offset": 42
+   },
+   "original": {
+    "text": "αρ"
+   },
+   "correction": {
+    "text": "ῳ"
+   },
+   "summary": "Word misread by the OCR, read on the scans: μούναρ for μούνῳ.",
+   "scan": {
+    "vol": null,
+    "page": 637,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 659
+   },
+   "date": "2026-12-10",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 637,
+     "col": "b",
+     "line": 75,
+     "offset": 42
+    },
+    "original": {
+     "text": "ῳ"
+    },
+    "correction": {
+     "text": "αρ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145809",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 680,
+    "col": "a",
+    "line": 8,
+    "offset": 25
+   },
+   "original": {
+    "text": "η"
+   },
+   "correction": {
+    "text": "ῃ"
+   },
+   "summary": "Word misread by the OCR, read on the scans: μανίη for μανίῃ.",
+   "scan": {
+    "vol": null,
+    "page": 680,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 702
+   },
+   "date": "2026-12-10",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 680,
+     "col": "a",
+     "line": 8,
+     "offset": 25
+    },
+    "original": {
+     "text": "ῃ"
+    },
+    "correction": {
+     "text": "η"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145810",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1036,
+    "col": "a",
+    "line": 56,
+    "offset": 56
+   },
+   "original": {
+    "text": "ἶ"
+   },
+   "correction": {
+    "text": "ἴ"
+   },
+   "summary": "Word misread by the OCR, read on the scans: εἶπας for εἴπας.",
+   "scan": {
+    "vol": null,
+    "page": 1036,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1058
+   },
+   "date": "2026-12-10",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1036,
+     "col": "a",
+     "line": 56,
+     "offset": 56
+    },
+    "original": {
+     "text": "ἴ"
+    },
+    "correction": {
+     "text": "ἶ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145811",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1241,
+    "col": "b",
+    "line": 61,
+    "offset": 10
+   },
+   "original": {
+    "text": "8"
+   },
+   "correction": {
+    "text": "3"
+   },
+   "summary": "Word misread by the OCR, read on the scans: 10/8 for 10/3.",
+   "scan": {
+    "vol": null,
+    "page": 1241,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1263
+   },
+   "date": "2026-12-10",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1241,
+     "col": "b",
+     "line": 61,
+     "offset": 10
+    },
+    "original": {
+     "text": "3"
+    },
+    "correction": {
+     "text": "8"
+    }
+   }
   }
  ]
 }

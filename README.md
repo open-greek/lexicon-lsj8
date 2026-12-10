@@ -11,7 +11,7 @@ edition, revised throughout (Oxford: Clarendon Press, 1897), in the
 printing of 1901: the lexicon, pages 1 to 1774, and the Addenda, pages
 1774 to 1776, as structured data. Every entry is a JSON object with its
 text, its sense labels, its cross-references and the page, column and line
-where it is printed. This is release `lsj8-2026-12-08.1`, with 99,844
+where it is printed. This is release `lsj8-2026-12-10`, with 99,844
 entries: 99,552 from the lexicon and 292
 from the Addenda.
 
@@ -91,7 +91,11 @@ serves them).
      make both readings of a place. A reader saw the image of the printed
      line and the OCR's text of the words around the place, without the
      word itself, and was not given the OCR's form, LSJ9's form or another
-     reading. Where the first two readings did not settle a place, it was
+     reading. The exception is 17 records: one of the readings that
+     settled each was made together with the reading of another place of
+     the same printed line, whose words around showed this place's OCR
+     form, and each of the 17 gives a form other than the one shown.
+     Where the first two readings did not settle a place, it was
      read a third time on more magnified crops, and again where needed. A
      form is settled where two sure readings give it and no more than one
      reading gives another form or is not sure. These readings made
@@ -153,26 +157,29 @@ serves them).
      from the text, two reviewers (AI models) judged on the text alone
      whether the print can have it, and a record sets it where both find it
      possible and its marks pass the checks. Of the 614 places held, 567
-     wait on the readings (the others are figures that the rule set, which
-     the text decides: below). Of these, 460 are now settled as the text
-     has them and 8 are set by records (`σύγκρῐτος`, 1450-a-79, gets its
-     accent); at 17 the readings give a form no word has (below), and 82
-     are still held. The same readings read 8 places that other checks had
-     questioned: they set 4 words (`αἵνειν` for `αἴνειν`, 974-b-51),
+     waited on the readings (the others are figures that the rule set,
+     which the text decides: below). Of these, 460 are now settled as the
+     text has them and 8 are set by records (`σύγκρῐτος`, 1450-a-79, gets
+     its accent); at 17 the readings give a form that both reviewers
+     judged impossible there (below), and 82 were held for the comparison
+     reading (below). The same readings read 8 places that other checks
+     had questioned: they set 4 words (`αἵνειν` for `αἴνειν`, 974-b-51),
      confirm 2 and leave 2 held. They also take out a comma that the print
      does not have.
    - **Sense numbers in cross-references** (the summary says "Sense
      number of a cross-reference"). In some cross-references the rule set
      the figure 1 where LSJ prints a sense division's Roman I, as in
-     "v. ἔχω A. 1. 6" for "A. I. 6". Since a reading cannot tell these
-     sorts apart, two reviewers working apart judged on the text 486
-     places where the rule set a figure shortly after a word of reference
-     (v., cf., infr.), or after a section letter or a Greek word, or where
-     other reviews had found one. 46 records set the Roman I where both
-     judged it a sense division, or, at 1386-b-19, the column of an
-     inscription, and one more sets both figures of "ὑποκορίζομαι I. 1"
-     (1659-a-75). 436 stand as numbers, and 3 are held, where the
-     reviewers differ or one gave no judgement.
+     "v. λέγω B. 1. 1" for "B. I. 1" (36-a-53). Since a reading cannot
+     tell these sorts apart, two reviewers working apart judged on the
+     text 486 places where the rule set a figure shortly after a word of
+     reference (v., cf., infr.), or after a section letter or a Greek
+     word, or where other reviews had found one. 46 records set the Roman
+     I where both judged it a sense division, or, at 1386-b-19, the column
+     of an inscription, and one more sets both figures of "ὑποκορίζομαι
+     I. 1" (1659-a-75). 438 stand as numbers: 436 where both judged so,
+     and 2 of the 3 where the two differed or one gave no judgement, which
+     more reviewers then judged numbers. The third (48-a-56) is held: two
+     of its four reviewers were not sure.
    - **The headword abbreviation ν.** (the summary says "Headword
      abbreviation misread by the OCR as the Latin v."). In an entry whose
      headword begins with ν, LSJ abbreviates the headword as ν., which
@@ -193,8 +200,27 @@ serves them).
      the other 14 the text keeps the right word, and what the print has
      is left open, because other readings, earlier ones or the other
      model's, give the right form or another.
+   - **A comparison reading of the places still held** (`c145807` to
+     `c145811`; the summary says "read on the scans"). The 82 places of the
+     567 that the second reading held were taken up again. At 72, where
+     the question is a choice of one letter or mark, the word was read
+     blind beside labelled reference words of certain identity cut from
+     both copies, where enough could be found (at all but 4 of them), in
+     two passes, one by Claude Opus 5.5 and one by Codex, with places of
+     known reading of each kind of question (a letter, a breathing, another
+     mark) among them to test each pass; the other 10 were read as whole
+     words by the two models. A form is settled where both passes are sure
+     of it, both have passed the test for its kind, and a further blind
+     reading by an AI model upholds it; a form other than the text's is
+     then set where two reviewers (AI models) find it possible there. Of
+     the 82, 19 are now settled as the text has them, one is set by a
+     record (`10/3` for `10/8`, 1241-b-61), and 62 are still held. The
+     same step took up 11 places where an earlier check of the scans had
+     seen print unlike the text: 4 records set the word the readings give
+     (`ὅρμος` for `ὄρμος`, 580-b-16; `μούνῳ` for `μούναρ`, 637-b-75), and
+     7 are left as the text has them.
 
-   There are 145,806 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
+   There are 145,811 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
    Each one that changes an entry's text or references is marked at that place in the entry, with the reading before it and the reason. The 23 that change no entry's text (23 entry starts set or removed: c16833-c16843, c17547-c17552, c18442-c18443, c20253-c20254, c87681, c87686) have no mark.
 4. Each entry of the lexicon is matched to its entry in the Perseus
    encoding of LSJ9 where one can be found in the same alphabetical place
@@ -242,8 +268,9 @@ The checks catch misread headwords; they do not prove a headword right.
 Blind samples of the corrected headwords were checked on the scans. Of 178
 headwords settled with LSJ9, none had a wrong letter or breathing, and
 about one in ten differs from the print, nearly always in a long or short
-mark (most often a short mark LSJ9 adds that the 1901 print leaves out). Of 145 headwords settled
-by the second reading, 136 match the print exactly, and none has a wrong
+mark (most often a short mark LSJ9 adds that the 1901 print leaves out).
+Of 145 headwords settled when the headwords that failed the checks were
+read a second time, 136 match the print exactly, and none has a wrong
 letter, breathing or accent.
 
 ## Known problems
@@ -254,14 +281,16 @@ letter, breathing or accent.
   (Arabic, Hebrew) where the OCR misread Greek.
 - The `no-accent` and `lsj9-key` entries have not all been read on the
   scans.
-- 87 places are held: 84 for another reading, because the readings of
-  the scans still disagree there, most often on a breathing or a
-  letter, or are not sure, or give a form that fails the mark checks;
-  and 3 figures (next). At most of them the text is the record's; at the
-  others it is the earlier form. The dataset does not list them.
-- 3 figures that the rule for figures and letters that look alike set to
-  1 are held, because the two reviewers did not give them the same
-  judgement; their text keeps the 1. Some sense numbers in
+- 65 places are held: 64 for another reading, because the readings of
+  the scans do not settle them, most often because a reader was not
+  sure, or because the question, mostly the breathing of a word of one
+  or two letters, is one on which the test did not show both readers
+  reliable; and 1 figure (next). At most of them the text is the
+  record's; at the others it is the earlier form. The dataset does not
+  list them.
+- 1 figure that the rule for figures and letters that look alike set to
+  1 is held (48-a-56), because two of its four reviewers were not sure;
+  its text keeps the 1. Some sense numbers in
   cross-references (`v. ἔχω A. 1. 6`, 873-b-73) and the column numbers of
   a few inscriptions (`C. I. 5594. 1. 38`) also still have the figure 1
   for a Roman I.
@@ -325,8 +354,8 @@ of this repository.
 Cite the release you used, by its tag:
 
 > Henry George Liddell and Robert Scott, A Greek-English Lexicon, 8th
-> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-08.1`
-> (2026-12-08), https://github.com/open-greek/lexicon-lsj8.
+> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-10`
+> (2026-12-10), https://github.com/open-greek/lexicon-lsj8.
 
 `CITATION.cff` has the same in machine-readable form. Cite an entry by its
 id and the release.

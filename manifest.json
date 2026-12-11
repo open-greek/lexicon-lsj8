@@ -466,8 +466,8 @@
     "last_seq": 12500,
     "first_key": "ἀποστραγγαλίζω",
     "last_key": "ἀπροσδοκία",
-    "bytes": 588735,
-    "sha256": "9a7f7f2cf0d1e40ba531271e4b1be0d0b0220adfba98113ebf063ba8e4ec6a82"
+    "bytes": 588996,
+    "sha256": "d151f342f024df958acdb4c3da067f842c47e836edb3258439a0d2a1da98a4f9"
    },
    {
     "file": "entries/0026.jsonl",
@@ -1066,8 +1066,8 @@
     "last_seq": 42500,
     "first_key": "κάζελε",
     "last_key": "κακόθροος",
-    "bytes": 720301,
-    "sha256": "13c848743e71cbbf691feec5288449ffcf93d773ef84da7bca68979889293d5c"
+    "bytes": 720504,
+    "sha256": "8e9ccf7f36537eb07231e7b056a09c9e9fbf49135ebf4f8921d1722e966ca383"
    },
    {
     "file": "entries/0086.jsonl",
@@ -1476,8 +1476,8 @@
     "last_seq": 63000,
     "first_key": "οὐδέτερος",
     "last_key": "ὀψιτέλεστος",
-    "bytes": 840821,
-    "sha256": "7ebee7138337d629b2590f83a8a451575b993df6699432c0c24b1f80abbbd8d5"
+    "bytes": 841231,
+    "sha256": "fa35f275863fc85c314bb480fcda8b4fa160c7e0bbc5ecaa202b64d23aa3b546"
    },
    {
     "file": "entries/0127.jsonl",
@@ -1626,8 +1626,8 @@
     "last_seq": 70500,
     "first_key": "ποθεινοποιός",
     "last_key": "πολύδονος",
-    "bytes": 651765,
-    "sha256": "5fd3088c8ed1efc0d405222fae704271a409c80edcf2e78507865dae34f8cc75"
+    "bytes": 652161,
+    "sha256": "72c9dbb4602dcbdfd7d904f1e801c590de9b0be955b323a042c29ca32e7824d8"
    },
    {
     "file": "entries/0142.jsonl",
@@ -1876,8 +1876,8 @@
     "last_seq": 83000,
     "first_key": "συλλοξοβλεπτέω",
     "last_key": "συμπεριτυγχάνω",
-    "bytes": 559083,
-    "sha256": "152731d0580650a9217cbf3a1fe742d3a7d454056a0c0191b69f0a914b773bb3"
+    "bytes": 559288,
+    "sha256": "7796c242a6e9bf1ee569b9a85ea84ddb14dcb534c0a2ed7964928726bbcb32be"
    },
    {
     "file": "entries/0167.jsonl",
@@ -2227,8 +2227,8 @@
   },
   "readme": {
    "file": "README.md",
-   "bytes": 25170,
-   "sha256": "4104c20a1bf64c0fb531612d0679d9234aea596efed3dec93a8e98a05bd5b9aa"
+   "bytes": 26701,
+   "sha256": "e02fe6eee6bf7d691504f2bcad798f2a227f3b8b708219758aa20821bf5807cc"
   },
   "corrections": {
    "file": "corrections.json",
@@ -2255,19 +2255,19 @@
    },
    {
     "file": "corrections-3.json",
-    "bytes": 23266081,
-    "sha256": "12ed55dd4603961e0aa575bf2ffead3a2f53f30052a403ce7119421f15bdda51"
+    "bytes": 23271062,
+    "sha256": "7c3ec51615920fdfe219bb471267bbefa8e9049d9b304a6bc8986c67f534fb3e"
    }
   ]
  },
  "publication": {
   "repository": "https://github.com/open-greek/lexicon-lsj8",
-  "release": "lsj8-2026-12-10",
-  "date": "2026-12-10",
+  "release": "lsj8-2026-12-11",
+  "date": "2026-12-11",
   "license_text": "LICENSE",
-  "build_manifest_sha256": "356cf0b3115ef5cc30f84ca217abb51832551c0c0c21476a717ad71c8cc0cd25",
+  "build_manifest_sha256": "03c933704e1616e34897fe4fe76bd556215fac30c4daba17ee39c38af8d11428",
   "corrections": {
-   "build_sha256": "b90ff541a75d5b20f980adc83bfb140aba1f176629107745d1a1b9428928db19",
+   "build_sha256": "831ac925ac15bdc94dc1645269acfe09b060bab436f9b8a239107c94311dec83",
    "withheld_fields": [
     "evidence"
    ]

@@ -11,7 +11,7 @@ edition, revised throughout (Oxford: Clarendon Press, 1897), in the
 printing of 1901: the lexicon, pages 1 to 1774, and the Addenda, pages
 1774 to 1776, as structured data. Every entry is a JSON object with its
 text, its sense labels, its cross-references and the page, column and line
-where it is printed. This is release `lsj8-2026-12-10`, with 99,844
+where it is printed. This is release `lsj8-2026-12-11`, with 99,844
 entries: 99,552 from the lexicon and 292
 from the Addenda.
 
@@ -214,13 +214,34 @@ serves them).
      reading by an AI model upholds it; a form other than the text's is
      then set where two reviewers (AI models) find it possible there. Of
      the 82, 19 are now settled as the text has them, one is set by a
-     record (`10/3` for `10/8`, 1241-b-61), and 62 are still held. The
-     same step took up 11 places where an earlier check of the scans had
-     seen print unlike the text: 4 records set the word the readings give
-     (`ὅρμος` for `ὄρμος`, 580-b-16; `μούνῳ` for `μούναρ`, 637-b-75), and
-     7 are left as the text has them.
+     record (`10/3` for `10/8`, 1241-b-61), 3 more were then settled as
+     the text has them by decision, and 59 are still held. At those 3 the
+     question is a breathing on υ or ρ, which the test did not cover, and
+     both passes were sure of the text's smooth breathing: `ὔσδος`
+     (1027-a-54, 1646-b-4) is an Aeolic form, which has no rough
+     breathing, and the entry of `Ρ̓άριον` (1357-a-58) says that its
+     breathing is smooth. The same step took up 11 places where an earlier
+     check of the scans had seen print unlike the text: 4 records set the
+     word the readings give (`ὅρμος` for `ὄρμος`, 580-b-16; `μούνῳ` for
+     `μούναρ`, 637-b-75), and 7 are left as the text has them (3 of these
+     were not read, for want of references).
+   - **More places questioned by earlier checks** (`c145812` to `c145818`;
+     the summary says "read on the scans"). The two models then read
+     blind, as whole words, 8 words prepared as reference words whose
+     print the check of their boxes had seen unlike the text, the two
+     figures of `11/8 = 3 2/8` (1241-b-59) and the first word of `ὕ ὖ`
+     (1593-b-17). The models' tests had not measured these questions, so
+     the readings settle none of them; 7 records set 7 of the 11 by
+     decision, on the readings together with a ground that does not rest
+     on them alone: the acute before an enclitic (`ἄν`, 727-a-60 and
+     1456-a-49; `ὅν`, 1097-a-75), the grave of the passage quoted (`ὃς`,
+     1098-a-64), the short α of `ἀποσχημᾰτίζω` (201-a-59), and the
+     arithmetic of the example, `11/3 = 3 2/3` (1241-b-59, where the
+     records follow the Toronto copy; whether the American Book Company
+     issue prints 8 there is left open). The other 4 are left as the text
+     has them.
 
-   There are 145,811 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
+   There are 145,818 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
    Each one that changes an entry's text or references is marked at that place in the entry, with the reading before it and the reason. The 23 that change no entry's text (23 entry starts set or removed: c16833-c16843, c17547-c17552, c18442-c18443, c20253-c20254, c87681, c87686) have no mark.
 4. Each entry of the lexicon is matched to its entry in the Perseus
    encoding of LSJ9 where one can be found in the same alphabetical place
@@ -281,13 +302,12 @@ letter, breathing or accent.
   (Arabic, Hebrew) where the OCR misread Greek.
 - The `no-accent` and `lsj9-key` entries have not all been read on the
   scans.
-- 65 places are held: 64 for another reading, because the readings of
-  the scans do not settle them, most often because a reader was not
-  sure, or because the question, mostly the breathing of a word of one
-  or two letters, is one on which the test did not show both readers
-  reliable; and 1 figure (next). At most of them the text is the
-  record's; at the others it is the earlier form. The dataset does not
-  list them.
+- 62 places are held: 61 because the readings of the scans do not
+  settle them, most often because a reader was not sure, or because the
+  question, mostly the breathing of a word of one or two letters, is one
+  on which the test did not show both readers reliable; and 1 figure
+  (next). At most of them the text is the record's; at the others it is
+  the earlier form. The dataset does not list them.
 - 1 figure that the rule for figures and letters that look alike set to
   1 is held (48-a-56), because two of its four reviewers were not sure;
   its text keeps the 1. Some sense numbers in
@@ -301,8 +321,9 @@ letter, breathing or accent.
   LSJ9 decides a headword the readings disagree on. The second reading
   of the held places gives that form at 18 of them, among them
   `ἄ-λειπτος` (58-a-89), `ἁδροσύνη` (24-a-29), `βαΐα` (271-b-78) and
-  `ἷμα` (702-a-54). The other 3 still keep LSJ9's form: `ὔσδος`
-  (1646-b-4) is held, and at `ἕλκᾰνον` (455-a-29) and `ἐντᾰράσσω`
+  `ἷμα` (702-a-54). The comparison reading gives it at `ὔσδος`
+  (1646-b-4), whose hold was then ended by decision (above). The other 2
+  still keep LSJ9's form: at `ἕλκᾰνον` (455-a-29) and `ἐντᾰράσσω`
   (486-b-1) the readings give a form no word has. The summaries of all
   21 say "read on the scans".
 - Where the indent of a line could not be measured (about one line in
@@ -354,8 +375,8 @@ of this repository.
 Cite the release you used, by its tag:
 
 > Henry George Liddell and Robert Scott, A Greek-English Lexicon, 8th
-> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-10`
-> (2026-12-10), https://github.com/open-greek/lexicon-lsj8.
+> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-11`
+> (2026-12-11), https://github.com/open-greek/lexicon-lsj8.
 
 `CITATION.cff` has the same in machine-readable form. Cite an entry by its
 id and the release.
@@ -384,7 +405,7 @@ the OCR differs from LSJ9 there, and a reading of the 1901 scans gives
 LSJ9's form (the summary of each such record says "set from LSJ9"). A
 few words that the readings of the scans do not settle, most of them
 headwords and two in pointers to other entries, take LSJ9's form (the
-summary says "LSJ9 decides"), and 3 headwords that later readings do
+summary says "LSJ9 decides"), and 2 headwords that later readings do
 not settle keep a corrected form because it is LSJ9's headword (Known
 problems). The `source.perseus_id` of an entry is the
 id of its entry in that encoding. Apart from those marks and forms,

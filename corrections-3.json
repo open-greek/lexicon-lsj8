@@ -1322457,6 +1322457,293 @@
      "text": "8"
     }
    }
+  },
+  {
+   "id": "lsj8-1901-c145812",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 201,
+    "col": "a",
+    "line": 59,
+    "offset": 7
+   },
+   "original": {
+    "text": "α"
+   },
+   "correction": {
+    "text": "ᾰ"
+   },
+   "summary": "Headword misread by the OCR, read on the scans: ἀποσχηματίζω for ἀποσχημᾰτίζω.",
+   "scan": {
+    "vol": null,
+    "page": 201,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 223
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 201,
+     "col": "a",
+     "line": 59,
+     "offset": 7
+    },
+    "original": {
+     "text": "ᾰ"
+    },
+    "correction": {
+     "text": "α"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145813",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 727,
+    "col": "a",
+    "line": 60,
+    "offset": 32
+   },
+   "original": {
+    "text": "ἂ"
+   },
+   "correction": {
+    "text": "ἄ"
+   },
+   "summary": "Word misread by the OCR, read on the scans: ἂν for ἄν.",
+   "scan": {
+    "vol": null,
+    "page": 727,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 749
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 727,
+     "col": "a",
+     "line": 60,
+     "offset": 32
+    },
+    "original": {
+     "text": "ἄ"
+    },
+    "correction": {
+     "text": "ἂ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145814",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1097,
+    "col": "a",
+    "line": 75,
+    "offset": 38
+   },
+   "original": {
+    "text": "ὃ"
+   },
+   "correction": {
+    "text": "ὅ"
+   },
+   "summary": "Word misread by the OCR, read on the scans: ὃν for ὅν.",
+   "scan": {
+    "vol": null,
+    "page": 1097,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1119
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1097,
+     "col": "a",
+     "line": 75,
+     "offset": 38
+    },
+    "original": {
+     "text": "ὅ"
+    },
+    "correction": {
+     "text": "ὃ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145815",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1098,
+    "col": "a",
+    "line": 64,
+    "offset": 39
+   },
+   "original": {
+    "text": "ὅ"
+   },
+   "correction": {
+    "text": "ὃ"
+   },
+   "summary": "Word misread by the OCR, read on the scans: ὅς for ὃς.",
+   "scan": {
+    "vol": null,
+    "page": 1098,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1120
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1098,
+     "col": "a",
+     "line": 64,
+     "offset": 39
+    },
+    "original": {
+     "text": "ὃ"
+    },
+    "correction": {
+     "text": "ὅ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145816",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1241,
+    "col": "b",
+    "line": 59,
+    "offset": 37
+   },
+   "original": {
+    "text": "8"
+   },
+   "correction": {
+    "text": "3"
+   },
+   "summary": "Word misread by the OCR, read on the scans: 11/8 for 11/3.",
+   "scan": {
+    "vol": null,
+    "page": 1241,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1263
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1241,
+     "col": "b",
+     "line": 59,
+     "offset": 37
+    },
+    "original": {
+     "text": "3"
+    },
+    "correction": {
+     "text": "8"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145817",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1241,
+    "col": "b",
+    "line": 59,
+    "offset": 45
+   },
+   "original": {
+    "text": "8"
+   },
+   "correction": {
+    "text": "3"
+   },
+   "summary": "Word misread by the OCR, read on the scans: 2/8 for 2/3.",
+   "scan": {
+    "vol": null,
+    "page": 1241,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1263
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1241,
+     "col": "b",
+     "line": 59,
+     "offset": 45
+    },
+    "original": {
+     "text": "3"
+    },
+    "correction": {
+     "text": "8"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145818",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1456,
+    "col": "a",
+    "line": 49,
+    "offset": 23
+   },
+   "original": {
+    "text": "ἂ"
+   },
+   "correction": {
+    "text": "ἄ"
+   },
+   "summary": "Word misread by the OCR, read on the scans: ἂν for ἄν.",
+   "scan": {
+    "vol": null,
+    "page": 1456,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1476
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1456,
+     "col": "a",
+     "line": 49,
+     "offset": 23
+    },
+    "original": {
+     "text": "ἄ"
+    },
+    "correction": {
+     "text": "ἂ"
+    }
+   }
   }
  ]
 }

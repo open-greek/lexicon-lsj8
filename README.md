@@ -11,7 +11,7 @@ edition, revised throughout (Oxford: Clarendon Press, 1897), in the
 printing of 1901: the lexicon, pages 1 to 1774, and the Addenda, pages
 1774 to 1776, as structured data. Every entry is a JSON object with its
 text, its sense labels, its cross-references and the page, column and line
-where it is printed. This is release `lsj8-2026-12-12`, with 99,844
+where it is printed. This is release `lsj8-2026-12-12.1`, with 99,844
 entries: 99,552 from the lexicon and 292
 from the Addenda.
 
@@ -118,7 +118,7 @@ serves them).
      was used, it was tested on a random sample of 300 of its places, each
      read blind on the scans with the whole citation in view: 298 were
      settled, all to the rule's form. Later records set the Roman I back
-     at 51 of its places (below).
+     at 53 of its places (below).
    - **A magnified re-reading** (the summary says "read again on the
      scans") of the records of these readings, by Claude Opus 5.5 on
      crops more magnified than the first readings', twice at different
@@ -164,8 +164,10 @@ serves them).
      judged impossible there (below), and 82 were held for the comparison
      reading (below). The same readings read 8 places that other checks
      had questioned: they set 4 words (`αἵνειν` for `αἴνειν`, 974-b-51),
-     confirm 2 and leave 2 held. They also take out a comma that the print
-     does not have.
+     confirm 2 and leave 2 held. Of those 2, one has since been set by a
+     record, by editorial decision (`ἵκτιδες`, 701-a-9), and `ἵξον`
+     (701-a-46) is still held (below). They also take out a comma that
+     the print does not have.
    - **Sense numbers in cross-references** (the summary says "Sense
      number of a cross-reference"). In some cross-references the rule set
      the figure 1 where LSJ prints a sense division's Roman I, as in
@@ -225,13 +227,15 @@ serves them).
      breathing is smooth. Of the 59, the holds of 34 have since ended at
      the text's form and 7 have been set by records, by editorial
      decision (below), and 18 are still held. The same step took up 11
-     places where an earlier check of the scans had seen print unlike
-     the text: 4 records set the word the readings give (`ὅρμος` for
-     `ὄρμος`, 580-b-16; `μούνῳ` for `μούναρ`, 637-b-75), and 7 were left
-     as the text has them, 3 of them not read, for want of references.
-     Of these 7, 3 have since been set by records and one settled as the
-     text has it, by editorial decision (below); the 3 not read are still
-     left as the text has them.
+     words, at 10 places, where an earlier check of the scans had seen
+     print unlike the text: 4 records set the word the readings give
+     (`ὅρμος` for `ὄρμος`, 580-b-16; `μούνῳ` for `μούναρ`, 637-b-75),
+     and 7 words, at 6 places, were left as the text has them, 3 of them,
+     at 2 places, not read, for want of references. Of these 7, 4 have
+     since been set by records, one of them not read (`ὃς`, 649-b-60),
+     and one settled as the text has it, by editorial decision (below);
+     the other 2 not read, both at 518-b-55, are still left as the text
+     has them.
    - **More places questioned by earlier checks** (`c145812` to `c145818`;
      the summary says "read on the scans", although no rule for the
      readings settled them). The two models then read blind, as whole
@@ -318,15 +322,72 @@ serves them).
      questioned place as the text has it (`ὁμολογούντως`, 1051-b-11).
      The comparison reading could not read 3 of the 35 for want of
      references (520-a-17, 551-b-25, 1396-a-55), and no reading can tell
-     the 1 at 48-a-56 from I, so at these 4 the ground decided alone. At
-     most of the 35, sure readings of the second reading give another
-     form; at `ζῴδιον` (551-b-25) three of them give `ζᾴδιον`, so the
-     print may differ there, and if it does, the text corrects a
-     misprint. At 34 of the 35 none of the 27 records changes the text;
-     at 54-b-31 the word `ἀκρ` stands, and the record above adds the stop
-     after it.
+     the 1 at 48-a-56 from I, so at these 4 the ground decided without a
+     comparison reading (at 520-a-17 and 1396-a-55 sure readings of the
+     second reading give the text's form). At most of the 35, sure
+     readings of the second reading give another form; at `ζῴδιον`
+     (551-b-25) three of them give `ζᾴδιον`, so the print may differ
+     there, and if it does, the text corrects a misprint. At 34 of the 35
+     none of the 27 records changes the text; at 54-b-31 the word `ἀκρ`
+     stands, and the record above adds the stop after it.
+   - **Set by editorial decision again** (`c145846` to `c145896`). The
+     places questioned since, by the checks of these records and in the
+     recommendations above, with those still left as the text has them
+     (above), and four kinds of fault sought over the whole text (the
+     column of an inscription printed 1 where the lexicon cites that
+     inscription by Roman columns, an accent the language excludes at
+     its place, a sequence of letters no Greek word has or a breathing
+     on a vowel that cannot take one, and a straight quotation mark
+     before a capital) were then taken up in the same way, under
+     criteria written before any was considered, except that for each
+     of the last three kinds the three reviews checked its rule, the
+     doubtful candidates and a sample of 40 of the records it proposed,
+     not each recommendation. The criteria add one rule:
+     where the language excludes the text's form, exactly one form fits
+     the place, and no reading gives the text's form as sure, that form
+     is set by editorial decision. No scan was read for this. All 51
+     records follow the recommendation, and each rests on a ground that
+     does not rest on the readings, together with the readings where
+     there are any. They set:
+     - 27 words whose form in the text the language excludes, in 28
+       records (`ἀνίσχον`, divided over the line end at 551-b-24, takes
+       two), by the cited verse or passage, the headword, the lexicon's
+       own usage or the place of the accent: `ὄφρα` or `ὄφρ'` for the
+       OCR's `ὅφρα` or `ὅφρ'` at 15 places, `ὤν` for `ὢν` before a stop
+       at 4, `ἰὸς` for `ἴς` (1138-b-58, Il. 15. 464) and `ὃς` (649-b-60,
+       above) among them. Their summaries name the ground ("set by the
+       cited verse", "set by the cited passage", "set by the headword",
+       "set by its accent"); if the print has the text's form at any of
+       them, the text corrects a misprint there, and no print reading is
+       recorded;
+     - 18 sorts that print I, l and 1 alike, by the sense: the column of
+       an inscription that the lexicon cites elsewhere by Roman columns,
+       at 16 places (`C. I. 2448. I. 24`, 117-a-21; `II` for `11` at
+       1153-a-80; at 684-a-75, a column of `C. I. 160`, the same citation
+       names the next column, II), where at 2 the figure 1 had been set
+       by the rule above; `cf. παρασκευή I. 3` (1141-a-93); and
+       `C. I. 5640 I, l. 37` (1391-b-69), where the second sort is l, for
+       line, since a column given twice makes no sense;
+     - 5 misprints, where two readings of the scans agree, sure, on the
+       printed form and no reading gives another: `μέγαλα` for `μεγάλα`
+       (22-a-79, 284-b-14, 375-a-9), `μιν` for `νιν` in the verse quoted
+       (Pind. P. 4. 233, 508-a-48) and `Od. 30. 301` for `Od. 20. 301`
+       (1132-a-55). The text already had the printed form, so each is
+       one record, with `error_in` `print` and the printed form as
+       `print_reading`, and its summary says "Evident misprint of the
+       print, corrected".
 
-   There are 145,845 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
+     The other places questioned, and the other places of the first
+     kind, stay as the text has them: some are closed at its form, and
+     the others wait for a reading, a further editorial decision or a
+     source that decides them. The rule for each of the other three
+     kinds failed in a check of a sample, so the rule of none of them
+     set a place, and their places stay as the text has them too, but
+     for 5 accent places that were also among the places questioned and
+     are set above (`ὤν` at 4 places and `ἀνορθοῦσθαι` for `ἄνρθοῦσθαι`
+     at 134-b-93). None of the 19 places held (Known problems) ends.
+
+   There are 145,896 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
    Each one that changes an entry's text or references is marked at that place in the entry, with the reading before it and the reason. The 23 that change no entry's text (23 entry starts set or removed: c16833-c16843, c17547-c17552, c18442-c18443, c20253-c20254, c87681, c87686) have no mark.
 4. Each entry of the lexicon is matched to its entry in the Perseus
    encoding of LSJ9 where one can be found in the same alphabetical place
@@ -400,11 +461,12 @@ letter, breathing or accent.
   of `ὖ` (1593-a-68, 1593-b-17). At 17 of the 19 the text has a form
   that a record put in place of the OCR's; at the other 2 it has the
   OCR's form. The dataset does not list them.
-- Some sense numbers in cross-references (`v. ἔχω A. 1. 6`, 873-b-73;
-  `cf. παρασκευή 1. 3`, 1141-a-93) and the first column of a few
-  inscriptions that the lexicon cites elsewhere by Roman columns
-  (`C. I. 2448. 1. 24`, 117-a-21; elsewhere `2448. III. 12`) still have
-  the figure 1 for a Roman I.
+- Some sense numbers in cross-references (`v. ἔχω A. 1. 6`, 873-b-73)
+  still have the figure 1 for a Roman I. In some citations of
+  inscriptions the figure 1 may stand for a Roman column I where the
+  text does not decide it, as in those of `C. I. 160`, whose columns the
+  lexicon cites both ways (`160. 1. 81`, 571-a-62; elsewhere
+  `160 II. 80` and `160. col. 2. 73`).
 - A headword settled with LSJ9, and the two pointer words LSJ9 decides,
   follow LSJ9 where the 1901 print differs from it, mostly in long and
   short marks, except where a later record follows the print, as at
@@ -467,7 +529,7 @@ of this repository.
 Cite the release you used, by its tag:
 
 > Henry George Liddell and Robert Scott, A Greek-English Lexicon, 8th
-> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-12`
+> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-12.1`
 > (2026-12-12), https://github.com/open-greek/lexicon-lsj8.
 
 `CITATION.cff` has the same in machine-readable form. Cite an entry by its

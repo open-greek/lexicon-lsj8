@@ -1322744,6 +1322744,1113 @@
      "text": "ἂ"
     }
    }
+  },
+  {
+   "id": "lsj8-1901-c145819",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 8,
+    "col": "a",
+    "line": 77,
+    "offset": 57
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Column number of an inscription, misread by the OCR as a number: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 8,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 30
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 8,
+     "col": "a",
+     "line": 77,
+     "offset": 57
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145820",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 21,
+    "col": "a",
+    "line": 53,
+    "offset": 56
+   },
+   "original": {
+    "text": "ἁ"
+   },
+   "correction": {
+    "text": "ᾱῐ"
+   },
+   "summary": "Word set by the cited verse (Soph. O. C. 1690) and the bracket's other forms: ἁδας, which record c145244 gave, for ᾱῐδας.",
+   "scan": {
+    "vol": null,
+    "page": 21,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 43
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 21,
+     "col": "a",
+     "line": 53,
+     "offset": 56
+    },
+    "original": {
+     "text": "ᾱῐ"
+    },
+    "correction": {
+     "text": "ἁ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145821",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 54,
+    "col": "b",
+    "line": 31,
+    "offset": 67
+   },
+   "original": {
+    "text": ""
+   },
+   "correction": {
+    "text": "."
+   },
+   "summary": "Stop after the abbreviation, left out by the OCR, set by the lexicon's usage: ἀκρ for ἀκρ. (with the stop).",
+   "scan": {
+    "vol": null,
+    "page": 54,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 76
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 54,
+     "col": "b",
+     "line": 31,
+     "offset": 67
+    },
+    "original": {
+     "text": "."
+    },
+    "correction": {
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145822",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 134,
+    "col": "b",
+    "line": 90,
+    "offset": 57
+   },
+   "original": {
+    "text": ""
+   },
+   "correction": {
+    "text": "ο"
+   },
+   "summary": "Word set by the headword ἐπανορθόω: ἐπανρθόω, which record c145247 gave, for ἐπανορθόω.",
+   "scan": {
+    "vol": null,
+    "page": 134,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 156
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 134,
+     "col": "b",
+     "line": 90,
+     "offset": 57
+    },
+    "original": {
+     "text": "ο"
+    },
+    "correction": {
+     "text": ""
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145823",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 221,
+    "col": "b",
+    "line": 20,
+    "offset": 25
+   },
+   "original": {
+    "text": "ἱ"
+   },
+   "correction": {
+    "text": "ΐ"
+   },
+   "summary": "Genitive ending set by the lexicon's usage: ἱδος, which record c145358 gave, for ΐδος.",
+   "scan": {
+    "vol": null,
+    "page": 221,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 243
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 221,
+     "col": "b",
+     "line": 20,
+     "offset": 25
+    },
+    "original": {
+     "text": "ΐ"
+    },
+    "correction": {
+     "text": "ἱ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145824",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 296,
+    "col": "b",
+    "line": 30,
+    "offset": 40
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Column number of an inscription, set as a citation's number by record c88868: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 296,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 318
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 296,
+     "col": "b",
+     "line": 30,
+     "offset": 40
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145825",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 487,
+    "col": "b",
+    "line": 87,
+    "offset": 27
+   },
+   "original": {
+    "text": "ποδὶ"
+   },
+   "correction": {
+    "text": "πόδ'"
+   },
+   "summary": "Word set by the cited verse (Ar. Eccl. 346): ποδὶ for πόδ'.",
+   "scan": {
+    "vol": null,
+    "page": 487,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 509
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 487,
+     "col": "b",
+     "line": 87,
+     "offset": 27
+    },
+    "original": {
+     "text": "πόδ'"
+    },
+    "correction": {
+     "text": "ποδὶ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145826",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 495,
+    "col": "b",
+    "line": 53,
+    "offset": 55
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Column number of an inscription, misread by the OCR as a number: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 495,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 517
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 495,
+     "col": "b",
+     "line": 53,
+     "offset": 55
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145827",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 648,
+    "col": "b",
+    "line": 14,
+    "offset": 55
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Column number of an inscription, misread by the OCR as a number: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 648,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 670
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 648,
+     "col": "b",
+     "line": 14,
+     "offset": 55
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145828",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 701,
+    "col": "a",
+    "line": 9,
+    "offset": 55
+   },
+   "original": {
+    "text": "ἴ"
+   },
+   "correction": {
+    "text": "ἵ"
+   },
+   "summary": "Word set by the line's sense (the feminine of ἵκτης): ἴκτιδες, which record c119723 gave, for ἵκτιδες.",
+   "scan": {
+    "vol": null,
+    "page": 701,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 723
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 701,
+     "col": "a",
+     "line": 9,
+     "offset": 55
+    },
+    "original": {
+     "text": "ἵ"
+    },
+    "correction": {
+     "text": "ἴ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145829",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 702,
+    "col": "b",
+    "line": 36,
+    "offset": 4
+   },
+   "original": {
+    "text": "ῑ"
+   },
+   "correction": {
+    "text": "ῐ"
+   },
+   "summary": "Headword's quantity mark set from LSJ9 by record c11317, corrected to the print: ἱμᾰτῑδάριον for ἱμᾰτῐδάριον.",
+   "scan": {
+    "vol": null,
+    "page": 702,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 724
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 702,
+     "col": "b",
+     "line": 36,
+     "offset": 4
+    },
+    "original": {
+     "text": "ῐ"
+    },
+    "correction": {
+     "text": "ῑ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145830",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 726,
+    "col": "a",
+    "line": 62,
+    "offset": 40
+   },
+   "original": {
+    "text": "ὢ"
+   },
+   "correction": {
+    "text": "ὤ"
+   },
+   "summary": "Word set by its accent before a comma: ὢν for ὤν.",
+   "scan": {
+    "vol": null,
+    "page": 726,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 748
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 726,
+     "col": "a",
+     "line": 62,
+     "offset": 40
+    },
+    "original": {
+     "text": "ὤ"
+    },
+    "correction": {
+     "text": "ὢ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145831",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 912,
+    "col": "b",
+    "line": 72,
+    "offset": 0
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Column number of an inscription, misread by the OCR as a number: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 912,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 934
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 912,
+     "col": "b",
+     "line": 72,
+     "offset": 0
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145832",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 943,
+    "col": "b",
+    "line": 4,
+    "offset": 16
+   },
+   "original": {
+    "text": "ῶ"
+   },
+   "correction": {
+    "text": "ό"
+   },
+   "summary": "Word set by the headword μεσόω: μεσῶω, which record c145265 gave, for μεσόω.",
+   "scan": {
+    "vol": null,
+    "page": 943,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 965
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 943,
+     "col": "b",
+     "line": 4,
+     "offset": 16
+    },
+    "original": {
+     "text": "ό"
+    },
+    "correction": {
+     "text": "ῶ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145833",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1038,
+    "col": "a",
+    "line": 82,
+    "offset": 19
+   },
+   "original": {
+    "text": "ύ"
+   },
+   "correction": {
+    "text": "ό"
+   },
+   "summary": "Word set by the headword ὀκλᾰδόν: ὀκλαδύν, which record c145267 gave, for ὀκλαδόν.",
+   "scan": {
+    "vol": null,
+    "page": 1038,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1060
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1038,
+     "col": "a",
+     "line": 82,
+     "offset": 19
+    },
+    "original": {
+     "text": "ό"
+    },
+    "correction": {
+     "text": "ύ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145834",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1099,
+    "col": "a",
+    "line": 22,
+    "offset": 33
+   },
+   "original": {
+    "text": "ἴ"
+   },
+   "correction": {
+    "text": "ἲ"
+   },
+   "summary": "Word set by the cited verse (Il. 15. 383): ἴς for ἲς.",
+   "scan": {
+    "vol": null,
+    "page": 1099,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1121
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1099,
+     "col": "a",
+     "line": 22,
+     "offset": 33
+    },
+    "original": {
+     "text": "ἲ"
+    },
+    "correction": {
+     "text": "ἴ"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145835",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1141,
+    "col": "b",
+    "line": 69,
+    "offset": 72
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Sense number of a cross-reference, misread by the OCR as a number: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 1141,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1163
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1141,
+     "col": "b",
+     "line": 69,
+     "offset": 72
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145836",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1143,
+    "col": "b",
+    "line": 30,
+    "offset": 55
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Sense number of a cross-reference, misread by the OCR as a number: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 1143,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1165
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1143,
+     "col": "b",
+     "line": 30,
+     "offset": 55
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145837",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1160,
+    "col": "b",
+    "line": 88,
+    "offset": 45
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Column number of an inscription, set as a citation's number by record c92273: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 1160,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1182
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1160,
+     "col": "b",
+     "line": 88,
+     "offset": 45
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145838",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1187,
+    "col": "a",
+    "line": 49,
+    "offset": 22
+   },
+   "original": {
+    "text": "α"
+   },
+   "correction": {
+    "text": "ά"
+   },
+   "summary": "Word set by the cited passage (Arist. Pol. 7. 2, 11): φορβειαν, which record c135855 gave, for φορβειάν.",
+   "scan": {
+    "vol": null,
+    "page": 1187,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1209
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1187,
+     "col": "a",
+     "line": 49,
+     "offset": 22
+    },
+    "original": {
+     "text": "ά"
+    },
+    "correction": {
+     "text": "α"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145839",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1216,
+    "col": "a",
+    "line": 76,
+    "offset": 32
+   },
+   "original": {
+    "text": "ι"
+   },
+   "correction": {
+    "text": "ῑ"
+   },
+   "summary": "Word set by the line's sense and the headword Πῖσα: Πισα, which record c145380 gave, for Πῑσα.",
+   "scan": {
+    "vol": null,
+    "page": 1216,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1238
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1216,
+     "col": "a",
+     "line": 76,
+     "offset": 32
+    },
+    "original": {
+     "text": "ῑ"
+    },
+    "correction": {
+     "text": "ι"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145840",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1352,
+    "col": "a",
+    "line": 61,
+    "offset": 63
+   },
+   "original": {
+    "text": "\""
+   },
+   "correction": {
+    "text": ""
+   },
+   "summary": "Quotation mark read by the OCR from the capital's marks, set by the lexicon's usage: \"Ὄλβ. for Ὄλβ.",
+   "scan": {
+    "vol": null,
+    "page": 1352,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1374
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1352,
+     "col": "a",
+     "line": 61,
+     "offset": 63
+    },
+    "original": {
+     "text": ""
+    },
+    "correction": {
+     "text": "\""
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145841",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1390,
+    "col": "a",
+    "line": 63,
+    "offset": 19
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Column number of an inscription, set as a citation's number by record c93188: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 1390,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1410
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1390,
+     "col": "a",
+     "line": 63,
+     "offset": 19
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145842",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1391,
+    "col": "b",
+    "line": 39,
+    "offset": 36
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Column number of an inscription, set as a citation's number by record c93193: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 1391,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1411
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1391,
+     "col": "b",
+     "line": 39,
+     "offset": 36
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145843",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1391,
+    "col": "b",
+    "line": 64,
+    "offset": 61
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Column number of an inscription, misread by the OCR as a number: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 1391,
+    "col": "b",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1411
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1391,
+     "col": "b",
+     "line": 64,
+     "offset": 61
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145844",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1453,
+    "col": "a",
+    "line": 52,
+    "offset": 31
+   },
+   "original": {
+    "text": "1"
+   },
+   "correction": {
+    "text": "I"
+   },
+   "summary": "Column number of an inscription, misread by the OCR as a number: 1 for I.",
+   "scan": {
+    "vol": null,
+    "page": 1453,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1473
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1453,
+     "col": "a",
+     "line": 52,
+     "offset": 31
+    },
+    "original": {
+     "text": "I"
+    },
+    "correction": {
+     "text": "1"
+    }
+   }
+  },
+  {
+   "id": "lsj8-1901-c145845",
+   "kind": "text",
+   "error_in": "encoding",
+   "target": {
+    "page": 1753,
+    "col": "a",
+    "line": 83,
+    "offset": 13
+   },
+   "original": {
+    "text": "η"
+   },
+   "correction": {
+    "text": "ῃ"
+   },
+   "summary": "Word set by the cited passage (Arist. Metaph. 1. 10, 2): ψελλιζομένη for ψελλιζομένῃ.",
+   "scan": {
+    "vol": null,
+    "page": 1753,
+    "col": "a",
+    "id": "greekenglishlex00lidduoft",
+    "leaf": 1773
+   },
+   "date": "2026-12-11",
+   "inverse": {
+    "kind": "text",
+    "target": {
+     "page": 1753,
+     "col": "a",
+     "line": 83,
+     "offset": 13
+    },
+    "original": {
+     "text": "ῃ"
+    },
+    "correction": {
+     "text": "η"
+    }
+   }
   }
  ]
 }

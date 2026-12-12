@@ -11,7 +11,7 @@ edition, revised throughout (Oxford: Clarendon Press, 1897), in the
 printing of 1901: the lexicon, pages 1 to 1774, and the Addenda, pages
 1774 to 1776, as structured data. Every entry is a JSON object with its
 text, its sense labels, its cross-references and the page, column and line
-where it is printed. This is release `lsj8-2026-12-11`, with 99,844
+where it is printed. This is release `lsj8-2026-12-12`, with 99,844
 entries: 99,552 from the lexicon and 292
 from the Addenda.
 
@@ -118,7 +118,7 @@ serves them).
      was used, it was tested on a random sample of 300 of its places, each
      read blind on the scans with the whole citation in view: 298 were
      settled, all to the rule's form. Later records set the Roman I back
-     at 47 of its places (below).
+     at 51 of its places (below).
    - **A magnified re-reading** (the summary says "read again on the
      scans") of the records of these readings, by Claude Opus 5.5 on
      crops more magnified than the first readings', twice at different
@@ -176,10 +176,12 @@ serves them).
      word, or where other reviews had found one. 46 records set the Roman
      I where both judged it a sense division, or, at 1386-b-19, the column
      of an inscription, and one more sets both figures of "ὑποκορίζομαι
-     I. 1" (1659-a-75). 438 stand as numbers: 436 where both judged so,
-     and 2 of the 3 where the two differed or one gave no judgement, which
-     more reviewers then judged numbers. The third (48-a-56) is held: two
-     of its four reviewers were not sure.
+     I. 1" (1659-a-75). 439 stand as numbers: 436 where both judged so,
+     2 of the 3 where the two differed or one gave no judgement, which
+     more reviewers then judged numbers, and the third, `ἐπιτηδές 1. 3`
+     (48-a-56), where two of its four reviewers were not sure, by
+     editorial decision (below): the lexicon cites Buttmann's Lexilogus,
+     the work cited there, by Arabic sections.
    - **The headword abbreviation ν.** (the summary says "Headword
      abbreviation misread by the OCR as the Latin v."). In an entry whose
      headword begins with ν, LSJ abbreviates the headword as ν., which
@@ -215,33 +217,116 @@ serves them).
      then set where two reviewers (AI models) find it possible there. Of
      the 82, 19 are now settled as the text has them, one is set by a
      record (`10/3` for `10/8`, 1241-b-61), 3 more were then settled as
-     the text has them by decision, and 59 are still held. At those 3 the
-     question is a breathing on υ or ρ, which the test did not cover, and
-     both passes were sure of the text's smooth breathing: `ὔσδος`
-     (1027-a-54, 1646-b-4) is an Aeolic form, which has no rough
+     the text has them by editorial decision, and 59 were held. At those
+     3 the question is a breathing on υ or ρ, which the test did not
+     cover, and both passes were sure of the text's smooth breathing:
+     `ὔσδος` (1027-a-54, 1646-b-4) is an Aeolic form, which has no rough
      breathing, and the entry of `Ρ̓άριον` (1357-a-58) says that its
-     breathing is smooth. The same step took up 11 places where an earlier
-     check of the scans had seen print unlike the text: 4 records set the
-     word the readings give (`ὅρμος` for `ὄρμος`, 580-b-16; `μούνῳ` for
-     `μούναρ`, 637-b-75), and 7 are left as the text has them (3 of these
-     were not read, for want of references).
+     breathing is smooth. Of the 59, the holds of 34 have since ended at
+     the text's form and 7 have been set by records, by editorial
+     decision (below), and 18 are still held. The same step took up 11
+     places where an earlier check of the scans had seen print unlike
+     the text: 4 records set the word the readings give (`ὅρμος` for
+     `ὄρμος`, 580-b-16; `μούνῳ` for `μούναρ`, 637-b-75), and 7 were left
+     as the text has them, 3 of them not read, for want of references.
+     Of these 7, 3 have since been set by records and one settled as the
+     text has it, by editorial decision (below); the 3 not read are still
+     left as the text has them.
    - **More places questioned by earlier checks** (`c145812` to `c145818`;
-     the summary says "read on the scans"). The two models then read
-     blind, as whole words, 8 words prepared as reference words whose
-     print the check of their boxes had seen unlike the text, the two
-     figures of `11/8 = 3 2/8` (1241-b-59) and the first word of `ὕ ὖ`
+     the summary says "read on the scans", although no rule for the
+     readings settled them). The two models then read blind, as whole
+     words, 8 words prepared as reference words whose print the check of
+     their boxes had seen unlike the text, the two figures of
+     `11/8 = 3 2/8` (1241-b-59) and the first word of `ὕ ὖ`
      (1593-b-17). The models' tests had not measured these questions, so
-     the readings settle none of them; 7 records set 7 of the 11 by
-     decision, on the readings together with a ground that does not rest
-     on them alone: the acute before an enclitic (`ἄν`, 727-a-60 and
-     1456-a-49; `ὅν`, 1097-a-75), the grave of the passage quoted (`ὃς`,
-     1098-a-64), the short α of `ἀποσχημᾰτίζω` (201-a-59), and the
-     arithmetic of the example, `11/3 = 3 2/3` (1241-b-59, where the
-     records follow the Toronto copy; whether the American Book Company
-     issue prints 8 there is left open). The other 4 are left as the text
-     has them.
+     the readings settle none of them. 7 records set 7 of the 11 by
+     editorial decision, not by a rule for the readings, on the readings
+     together with a ground that does not rest on them: the acute before
+     an enclitic (`ἄν`, 727-a-60 and 1456-a-49; `ὅν`, 1097-a-75), the
+     grave of the passage quoted (`ὃς`, 1098-a-64), the short α of
+     `ἀποσχημᾰτίζω` (201-a-59), and the arithmetic of the example,
+     `11/3 = 3 2/3` (1241-b-59, where the records follow the Toronto copy;
+     whether the American Book Company issue prints 8 there is left
+     open). The other 4 were left as the text has them; 3 of these have
+     since been set by records (below), and the first word of `ὕ ὖ` is
+     still left as the text has it.
+   - **Set by editorial decision** (`c145819` to `c145845`). For each
+     place still held after these steps, each place questioned earlier
+     that the two steps above left as the text has it, and the 12
+     figures below, an AI model then made a recommendation under
+     criteria written before any place was considered, and three
+     further reviews by the same model, each made apart from the
+     others, checked it: one on the Greek and the lexicon, one on the
+     readings, and one on the criteria. No scan was read for this. Like
+     the 7 records before them, these 27 were set by editorial
+     decision, not by a rule for the readings: 22 follow the
+     recommendation, and the other 5 (the 4 words where the text's form
+     cannot stand and the headword `ἱμᾰτῐδάριον`, below) were set where
+     it was to keep the place open. Each but one rests on a ground that
+     does not rest on the readings (Greek orthography, the passage
+     cited, the lexicon's own usage, or the sense of the line, as at
+     `Πῑσα` and `ἵκτιδες`, and at the 12 figures, where it alone
+     decides, since no reading can tell I from 1), together with the
+     readings where there are any. The headword `ἱμᾰτῐδάριον` rests on
+     the print alone: both readings are sure of the breve, and the check
+     of its box saw it too, but nothing outside them fixes the quantity,
+     and what bears on it, as the lexicon's `[-ῑδιον, Ar. ll. c.]` for
+     `ἱμᾰτίδιον` (702-b-38), favours ῑ. The summaries of the others name
+     the ground (such as "set by the cited verse", "set by the cited
+     passage", "set by the headword", "set by the lexicon's usage", "set
+     by the line's sense" or, for a figure, "Column number of an
+     inscription" or "Sense number of a cross-reference"), that of
+     `ἱμᾰτῐδάριον` says "corrected to the print", and none says "read on
+     the scans". They set:
+     - 4 words at held places where a sure reading of the comparison
+       reading gives the form, none gives the text's, and the ground
+       excludes the text's (`ΐδος`, 221-b-20; `Πῑσα`, 1216-a-76; `μεσόω`,
+       943-b-4; `ᾱῐδας`, 21-a-53), although other sure readings give
+       another form at each of them: at 2 those of the second reading or
+       the comparison reading (`ᾱΐδας` at 21-a-53, `μεσίω` at 943-b-4),
+       and at all 4 earlier ones, of the blind readings or the magnified
+       re-reading (as `ἴδος` at 221-b-20 and `Πίσα` at 1216-a-76);
+     - 4 words at held places where the text's form cannot stand, set
+       although the readings split on what the print has (`ἐπανορθόω`,
+       134-b-90; `ἵκτιδες`, 701-a-9; `ὀκλαδόν`, 1038-a-82; `φορβειάν`,
+       1187-a-49): at each, a sure reading of the second reading gives
+       the form and other sure readings another, and no sure reading of
+       the comparison reading gives it (701-a-9 was not read in it); if
+       the print differs there, the text corrects a misprint;
+     - 6 at places questioned earlier: `ὤν` before a comma (726-a-62),
+       `πόδ'` (487-b-87, Ar. Eccl. 346), `Ὄλβ.` without the quotation mark
+       the OCR read from the capital's marks (1352-a-61), `ἲς` (1099-a-22,
+       Il. 15. 383) and `ψελλιζομένῃ` (1753-a-83, Arist. Metaph. 1. 10, 2),
+       each on a sure reading (at `ἲς` another sure reading gives `ἶς`,
+       which the headword `ἴς [ῑ]` excludes, and at `ψελλιζομένῃ` an
+       earlier one gives the text's `ψελλιζομένη`, which the passage
+       quoted excludes), and the headword `ἱμᾰτῐδάριον` (702-b-36), whose
+       ῐ now follows the print where an earlier record had taken ῑ from
+       LSJ9;
+     - the stop after `ἀκρ` at 54-b-31, which the other 44 of the 45
+       `ἀκρ` standing alone in the text have;
+     - 12 figures 1 that are I by the sense, since no reading can tell
+       them apart: the column of two inscriptions (`C. I. 5594. I. 38`,
+       `5640. I. 35`), which the lexicon cites by Roman columns, at 10
+       places, 4 of them set by the rule above, and `παρασκευάζω B. I. 2`
+       (1141-b-69, 1143-b-30).
 
-   There are 145,818 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
+     The same decision ended the hold of 35 places at the text's form, on
+     a ground that admits it, where no sure reading of the comparison
+     reading gives another form or those that do disagree and the ground
+     excludes theirs, among them 48-a-56 (above), and settled one more
+     questioned place as the text has it (`ὁμολογούντως`, 1051-b-11).
+     The comparison reading could not read 3 of the 35 for want of
+     references (520-a-17, 551-b-25, 1396-a-55), and no reading can tell
+     the 1 at 48-a-56 from I, so at these 4 the ground decided alone. At
+     most of the 35, sure readings of the second reading give another
+     form; at `ζῴδιον` (551-b-25) three of them give `ζᾴδιον`, so the
+     print may differ there, and if it does, the text corrects a
+     misprint. At 34 of the 35 none of the 27 records changes the text;
+     at 54-b-31 the word `ἀκρ` stands, and the record above adds the stop
+     after it.
+
+   There are 145,845 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
    Each one that changes an entry's text or references is marked at that place in the entry, with the reading before it and the reason. The 23 that change no entry's text (23 entry starts set or removed: c16833-c16843, c17547-c17552, c18442-c18443, c20253-c20254, c87681, c87686) have no mark.
 4. Each entry of the lexicon is matched to its entry in the Perseus
    encoding of LSJ9 where one can be found in the same alphabetical place
@@ -302,30 +387,37 @@ letter, breathing or accent.
   (Arabic, Hebrew) where the OCR misread Greek.
 - The `no-accent` and `lsj9-key` entries have not all been read on the
   scans.
-- 62 places are held: 61 because the readings of the scans do not
-  settle them, most often because a reader was not sure, or because the
-  question, mostly the breathing of a word of one or two letters, is one
-  on which the test did not show both readers reliable; and 1 figure
-  (next). At most of them the text is the record's; at the others it is
-  the earlier form. The dataset does not list them.
-- 1 figure that the rule for figures and letters that look alike set to
-  1 is held (48-a-56), because two of its four reviewers were not sure;
-  its text keeps the 1. Some sense numbers in
-  cross-references (`v. ἔχω A. 1. 6`, 873-b-73) and the column numbers of
-  a few inscriptions (`C. I. 5594. 1. 38`) also still have the figure 1
-  for a Roman I.
+- 19 places are held, where the readings of the scans, with what the
+  language, the passage cited and the lexicon's own usage show, do not
+  settle what the print has. At 10 the sure readings differ: some give
+  the text's form, which those grounds require, and some a form they
+  exclude, so whether the print has a misprint there is open (among them
+  `μεγάλα`, 178-a-90, `κόπρῳ`, 760-a-32, and `ὄφρα`, 1548-b-60). At 3
+  those grounds exclude the text's form (`ἵξον`, 701-a-46; `κλαύσᾰρα`,
+  811-a-62; `φῷδων`, 1703-b-59), but the readings do not settle the
+  other form, or its marks do not pass the checks (above). At the other
+  6 nothing outside the readings fixes the form, as with the breathing
+  of `ὖ` (1593-a-68, 1593-b-17). At 17 of the 19 the text has a form
+  that a record put in place of the OCR's; at the other 2 it has the
+  OCR's form. The dataset does not list them.
+- Some sense numbers in cross-references (`v. ἔχω A. 1. 6`, 873-b-73;
+  `cf. παρασκευή 1. 3`, 1141-a-93) and the first column of a few
+  inscriptions that the lexicon cites elsewhere by Roman columns
+  (`C. I. 2448. 1. 24`, 117-a-21; elsewhere `2448. III. 12`) still have
+  the figure 1 for a Roman I.
 - A headword settled with LSJ9, and the two pointer words LSJ9 decides,
   follow LSJ9 where the 1901 print differs from it, mostly in long and
-  short marks. The magnified re-reading disputed 21 headwords to which
-  records had given LSJ9's form; the records stayed, under the rule that
-  LSJ9 decides a headword the readings disagree on. The second reading
-  of the held places gives that form at 18 of them, among them
-  `ἄ-λειπτος` (58-a-89), `ἁδροσύνη` (24-a-29), `βαΐα` (271-b-78) and
-  `ἷμα` (702-a-54). The comparison reading gives it at `ὔσδος`
-  (1646-b-4), whose hold was then ended by decision (above). The other 2
-  still keep LSJ9's form: at `ἕλκᾰνον` (455-a-29) and `ἐντᾰράσσω`
-  (486-b-1) the readings give a form no word has. The summaries of all
-  21 say "read on the scans".
+  short marks, except where a later record follows the print, as at
+  `ἱμᾰτῐδάριον` (702-b-36, above). The magnified re-reading disputed 21
+  headwords to which records had given LSJ9's form; the records stayed,
+  under the rule that LSJ9 decides a headword the readings disagree on.
+  The second reading of the held places gives that form at 18 of them,
+  among them `ἄ-λειπτος` (58-a-89), `ἁδροσύνη` (24-a-29), `βαΐα`
+  (271-b-78) and `ἷμα` (702-a-54). The comparison reading gives it at
+  `ὔσδος` (1646-b-4), whose hold was then ended by editorial decision
+  (above). The other 2 still keep LSJ9's form: at `ἕλκᾰνον` (455-a-29) and
+  `ἐντᾰράσσω` (486-b-1) the readings give a form no word has. The
+  summaries of all 21 say "read on the scans".
 - Where the indent of a line could not be measured (about one line in
   twenty), or was measured wrong, an entry can start in the wrong place or
   a derivative can be run into the entry before it.
@@ -375,8 +467,8 @@ of this repository.
 Cite the release you used, by its tag:
 
 > Henry George Liddell and Robert Scott, A Greek-English Lexicon, 8th
-> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-11`
-> (2026-12-11), https://github.com/open-greek/lexicon-lsj8.
+> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-12`
+> (2026-12-12), https://github.com/open-greek/lexicon-lsj8.
 
 `CITATION.cff` has the same in machine-readable form. Cite an entry by its
 id and the release.

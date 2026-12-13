@@ -11,7 +11,7 @@ edition, revised throughout (Oxford: Clarendon Press, 1897), in the
 printing of 1901: the lexicon, pages 1 to 1774, and the Addenda, pages
 1774 to 1776, as structured data. Every entry is a JSON object with its
 text, its sense labels, its cross-references and the page, column and line
-where it is printed. This is release `lsj8-2026-12-12.1`, with 99,844
+where it is printed. This is release `lsj8-2026-12-13`, with 99,844
 entries: 99,552 from the lexicon and 292
 from the Addenda.
 
@@ -382,12 +382,65 @@ serves them).
      the others wait for a reading, a further editorial decision or a
      source that decides them. The rule for each of the other three
      kinds failed in a check of a sample, so the rule of none of them
-     set a place, and their places stay as the text has them too, but
-     for 5 accent places that were also among the places questioned and
-     are set above (`ὤν` at 4 places and `ἀνορθοῦσθαι` for `ἄνρθοῦσθαι`
-     at 134-b-93). None of the 19 places held (Known problems) ends.
+     set a place, and their places were left as the text has them too,
+     but for 5 accent places that were also among the places questioned
+     and are set above (`ὤν` at 4 places and `ἀνορθοῦσθαι` for
+     `ἄνρθοῦσθαι` at 134-b-93), until narrower rules for the same kinds
+     were checked (below). None of the 19 places held (Known problems)
+     ends.
+   - **Set by editorial decision on narrower rules** (`c145897` to
+     `c146110`). An AI model then split each of those three kinds into
+     narrow rules, 28 in all, each written before the text was swept for
+     it, and swept the text; two amendments to the rules of one kind,
+     made after a first pass, only narrowed them. Three further reviews
+     by the same model, each made apart from the others, checked each of
+     the 25 rules that found places: one on the Greek and the lexicon,
+     one on the files and the text, and one on the criteria, each over
+     all the records the rule proposed, or 100 of them where it proposed
+     more. A rule passed only where at least two of the three found it
+     sound and none found a failure of any kind, in a record or in its
+     evidence. 10 passed at first, and 4 more, whose checks had found
+     faults in the evidence their records give, not in the changes,
+     passed when the evidence was corrected and checked again. By
+     editorial decision, 214 records set all the places of 13 of these
+     rules, under the rule above; for each of the 13, all three reviews
+     found it sound. No scan was read for this. They set:
+     - 171 stray quotation marks, deleted: 168 before a capital that has
+       its own breathing, a word or abbreviation the lexicon prints
+       elsewhere without the mark (`"Ἕκτωρ` for `Ἕκτωρ`, 4-b-83), and 3
+       joined to what stands before them, a word, an abbreviation or the
+       omission mark (`φρένας" Ἕκτορι`, 323-a-88);
+     - 15 quotation marks that the OCR read for the marks of the capital
+       after them, replaced by those marks: the breathing and accent of
+       a bare capital at 10 places (`"Εκτορος` for `Ἕκτορος`, 215-a-23),
+       the accent of a capital that has its breathing at 3 (`"Ἑλληνα`
+       for `Ἕλληνα`, 456-b-53), and, with Latin letters for Greek,
+       `"Hpas` for `Ἥρας` at 2;
+     - 7 quotation marks that took the word space, replaced by a space
+       (`Diphil."Ἄγν.` for `Diphil. Ἄγν.`, 967-b-80, and `.."Ἕκτορα` for
+       `.. Ἕκτορα`, 401-a-56);
+     - 21 accents and breathings that the language excludes at their
+       places: 15 circumflexes that the accent law excludes (`πλῶω` for
+       `πλώω`, 1230-b-37; `ζῶει` for `ζώει` at 2 places; `δεῖελίη` for
+       `δειελίη`, 328-b-12, with two accents; at 2, the ω becomes ο too,
+       as the headword of the verb in -όω has it: `ἄρῶω` for `ἀρόω`,
+       300-b-88, and `κορυφῶω` for `κορυφόω`, 834-b-80), 2 graves before
+       a stop or a comma (`νεαρὸς.` for `νεαρός.`, 999-a-48), 3
+       breathings on a genitive ending printed apart, which does not
+       start a word (`ἦρος` for `ῆρος`, 743-b-16), and a breathing on
+       the second vowel of a word that has a diaeresis there
+       (`ἐὐσσελμος` for `ἐΰσσελμος`, 1380-b-78).
 
-   There are 145,896 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
+     Of the other 15 rules, 11 failed their checks and 3 found no place,
+     and they set nothing. The fifteenth passed but is not set: a grave
+     on a preposition before an unaccented indefinite (`πρὸς τι` for
+     `πρός τι`), at 1,428 places, may be the 1901 print's own
+     convention, and it waits for a reading of the print at a sample of
+     those places. Their places, and the other places of the three
+     kinds, stay as the text has them. None of the 19 places held
+     (Known problems) ends.
+
+   There are 146,110 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
    Each one that changes an entry's text or references is marked at that place in the entry, with the reading before it and the reason. The 23 that change no entry's text (23 entry starts set or removed: c16833-c16843, c17547-c17552, c18442-c18443, c20253-c20254, c87681, c87686) have no mark.
 4. Each entry of the lexicon is matched to its entry in the Perseus
    encoding of LSJ9 where one can be found in the same alphabetical place
@@ -529,8 +582,8 @@ of this repository.
 Cite the release you used, by its tag:
 
 > Henry George Liddell and Robert Scott, A Greek-English Lexicon, 8th
-> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-12.1`
-> (2026-12-12), https://github.com/open-greek/lexicon-lsj8.
+> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-13`
+> (2026-12-13), https://github.com/open-greek/lexicon-lsj8.
 
 `CITATION.cff` has the same in machine-readable form. Cite an entry by its
 id and the release.

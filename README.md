@@ -11,7 +11,7 @@ edition, revised throughout (Oxford: Clarendon Press, 1897), in the
 printing of 1901: the lexicon, pages 1 to 1774, and the Addenda, pages
 1774 to 1776, as structured data. Every entry is a JSON object with its
 text, its sense labels, its cross-references and the page, column and line
-where it is printed. This is release `lsj8-2026-12-13`, with 99,844
+where it is printed. This is release `lsj8-2026-12-13.1`, with 99,844
 entries: 99,552 from the lexicon and 292
 from the Addenda.
 
@@ -439,8 +439,57 @@ serves them).
      those places. Their places, and the other places of the three
      kinds, stay as the text has them. None of the 19 places held
      (Known problems) ends.
+   - **Set by editorial decision on two more kinds** (`c146111` to
+     `c146422`). Two more kinds of fault were then sought over the whole
+     text in the same way: the form of sigma (σ at the end of a word, ς
+     inside one), and a straight mark or a spacing breathing before a
+     capital that lacks its own breathing, which the OCR read from the
+     capital's breathing. The 11 rules of the three kinds above that had
+     failed were written again from what their failures showed. An AI
+     model wrote narrow rules for these, 29 in all, and swept the text;
+     17 were written before the text was swept for them, and the other
+     12, written after the results they answer, all failed or found no
+     place. One more, written before the sweep, was stopped by a first
+     check of its places and replaced by a narrower one, one of the 12.
+     Three further reviews by the same model, each made apart from the
+     others, checked each of the 25 rules that found places, as above,
+     each over all the records the rule proposed, or 100 of them where
+     it proposed more, and checked 8 single places that earlier checks
+     had questioned. 4 rules passed, and for each, all three reviews
+     found it sound. The evidence of the records of 3 of them was then
+     made again by one procedure for each kind, to name every reading,
+     among them some that a review had found left out, and checked again
+     each time by three further reviews, which found no failure in these
+     records; that of the fourth, 10 abbreviations, was made again after
+     the decision, to list every form of their letters. The other 21
+     failed and 4 found no place; they set nothing, and their places
+     stay as the text has them. By editorial decision, 312 records set
+     all the places of the 4 rules and 3 of the single places, under the
+     rule above. No scan was read for this. They set:
+     - 278 marks before a capital, taken onto the capital as its
+       breathing: 267 spacing smooth breathings before a bare capital
+       (`᾿Ακαδημείας` for `Ἀκαδημείας`, 13-b-50), 256 of them before Α,
+       10 in abbreviations (`῾Ραπ.` for `Ῥαπ.`, 168-b-60; `'Αττ.` for
+       `Ἀττ.`, 246-b-2, with a straight mark), and `'Εκάτη` for `Ἑκάτη`
+       (334-b-21), by the headword;
+     - 33 sigmas: 31 σ at the end of a word before a comma, a closing
+       bracket or a semicolon, set to ς (`κάχρυσ` for `κάχρυς`,
+       575-b-55, and at 4 more places), `βαρβάροισ θ’` for
+       `βαρβάροις θ’` (1227-a-47), in a verse the lexicon quotes with ς
+       at 965-b-69, and ς inside a word set to σ (`ἐκδίδοςθαι` for
+       `ἐκδίδοσθαι`, 432-a-12);
+     - `μέγαρα` for `μεγάλα` (405-a-86, Hdt. 5. 124), set by editorial
+       decision, as 4 words were above, although the readings split on
+       what the print has: all five, sure, give λ, three `μέγαλα` and
+       two `μεγάλα`, and `μέγαλα` is no form of μέγας. The rule above
+       reaches `μέγαρα`, a Greek word that the construction and the
+       passage cited exclude there, only by extension, as reviews found;
+       if the print has `μέγαλα`, the text corrects a misprint there.
 
-   There are 146,110 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
+     Of the other 5 single places, 4 stay as the text has them, and one
+     is no error. None of the 19 places held (Known problems) ends.
+
+   There are 146,422 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
    Each one that changes an entry's text or references is marked at that place in the entry, with the reading before it and the reason. The 23 that change no entry's text (23 entry starts set or removed: c16833-c16843, c17547-c17552, c18442-c18443, c20253-c20254, c87681, c87686) have no mark.
 4. Each entry of the lexicon is matched to its entry in the Perseus
    encoding of LSJ9 where one can be found in the same alphabetical place
@@ -582,7 +631,7 @@ of this repository.
 Cite the release you used, by its tag:
 
 > Henry George Liddell and Robert Scott, A Greek-English Lexicon, 8th
-> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-13`
+> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-13.1`
 > (2026-12-13), https://github.com/open-greek/lexicon-lsj8.
 
 `CITATION.cff` has the same in machine-readable form. Cite an entry by its

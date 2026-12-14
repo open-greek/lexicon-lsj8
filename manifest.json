@@ -226,8 +226,8 @@
     "last_seq": 500,
     "first_key": "α",
     "last_key": "ἀγκυροβολέω",
-    "bytes": 743560,
-    "sha256": "7c8e212183c5a81cba271a27e48b586cc264c2b33388f0726461026186e3902b"
+    "bytes": 743990,
+    "sha256": "9550f11a0b684c23e62e3b29984ec4f6c8e7972e893a613af1f517150fb33959"
    },
    {
     "file": "entries/0002.jsonl",
@@ -236,8 +236,8 @@
     "last_seq": 1000,
     "first_key": "ἀγκυροβόλιον",
     "last_key": "ἀδελφιδῆ",
-    "bytes": 725800,
-    "sha256": "6b26569af4fe8618117f30b93a63d00da605d3cfd97f8d0426f4a5209781f249"
+    "bytes": 728858,
+    "sha256": "0459423445772e7240a13397db874762bc4fc4324e4bc074a882481a86b7f13c"
    },
    {
     "file": "entries/0003.jsonl",
@@ -246,8 +246,8 @@
     "last_seq": 1500,
     "first_key": "ἀδελφίδιον",
     "last_key": "ἀερόφοιτος",
-    "bytes": 607550,
-    "sha256": "3b7d76c65de2d998ac9a2801c3ff08e8614374bc7cd074a73db0ae717c0fa233"
+    "bytes": 609324,
+    "sha256": "fd90acf40dc4e5ac3889db8fddabee9fbd02015a32de18d3851b57002611f7bc"
    },
    {
     "file": "entries/0004.jsonl",
@@ -256,8 +256,8 @@
     "last_seq": 2000,
     "first_key": "ἀεροφόρητος",
     "last_key": "αἰθροβολέω",
-    "bytes": 636163,
-    "sha256": "bf486ff7fd15214a244bc5cc672fd84f7da11ad9dd0d47a3fd902260b60ab036"
+    "bytes": 637045,
+    "sha256": "af4e17e24e1ea6875d39e94c075d3e0cf2147c40f590f140852a8eef5af85f83"
    },
    {
     "file": "entries/0005.jsonl",
@@ -266,8 +266,8 @@
     "last_seq": 2500,
     "first_key": "αἰθροδόνητος",
     "last_key": "ἀκανθοπλήξ",
-    "bytes": 691645,
-    "sha256": "c8998cbc398fd2f499a0aaa18be51b72f0e7703ae2559916ad703ef7f836e519"
+    "bytes": 693843,
+    "sha256": "21886f5408a57ae7640059c3265c418d60834fb4c126070d901f67592a8ab34d"
    },
    {
     "file": "entries/0006.jsonl",
@@ -276,8 +276,8 @@
     "last_seq": 3000,
     "first_key": "ἄκανθος",
     "last_key": "ἀκριτόγυιος",
-    "bytes": 631393,
-    "sha256": "70b8c7421e9f872504d2bd1329a5ed392d1eeaa23c39d88ad381a22e01f13c70"
+    "bytes": 632699,
+    "sha256": "75b8d27273db1c19abfbf36b9c70b454a9d5151eccb25e2a93ab869cdc5c56f3"
    },
    {
     "file": "entries/0007.jsonl",
@@ -286,8 +286,8 @@
     "last_seq": 3500,
     "first_key": "ἀκριτόδακρυς",
     "last_key": "ἀλημοσύνη",
-    "bytes": 687334,
-    "sha256": "3146199bd1fd191e1dbc287ee339e24b6085e7d7cca4ac6991be728a468fe225"
+    "bytes": 687774,
+    "sha256": "5f374b1dda5a70ccbbe3eaf0e4729b12b76e45245152aff9b97b4f2853e97a1f"
    },
    {
     "file": "entries/0008.jsonl",
@@ -296,8 +296,8 @@
     "last_seq": 4000,
     "first_key": "ἀλήμων",
     "last_key": "ἄλυρος",
-    "bytes": 747327,
-    "sha256": "3677e71426d16c946c3c74ad7e1a6b4c9d19b5f9230ac45d80d40c27d17b64dc"
+    "bytes": 747547,
+    "sha256": "377bcb839df144642a4fe91e35ca1215a7baa5382a6a9c0adc417fb887b1d0eb"
    },
    {
     "file": "entries/0009.jsonl",
@@ -306,8 +306,8 @@
     "last_seq": 4500,
     "first_key": "ἄλυς",
     "last_key": "ἀμμοφανής",
-    "bytes": 781945,
-    "sha256": "9e41864a15164b993d8e72dad2e92040f24780c28a6ec9faee94b0b74d217165"
+    "bytes": 785435,
+    "sha256": "867a7ba32d4d5b8986a8e787570908e22c74aa7b199e8ec5d20a30af560e44c4"
    },
    {
     "file": "entries/0010.jsonl",
@@ -316,8 +316,8 @@
     "last_seq": 5000,
     "first_key": "ἀμμόχρυσος",
     "last_key": "ἀμφινάω",
-    "bytes": 682622,
-    "sha256": "7cf57be9fa7f2fa0e83d499d8a6fd380201227254c3e90f618c82afc8291d787"
+    "bytes": 682840,
+    "sha256": "da49da85989af331897c69580fc04362d1dc0018297e259f83fcc3301cbd3338"
    },
    {
     "file": "entries/0011.jsonl",
@@ -326,8 +326,8 @@
     "last_seq": 5500,
     "first_key": "ἀμφινεικής",
     "last_key": "ἀναθρώσκω",
-    "bytes": 725792,
-    "sha256": "7c0014b32c9f0709106b74fe66c1dbd9e16ea94263e3ca63651a2a66bdd65791"
+    "bytes": 727102,
+    "sha256": "91478dd83a5ee46d510c22c2a6932a6167f305747c1c2c3e30884d1db8c50abe"
    },
    {
     "file": "entries/0012.jsonl",
@@ -336,8 +336,8 @@
     "last_seq": 6000,
     "first_key": "ἀναθυάω",
     "last_key": "ἀνάπηρος",
-    "bytes": 629654,
-    "sha256": "f82fce19e944838073f09802393e68ec59af8c81864a1c5c56d05745219b40cd"
+    "bytes": 630768,
+    "sha256": "ec4626f97abffa1d6980e2e2f3178f1be1af0c96e979a87874fd53f0bf96516a"
    },
    {
     "file": "entries/0013.jsonl",
@@ -346,8 +346,8 @@
     "last_seq": 6500,
     "first_key": "ἀναπιδύω",
     "last_key": "ἀναχλιαίνω",
-    "bytes": 652728,
-    "sha256": "2e1f91c2b9daedca375f114ffb151ce19d3c11085fb3d9a87275abcd14be2788"
+    "bytes": 654056,
+    "sha256": "c2e816d215c46592e1953debe8c4182233175ea11a7343db613f49e25c2655fd"
    },
    {
     "file": "entries/0014.jsonl",
@@ -356,8 +356,8 @@
     "last_seq": 7000,
     "first_key": "ἀναχνοαίνομαι",
     "last_key": "ἀνεπίδυτος",
-    "bytes": 567835,
-    "sha256": "dabd0f6ad5ae1c647d980be0081398cc6648f6a719d2eac34025031e56f3c628"
+    "bytes": 568481,
+    "sha256": "65f444ec7599fe7ee0ba3c30bf52c81f1852246830bc201955ad8689222343e2"
    },
    {
     "file": "entries/0015.jsonl",
@@ -366,8 +366,8 @@
     "last_seq": 7500,
     "first_key": "ἀνεπιείκεια",
     "last_key": "ἀνθρωπόσχημος",
-    "bytes": 681176,
-    "sha256": "a4a119024766c84f442961455a182ad2df9c4c86bfccab85d881bb7edebe3fe4"
+    "bytes": 682470,
+    "sha256": "aa93bcaed04cf711e1839dba7f7ea611b6ef675ec8f9b9ad177dfb67d519e5d3"
    },
    {
     "file": "entries/0016.jsonl",
@@ -376,8 +376,8 @@
     "last_seq": 8000,
     "first_key": "ἀνθρωπότης",
     "last_key": "ἀνταποδότης",
-    "bytes": 631771,
-    "sha256": "d93acf09cf50238229c893d1bf6127b455f9a8391cd2a450e69acb90e5264801"
+    "bytes": 635521,
+    "sha256": "75230209759405bcdf4ee7eb2fa62572e46a385a70f6fcd3986d5a53522518b2"
    },
    {
     "file": "entries/0017.jsonl",
@@ -386,8 +386,8 @@
     "last_seq": 8500,
     "first_key": "ἀνταποδοτικός",
     "last_key": "ἀντικαταφρονέω",
-    "bytes": 489322,
-    "sha256": "1e7b4373e8ea431dadb1279d0e0136d13bbcc93b267615a363c5f898a5350d0f"
+    "bytes": 495322,
+    "sha256": "8176c280c63a0c944e428cd85e205595ade9da0a8534123f6b31a5c51c8c0094"
    },
    {
     "file": "entries/0018.jsonl",
@@ -396,8 +396,8 @@
     "last_seq": 9000,
     "first_key": "ἀντικαταχωρισμός",
     "last_key": "ἀντισυντάσσω",
-    "bytes": 506411,
-    "sha256": "d059283227fe026fde4f58ac1ccae13b433992a8e2123fe9c394813fa031be82"
+    "bytes": 511905,
+    "sha256": "ae86b54f35f626ef9a20b2136a3f9f7c0c6a7f412749d4ea755fbcb7d91f5e3e"
    },
    {
     "file": "entries/0019.jsonl",
@@ -406,8 +406,8 @@
     "last_seq": 9500,
     "first_key": "ἀντισφαιρίζω",
     "last_key": "ἀοιδός",
-    "bytes": 634032,
-    "sha256": "5aaf662aebf3adb1380032ca34eb202a59775e29c26953f95af3eceac9dde21c"
+    "bytes": 637972,
+    "sha256": "b3fa4833575bfdc020ecf10b7c865ab1052f9e044faac79a2dc078a0da31bc22"
    },
    {
     "file": "entries/0020.jsonl",
@@ -416,8 +416,8 @@
     "last_seq": 10000,
     "first_key": "ἀοιδοσύνη",
     "last_key": "ἀπεικαστέον",
-    "bytes": 647231,
-    "sha256": "af5c02477de32c946085031b5139c4fb8c32a2a6345eddd11d86ed8b6f469318"
+    "bytes": 651403,
+    "sha256": "77917a639179ad2dd2edc32f2961e327dea2499658cfe0506e7772fa9bfd1744"
    },
    {
     "file": "entries/0021.jsonl",
@@ -426,8 +426,8 @@
     "last_seq": 10500,
     "first_key": "ἀπεικονίζω",
     "last_key": "ἄπλοκος",
-    "bytes": 593921,
-    "sha256": "65645a87678b9ea807ace3d8eb976693aaf9fd522f3ef72ef419db73ca1cabc6"
+    "bytes": 595899,
+    "sha256": "8ba3d1fe394779bfc1afbe361e9b06c998e869a71b322a4ff2120818a04d7103"
    },
    {
     "file": "entries/0022.jsonl",
@@ -436,8 +436,8 @@
     "last_seq": 11000,
     "first_key": "ἁπλοκύων",
     "last_key": "ἀποκαύλισις",
-    "bytes": 626306,
-    "sha256": "37a272cbd5df1764969bbff7a388fb67f35481a587dfcacf55d703d644b6462d"
+    "bytes": 628710,
+    "sha256": "d2bbe54ab6bd33b0fdfb18568a7dfb1a359bda3b4e20c366ddcbcd1f0649fdeb"
    },
    {
     "file": "entries/0023.jsonl",
@@ -446,8 +446,8 @@
     "last_seq": 11500,
     "first_key": "ἀπόκαυλος",
     "last_key": "ἀποξύνω",
-    "bytes": 592288,
-    "sha256": "84cfdeaa2f8763c6a1ba4e82d04f8f33842613670491582c10f2e41260128477"
+    "bytes": 595354,
+    "sha256": "f90c08b261b688a86bdb52954755c993a76b790842d7d6761a8c4438a2b59778"
    },
    {
     "file": "entries/0024.jsonl",
@@ -456,8 +456,8 @@
     "last_seq": 12000,
     "first_key": "ἀποξυράω",
     "last_key": "ἀποστράβοομαι",
-    "bytes": 542655,
-    "sha256": "ad7495d2f8d0381489b373af2ddea09b5fc0a3b23d10daceb299174be9ce42af"
+    "bytes": 544863,
+    "sha256": "fa8dc4beb652a3dfd4dbacfa0d52a547fb580f4fdd92694063b4a544d9ac5998"
    },
    {
     "file": "entries/0025.jsonl",
@@ -466,8 +466,8 @@
     "last_seq": 12500,
     "first_key": "ἀποστραγγαλίζω",
     "last_key": "ἀπροσδοκία",
-    "bytes": 589787,
-    "sha256": "17175d8caad57aed00928f2a80f938371c79edd10967372a3c20a120ab316454"
+    "bytes": 590697,
+    "sha256": "7ad1f4a7fd0319b80eab4c287d702237012a19d4a169ed690d123ffd2604fe20"
    },
    {
     "file": "entries/0026.jsonl",
@@ -476,8 +476,8 @@
     "last_seq": 13000,
     "first_key": "ἀπροσέγγιστος",
     "last_key": "ἀριμάζω",
-    "bytes": 749553,
-    "sha256": "2fb2533403bcda407db6a1a9fa0ae64b4db09fe5c865233089a6c25ffbb9c5f0"
+    "bytes": 749987,
+    "sha256": "dec498972c0bc18d359b7022e9ca3f0f1a3b467d7d1d2c87d8cc55e507196218"
    },
    {
     "file": "entries/0027.jsonl",
@@ -486,8 +486,8 @@
     "last_seq": 13500,
     "first_key": "ἀριμασποί",
     "last_key": "ἀρτίσις",
-    "bytes": 696755,
-    "sha256": "da01d1443137351155bb21a6b1fb5693f36ee419fee9261130b0346ed68bf79a"
+    "bytes": 697191,
+    "sha256": "22549bcd32101666e7fc05867f10edb982fdc1dcf58afcbf1260c95cade26e18"
    },
    {
     "file": "entries/0028.jsonl",
@@ -496,8 +496,8 @@
     "last_seq": 14000,
     "first_key": "ἀρτίσκαπτος",
     "last_key": "ἀσπάθητος",
-    "bytes": 650050,
-    "sha256": "3464f837f6ebeb8654b85f2c18b5d333d32045dd16f1d3d7d21f72f622154e26"
+    "bytes": 651348,
+    "sha256": "7aa5930ed3fde6b522a967039b79245effc989989960c5dd6942a965922d8182"
    },
    {
     "file": "entries/0029.jsonl",
@@ -506,8 +506,8 @@
     "last_seq": 14500,
     "first_key": "ἀσπαίρω",
     "last_key": "ἀσφαραγέω",
-    "bytes": 578520,
-    "sha256": "71e307877d77111d60e37cb5b910088d0c5ba144a83e86a237f2c7c36eff51cd"
+    "bytes": 580460,
+    "sha256": "60b0bd3be45d252f710e805f51694f3dfc3c44f9dce92c5ad168b6e31fcdb0b4"
    },
    {
     "file": "entries/0030.jsonl",
@@ -516,8 +516,8 @@
     "last_seq": 15000,
     "first_key": "ἀσφαραγία",
     "last_key": "αὐλωνιάς",
-    "bytes": 729455,
-    "sha256": "3eea5cd9c3844976239ccc60a64fcb29d38ff85d472c71db656386ccc8a0e831"
+    "bytes": 730973,
+    "sha256": "ac242d9011ddec4b7cc1be338befa2dd6108ae54c02c55391559e70115cc41b0"
    },
    {
     "file": "entries/0031.jsonl",
@@ -526,8 +526,8 @@
     "last_seq": 15500,
     "first_key": "αὐλωνίζω",
     "last_key": "αὐτόχειρος",
-    "bytes": 548882,
-    "sha256": "a3dfa43683fcfc2d2766def1e220c882e7b2ac94a636ab9b0229a0a35deb09f7"
+    "bytes": 550436,
+    "sha256": "fe5a33a544f2d10fc4070aad4af2f0526cfb83acad8146f09263b35174a428fd"
    },
    {
     "file": "entries/0032.jsonl",
@@ -536,8 +536,8 @@
     "last_seq": 16000,
     "first_key": "αὐτοχειροτόνητος",
     "last_key": "ἀχάλκωτος",
-    "bytes": 672080,
-    "sha256": "889328b4f3087a968560164551a68689c0155ef4b9d6fab7080b73c8f052d8d1"
+    "bytes": 674042,
+    "sha256": "c7c3dabe83e0d5bb7690e5e84937de4a59bfc7f2b1197197a195e6e3dc614f57"
    },
    {
     "file": "entries/0033.jsonl",
@@ -546,8 +546,8 @@
     "last_seq": 16500,
     "first_key": "ἀχάνεια",
     "last_key": "βαλαύστιον",
-    "bytes": 653093,
-    "sha256": "b98fc677dea7f9b2e00af0fd2322b80e58c4c278353f9c89de3943cf6d8899a5"
+    "bytes": 654180,
+    "sha256": "2327cb574efc120098c1cc1d33164c6a5bbe714111b86cfb5301a606f88d47b5"
    },
    {
     "file": "entries/0034.jsonl",
@@ -556,8 +556,8 @@
     "last_seq": 17000,
     "first_key": "βαλβιδώδης",
     "last_key": "βιβάζω",
-    "bytes": 620235,
-    "sha256": "348bc85c1e1ceb3b2419aa0927cfadb8c021b055807489ff31ba6c9ad40ea6fb"
+    "bytes": 621105,
+    "sha256": "57413171fe7dd2fc5bcac2e65b0c7c9b40498f3081fe37a8cd146d715f3926ba"
    },
    {
     "file": "entries/0035.jsonl",
@@ -566,8 +566,8 @@
     "last_seq": 17500,
     "first_key": "βιβάσθω",
     "last_key": "βουκολιάζομαι",
-    "bytes": 547835,
-    "sha256": "473a91c448e2bac5f219d6afc637e2f4e4dca77bf2e787414bb3803ea339924f"
+    "bytes": 549177,
+    "sha256": "2a69278b76172763c82d29ca0376b27accbc0bc2e93b533a14958bce7bba56e3"
    },
    {
     "file": "entries/0036.jsonl",
@@ -576,8 +576,8 @@
     "last_seq": 18000,
     "first_key": "βουκολιασμός",
     "last_key": "βωλάριον",
-    "bytes": 544625,
-    "sha256": "4c204bdb42bf7e689887edf167b96cabd89fa3b81cf30d76ce7a3a70864efc9e"
+    "bytes": 545713,
+    "sha256": "82ecd6c9ecb2d4dd61f377ffc314e81ea3cd59565fe9d28ca659f728345c2fe1"
    },
    {
     "file": "entries/0037.jsonl",
@@ -586,8 +586,8 @@
     "last_seq": 18500,
     "first_key": "βωλεύομαι",
     "last_key": "γέρων",
-    "bytes": 629112,
-    "sha256": "cae6e93fb0faaec9fdf7f1a2185f14c51d1edc2c8a1a7c8baf819804617984bb"
+    "bytes": 630010,
+    "sha256": "62d21521230c3e0d551bb4a9c8ae9ea38b3db4c5e1e3f6a4943f3a5d5b0b43b5"
    },
    {
     "file": "entries/0038.jsonl",
@@ -596,8 +596,8 @@
     "last_seq": 19000,
     "first_key": "γευθμός",
     "last_key": "γόργυρα",
-    "bytes": 622212,
-    "sha256": "fc058532a2bb6c7bae35f1bb5f49221c22d423f298b503a60fea918f15b30370"
+    "bytes": 625288,
+    "sha256": "c56c5af91a787ff0009d13e3fdb398db8eeae015b73296b38e5368afb11122e0"
    },
    {
     "file": "entries/0039.jsonl",
@@ -606,8 +606,8 @@
     "last_seq": 19500,
     "first_key": "γοργώ",
     "last_key": "δανεισμός",
-    "bytes": 630078,
-    "sha256": "d7c53ae6a2493a1c8c94c9444b8d4729fdf4295222dd3f649ff7030c6b9af775"
+    "bytes": 631382,
+    "sha256": "027584a8109623207e210fc3545b5a68135556c2ecfa67de01027824d71fe33f"
    },
    {
     "file": "entries/0040.jsonl",
@@ -616,8 +616,8 @@
     "last_seq": 20000,
     "first_key": "δανειστέον",
     "last_key": "δέρη",
-    "bytes": 617714,
-    "sha256": "24a5b2b4d571d9246a90b59e15fffa1fa0431118f7065ea2ea7a0e0cc4b7ae4e"
+    "bytes": 618588,
+    "sha256": "33cce52373dc98308013bd87149ebca4f62e4f9c03558393d196b05f2ea8956a"
    },
    {
     "file": "entries/0041.jsonl",
@@ -626,8 +626,8 @@
     "last_seq": 20500,
     "first_key": "δέρις",
     "last_key": "διαθιγή",
-    "bytes": 711681,
-    "sha256": "aab7f03f577fdeebf99a45b326c71a8b02078213622e7ebd5c34e74c162c79db"
+    "bytes": 714403,
+    "sha256": "83d92348a7228e863173dd288ab06ba1f6830006bd0d53c1818d441a0450fa69"
    },
    {
     "file": "entries/0042.jsonl",
@@ -636,8 +636,8 @@
     "last_seq": 21000,
     "first_key": "διαθλάω",
     "last_key": "διαπαννυχισμός",
-    "bytes": 554867,
-    "sha256": "8343cf53ab363dda7c64f665188a5df6d79c0c4a32bd0834d8b6116e1a2d0bbf"
+    "bytes": 562557,
+    "sha256": "b73e86d80f770e0fb115a31c5e3b5b8439a05a95b0a22451002a5054d11f598a"
    },
    {
     "file": "entries/0043.jsonl",
@@ -646,8 +646,8 @@
     "last_seq": 21500,
     "first_key": "διαπαντός",
     "last_key": "διατοξεύσιμος",
-    "bytes": 517395,
-    "sha256": "82e0187ead0dfed581860fb89eafaeff8cbf39b6a9b85a7b176808515dae493c"
+    "bytes": 522473,
+    "sha256": "f2df89514e1d2cc481149315f4fe1d556d74a48e33a87d2de518fb45c79a2d17"
    },
    {
     "file": "entries/0044.jsonl",
@@ -656,8 +656,8 @@
     "last_seq": 22000,
     "first_key": "διατοξεύω",
     "last_key": "διήλασε",
-    "bytes": 576858,
-    "sha256": "7ec62a0ff794b8cb2b26a9dea26e0d47891d3db989bf56419591cb6c5b7306ac"
+    "bytes": 580598,
+    "sha256": "3d7d73a41c763d76de5074faa8e2aef7b762cda05d35cef5feb57b874d2d8970"
    },
    {
     "file": "entries/0045.jsonl",
@@ -666,8 +666,8 @@
     "last_seq": 22500,
     "first_key": "διηλιόω",
     "last_key": "διστάδιος",
-    "bytes": 570237,
-    "sha256": "85129ef0d48acc8962f1449b6d648e5db19dbb76a40312766078cf33c3bf8a27"
+    "bytes": 571789,
+    "sha256": "fec3ecaf745576e3b379d8f191d002742917a3555fd0471e7415d5219f445b01"
    },
    {
     "file": "entries/0046.jsonl",
@@ -676,8 +676,8 @@
     "last_seq": 23000,
     "first_key": "διστάζω",
     "last_key": "δουλόβοτος",
-    "bytes": 570432,
-    "sha256": "60dd3a1e918387f0059ebdd1d0a608ac7cc84dd1dc219711c85c410f1203a5a6"
+    "bytes": 571776,
+    "sha256": "94f71dc49bc7ee9ee6197e2bb80cf5710eb36bc368146c408d285a0763507f8d"
    },
    {
     "file": "entries/0047.jsonl",
@@ -686,8 +686,8 @@
     "last_seq": 23500,
     "first_key": "δουλογνώμων",
     "last_key": "δυσειμονία",
-    "bytes": 525262,
-    "sha256": "a689e02be3821a343a826f97166397c4e13e186bd8addcd19720ff27bb55c13d"
+    "bytes": 525490,
+    "sha256": "80304141b82c1a05ad9cf5a2bbb9ea476f0a5b499d4baa2e0ee99cd15414bb1d"
    },
    {
     "file": "entries/0048.jsonl",
@@ -696,8 +696,8 @@
     "last_seq": 24000,
     "first_key": "δυσείμων",
     "last_key": "δυσπρόπτωτος",
-    "bytes": 425215,
-    "sha256": "139341ce99ce66769a35e23ed3ee35d73615cb7f378a3014a5bbd91cb5dbcbdb"
+    "bytes": 425662,
+    "sha256": "5caccf3fe2a821352170998e8bb4e17d48e4da1bd989ce773c056ab0cbe92c1b"
    },
    {
     "file": "entries/0049.jsonl",
@@ -706,8 +706,8 @@
     "last_seq": 24500,
     "first_key": "δυσπρόσβατος",
     "last_key": "ἐγκάπτω",
-    "bytes": 613401,
-    "sha256": "d4b57c398a5722daba7ee086f6180a367d8b65c187e150e324acbf16b1ec42aa"
+    "bytes": 615611,
+    "sha256": "0d79354746834d71cae4216f4061cdeecdd08db28b4f2ce3f062d6d13adb5790"
    },
    {
     "file": "entries/0050.jsonl",
@@ -716,8 +716,8 @@
     "last_seq": 25000,
     "first_key": "ἐγκαρδιαῖος",
     "last_key": "ἕῃρη",
-    "bytes": 609651,
-    "sha256": "8e68ee830178c5d238859c2878e2c305eb0639b860697ec3e68452615a6b43ad"
+    "bytes": 610511,
+    "sha256": "8a701f53de69e955e1bed92bac5c329d1fbfca4a9bb25b011296f04ddc8deb2c"
    },
    {
     "file": "entries/0051.jsonl",
@@ -726,8 +726,8 @@
     "last_seq": 25500,
     "first_key": "ἐέρχατο",
     "last_key": "εἰσέλκω",
-    "bytes": 906183,
-    "sha256": "e78e348904f7852e35bd2efe783ce7893bc8c917e4bd2887a3c2a050cf7a7a03"
+    "bytes": 909517,
+    "sha256": "82e1ab1c614f3d4031da07af7731fb080d44abcaeb836b1793a128f5f2139b1f"
    },
    {
     "file": "entries/0052.jsonl",
@@ -736,8 +736,8 @@
     "last_seq": 26000,
     "first_key": "εἰσεμβαίνω",
     "last_key": "ἐκθεωτικός",
-    "bytes": 692880,
-    "sha256": "35c4d9fcba7ad2ff5779d4ceb2b552a1bde905a1862f5e64197811655d89a230"
+    "bytes": 694436,
+    "sha256": "b2aab484c51db829b89f39620cd1ff9d6ca5f6362d89c834230d86c9eb893e0b"
    },
    {
     "file": "entries/0053.jsonl",
@@ -746,8 +746,8 @@
     "last_seq": 26500,
     "first_key": "ἐκθηλάζομαι",
     "last_key": "ἐκπλεθρίζω",
-    "bytes": 590473,
-    "sha256": "a49aea65c9751803ccb52729749874a0ec20c8c8246b47a12289518a64980854"
+    "bytes": 592673,
+    "sha256": "b90b2d70b85f2bc7a7bc1cc7969327a9889c3a10f197fbec94d6c0af1cad5fcc"
    },
    {
     "file": "entries/0054.jsonl",
@@ -756,8 +756,8 @@
     "last_seq": 27000,
     "first_key": "ἐκπλεθρος",
     "last_key": "ἐκχωνεύω",
-    "bytes": 646317,
-    "sha256": "e5996940285cc7d6a7d6e5733061aaf40ca139ef2450aed9fc3e005ae87c3ab4"
+    "bytes": 647193,
+    "sha256": "1ed146fc015fbf5569daa1f79f2eb34d96bd844115851629efe0554de4a04b5e"
    },
    {
     "file": "entries/0055.jsonl",
@@ -766,8 +766,8 @@
     "last_seq": 27500,
     "first_key": "ἐκχώννυμαι",
     "last_key": "ἔμβαμμα",
-    "bytes": 805555,
-    "sha256": "a899f4e65c96f5d19bd3f97d544e88b3da862cfea435e0025310b83eb474d307"
+    "bytes": 806441,
+    "sha256": "3595487d9c4ae3ea56dd5310f1f481aa4ce29d8942d2530b76cbc1f18116243e"
    },
    {
     "file": "entries/0056.jsonl",
@@ -776,8 +776,8 @@
     "last_seq": 28000,
     "first_key": "ἐμβαμμάτιον",
     "last_key": "ἐμφέρεια",
-    "bytes": 704078,
-    "sha256": "c0857eb34759f2151cbc187583a8cee72a331bd4a06db41dbe0ba5a69c0583ff"
+    "bytes": 705146,
+    "sha256": "470ea31782e5e76d75c713529ec3360736b53086026ad8c52c737397b2ceacce"
    },
    {
     "file": "entries/0057.jsonl",
@@ -786,8 +786,8 @@
     "last_seq": 28500,
     "first_key": "ἐμφερής",
     "last_key": "ἐνδοτικός",
-    "bytes": 682698,
-    "sha256": "bc4f33a35a374b413bed30750ebb1055612cda1609aa8f62117e97cff1d78434"
+    "bytes": 684430,
+    "sha256": "d0540d0dc016ff987eda2f5d04ab70e16cfda232b39bfb58975af5652c195fea"
    },
    {
     "file": "entries/0058.jsonl",
@@ -796,8 +796,8 @@
     "last_seq": 29000,
     "first_key": "ἐνδουπέω",
     "last_key": "ἐνορχέομαι",
-    "bytes": 663021,
-    "sha256": "98d28e7fe456f71d90c1ce2917977870102a7af165caf899742e8e1879dc87dc"
+    "bytes": 664551,
+    "sha256": "9a2df6e591dc81f1f4b19e52f79a133030696377ea971315aab9e557bade360a"
    },
    {
     "file": "entries/0059.jsonl",
@@ -806,8 +806,8 @@
     "last_seq": 29500,
     "first_key": "ἐνόρχης",
     "last_key": "ἐξαλμός",
-    "bytes": 696796,
-    "sha256": "bcdd84bc9cb34b256e9e2df0d0507d4a407f580d59337d02cca8296c5b20ef5f"
+    "bytes": 700314,
+    "sha256": "f7d2021788e43597c73542f4e26789949057d7dd3e130549839d5fd12b91a54c"
    },
    {
     "file": "entries/0060.jsonl",
@@ -816,8 +816,8 @@
     "last_seq": 30000,
     "first_key": "ἔξαλος",
     "last_key": "ἑξῆς",
-    "bytes": 669902,
-    "sha256": "24b4cc1f7f108fe862b3bd0c22559224ced2dea085b5946432fe1a6c20295583"
+    "bytes": 672286,
+    "sha256": "0feb4cf3fa6233538a3d7060ce67ab6add70dd7f8a4867d7376e7029ae1c9042"
    },
    {
     "file": "entries/0061.jsonl",
@@ -826,8 +826,8 @@
     "last_seq": 30500,
     "first_key": "ἐξητασμένως",
     "last_key": "ἐπάλμενος",
-    "bytes": 688366,
-    "sha256": "64b57b9ef7a220dcfc93ddcf77f4e9942b02855d73578ea5a2005a1b2eef1016"
+    "bytes": 690538,
+    "sha256": "5acbb484d1b856d14ae97a69c26da248322757801487d526dbf07125dd597f6f"
    },
    {
     "file": "entries/0062.jsonl",
@@ -836,8 +836,8 @@
     "last_seq": 31000,
     "first_key": "ἔπαλξις",
     "last_key": "ἐπέλπομαι",
-    "bytes": 615445,
-    "sha256": "e17fee2641a5edf999bb18558e2aeda7085ab29a2c8bf63db53bdb9d24db417a"
+    "bytes": 617619,
+    "sha256": "e01eb28955eb3f068ec31067584cf085c42623817a64eacddd604c22fd55fd67"
    },
    {
     "file": "entries/0063.jsonl",
@@ -846,8 +846,8 @@
     "last_seq": 31500,
     "first_key": "ἐπεμασσάμην",
     "last_key": "ἐπιδιασκέπτομαι",
-    "bytes": 691307,
-    "sha256": "2d205d600dcdceaab72f9e480c7e9c5705322222a15e8ebe096b7709ce946154"
+    "bytes": 696133,
+    "sha256": "6c70ac88426946cbd0b90feca08b3652c3dafd74e0c7374ef9adbd9b32dc46dc"
    },
    {
     "file": "entries/0064.jsonl",
@@ -856,8 +856,8 @@
     "last_seq": 32000,
     "first_key": "ἐπιδιασκευάζω",
     "last_key": "ἐπικρατητικός",
-    "bytes": 548920,
-    "sha256": "0b3d4d42dd688fb9248ce8204c75e5aefac76a7039c21ebf655f65b0df128325"
+    "bytes": 550438,
+    "sha256": "02aaa6118bf9ed539f2dbd8d11e6dc152738a0445394734af896acefae437065"
    },
    {
     "file": "entries/0065.jsonl",
@@ -866,8 +866,8 @@
     "last_seq": 32500,
     "first_key": "ἐπικρατήτωρ ἀστήρ",
     "last_key": "ἐπιπίλναμαι",
-    "bytes": 548517,
-    "sha256": "a6bf011d73c3047ab42a47ea5f4e5c304d97137cde3748ae5576448e9c5efb79"
+    "bytes": 550929,
+    "sha256": "4622db6dc8c8deb2921a8c6a8026fef1b0df9724291553ade8fd4ce30512b88e"
    },
    {
     "file": "entries/0066.jsonl",
@@ -876,8 +876,8 @@
     "last_seq": 33000,
     "first_key": "ἐπιπίμπλημι",
     "last_key": "ἐπισυζυγία",
-    "bytes": 583485,
-    "sha256": "373ebb790d2a73da3d259d8fb029b543863192af64dc9a52b5ffefbb50aa914d"
+    "bytes": 585917,
+    "sha256": "bc6d35530a6e6cc2f0c1cb22c75aa6217779f5d9febd38738472979f6fd44f71"
    },
    {
     "file": "entries/0067.jsonl",
@@ -886,8 +886,8 @@
     "last_seq": 33500,
     "first_key": "ἐπισυκοφαντέω",
     "last_key": "ἐπιωγαί",
-    "bytes": 622308,
-    "sha256": "758ad895f886e0cc607aa41833b0b3f7a589aa03ec350376fb6c4abf1e35a286"
+    "bytes": 625390,
+    "sha256": "90dd8b044bf246c7868f7722819ea1725abc1f58c3084426ff7991d2ae393f01"
    },
    {
     "file": "entries/0068.jsonl",
@@ -896,8 +896,8 @@
     "last_seq": 34000,
     "first_key": "ἐπιωνικός",
     "last_key": "ἔρευξις",
-    "bytes": 732330,
-    "sha256": "b1313f59a869159850d18883b66eaa8f0f7211fbda86cf34229b5397846f7fd6"
+    "bytes": 733432,
+    "sha256": "b3225738e3f9f3b31d590eed52fab01109d4e407dc5b94703503b227eb1ccff9"
    },
    {
     "file": "entries/0069.jsonl",
@@ -906,8 +906,8 @@
     "last_seq": 34500,
     "first_key": "ἐρευξίχολος",
     "last_key": "ἑσπόμην",
-    "bytes": 827101,
-    "sha256": "9891353a0246a240eda63af2146cc9a55a1f859d0fc90ac6ae3297ec2161d5a5"
+    "bytes": 828631,
+    "sha256": "60f53ac311df67e0d1001fe5568a51b9dc1f0fc4aefb86e292f38a330f3b5bab"
    },
    {
     "file": "entries/0070.jsonl",
@@ -916,8 +916,8 @@
     "last_seq": 35000,
     "first_key": "ἔσπον",
     "last_key": "εὐάφιον",
-    "bytes": 694100,
-    "sha256": "15a9682b9dc5015da071f669d13f7df584b63207af50476576962fd8a52fbb73"
+    "bytes": 696056,
+    "sha256": "a6c41c47d5853c6f61b6cdc355baf7d37e06471477310d1f82e2eac0e0fab3fe"
    },
    {
     "file": "entries/0071.jsonl",
@@ -926,8 +926,8 @@
     "last_seq": 35500,
     "first_key": "εὐάφορμος",
     "last_key": "εὐθυφορία",
-    "bytes": 557886,
-    "sha256": "7b3e637a90d55befabb64ebbdbf78604d9f032205e3ba235c4e4a5d6d33fef40"
+    "bytes": 560972,
+    "sha256": "5be783c50992136798fccfe9eba2e2360f2f721a46b689518d6fe172cdd5088a"
    },
    {
     "file": "entries/0072.jsonl",
@@ -936,8 +936,8 @@
     "last_seq": 36000,
     "first_key": "εὐθύφρων",
     "last_key": "εὐπατέρεια",
-    "bytes": 601461,
-    "sha256": "3ada0eef6f7ca92fbcd8b7bcbc55b3212cc89528998439ce83ee3332c7ffe898"
+    "bytes": 604287,
+    "sha256": "0e7c7fd45fe936d873d76307d9402a629986605604d906689d605f83e0a333f4"
    },
    {
     "file": "entries/0073.jsonl",
@@ -946,8 +946,8 @@
     "last_seq": 36500,
     "first_key": "εὐπατόριον",
     "last_key": "εὔτμητος",
-    "bytes": 614873,
-    "sha256": "4664a2dfc438e1da65014185ef84c302d0edaade42e2a567483834256550b291"
+    "bytes": 616207,
+    "sha256": "87e12c377489f921782b51849b504b6049a2248b2e5e2452dee7c132401bc18c"
    },
    {
     "file": "entries/0074.jsonl",
@@ -956,8 +956,8 @@
     "last_seq": 37000,
     "first_key": "εὔτοιχος",
     "last_key": "ἐχθέω",
-    "bytes": 769294,
-    "sha256": "48fa8b19f4763a343f7f2b60111b0c4e4d6ca376575a5b3e0d1f144823379e22"
+    "bytes": 773194,
+    "sha256": "391ec0a7ed2bd0a6479aa7ecf1412531d38ffc0a696688bc3a212a411377e1fa"
    },
    {
     "file": "entries/0075.jsonl",
@@ -966,8 +966,8 @@
     "last_seq": 37500,
     "first_key": "ἔχθημα",
     "last_key": "ζώς",
-    "bytes": 732974,
-    "sha256": "1225fc2ef7cb220ba4eabaea6a99a474caf302bec9f06ecbf8e8305fe058518b"
+    "bytes": 735410,
+    "sha256": "bc240c8a3f10060b7b242d8d21fac9c1503ca85f61bf481cecd0983f0ebace87"
    },
    {
     "file": "entries/0076.jsonl",
@@ -976,8 +976,8 @@
     "last_seq": 38000,
     "first_key": "ζώσιμος",
     "last_key": "ἡμιδαής",
-    "bytes": 807374,
-    "sha256": "b21d1ebdbbb4a82a9576b300b3ef5fd57ed5abfe101d18ac6d97cc5efe77c230"
+    "bytes": 808026,
+    "sha256": "14e965418c2fbdafd7e45c4be86d6b816c3a7ab8ec2d367c58dd961526f16315"
    },
    {
     "file": "entries/0077.jsonl",
@@ -986,8 +986,8 @@
     "last_seq": 38500,
     "first_key": "ἡμιδάϊκτος",
     "last_key": "ἤυσε",
-    "bytes": 661827,
-    "sha256": "ad4ad0f3c07b1a6a310d327a3cbc6fb8864cd99fcf1a7d554d13e7331ee2b6da"
+    "bytes": 663145,
+    "sha256": "ec1fed82e247f30dfe1dbfe2ac777c85e668ca7f24703bed2aac13af12b7134d"
    },
    {
     "file": "entries/0078.jsonl",
@@ -996,8 +996,8 @@
     "last_seq": 39000,
     "first_key": "ἠύτε",
     "last_key": "θεοισεχθρία",
-    "bytes": 645675,
-    "sha256": "53694762696cab7701c9e41f586f95d64741462170e68b6e4756c0fef7251396"
+    "bytes": 647637,
+    "sha256": "d1787fc4815cdf928d11d0aaa6f1ce5da83db2d8ac0001802ffc1091bc53b732"
    },
    {
     "file": "entries/0079.jsonl",
@@ -1006,8 +1006,8 @@
     "last_seq": 39500,
     "first_key": "θεοκάπηλος",
     "last_key": "θημωνιά",
-    "bytes": 569731,
-    "sha256": "bb013fd6271dfe67f85460bb9441173abbba4b523a50b19eeb5273cf42c6be75"
+    "bytes": 569953,
+    "sha256": "f78da57baa012b75001d8fed119b25ce97d79de187fa0db27d8c4409ae2d594e"
    },
    {
     "file": "entries/0080.jsonl",
@@ -1016,8 +1016,8 @@
     "last_seq": 40000,
     "first_key": "θημωνοθετέω",
     "last_key": "θυάρπαξ",
-    "bytes": 602569,
-    "sha256": "8bfd8f000dde1e1a255d97daf9cf470a4c7e2152d1d8f956b1bc99906800763b"
+    "bytes": 603437,
+    "sha256": "e7d1db37edf477dad49133a7bbad7951793b1b46a8b5306d38de22645936e335"
    },
    {
     "file": "entries/0081.jsonl",
@@ -1026,8 +1026,8 @@
     "last_seq": 40500,
     "first_key": "θυάς",
     "last_key": "ἰδιοβουλέω",
-    "bytes": 656586,
-    "sha256": "ff350850ca20575df70753a1f738db0e00d9e9fc4a8f9fe9a48397e84a2c345e"
+    "bytes": 657257,
+    "sha256": "cd71c083f1e0019fd14acd72d088df7b5e7c2f15c32ce25706f4f16af2ab5989"
    },
    {
     "file": "entries/0082.jsonl",
@@ -1036,8 +1036,8 @@
     "last_seq": 41000,
     "first_key": "ἰδιογάμια",
     "last_key": "ἱμάς",
-    "bytes": 743996,
-    "sha256": "77dc7844dc257904944213bd647b364a22953ffae13f72deed98b2f31a507a44"
+    "bytes": 744660,
+    "sha256": "01c27605ca8760955e80c212b4069d583e32f8f6ed00e988a86d62c93e0999a4"
    },
    {
     "file": "entries/0083.jsonl",
@@ -1046,8 +1046,8 @@
     "last_seq": 41500,
     "first_key": "ἱμάσθλη",
     "last_key": "ἰσόκαινος",
-    "bytes": 602689,
-    "sha256": "6784b44b90e5271a58cd999f2867513655d608a7cab58823b25e84fe9f76303b"
+    "bytes": 603347,
+    "sha256": "d4e02969690e229b787c8648b55b62de65a294b269e69b96d3fa5bbb61f13477"
    },
    {
     "file": "entries/0084.jsonl",
@@ -1056,8 +1056,8 @@
     "last_seq": 42000,
     "first_key": "ἰσοκάμπανος",
     "last_key": "καείς",
-    "bytes": 644176,
-    "sha256": "3c4a58b2a1d2da6437a3c40c21de3b99c9eb4f0b1e81962cea819196a14e3974"
+    "bytes": 644614,
+    "sha256": "6e9a3c0bb069e669c74c935eaed08376de20b6d1c47de588e6a68a3f695eee4e"
    },
    {
     "file": "entries/0085.jsonl",
@@ -1066,8 +1066,8 @@
     "last_seq": 42500,
     "first_key": "κάζελε",
     "last_key": "κακόθροος",
-    "bytes": 722054,
-    "sha256": "67080d2bf02933db6ccb705df9be051fb59d945ab901eb16d9c7642c1567b06e"
+    "bytes": 723364,
+    "sha256": "12611d24f03c93f11e3b0b6d7b702ada2876ff962345b681a8e17e850788c8b6"
    },
    {
     "file": "entries/0086.jsonl",
@@ -1076,8 +1076,8 @@
     "last_seq": 43000,
     "first_key": "κακοθυμία",
     "last_key": "κάλλυσμα",
-    "bytes": 568891,
-    "sha256": "1b0c58230478fe01af196ffd4bc90128c965f4baefec91f54db39586ddd1c1f0"
+    "bytes": 569549,
+    "sha256": "31b0289ad7b821c6df421f7faefadbf1e9263b0bd274e9689dce30f89a0931d2"
    },
    {
     "file": "entries/0087.jsonl",
@@ -1086,8 +1086,8 @@
     "last_seq": 43500,
     "first_key": "καλλωπίζω",
     "last_key": "καρπαία",
-    "bytes": 620520,
-    "sha256": "6272fffc8a236bf7444f6e71130c6977b27d7f4801ca6a649fdcc7452cb2b51d"
+    "bytes": 620736,
+    "sha256": "4e50dcf5a8fd6e24e2306c363afb6dc408c91c2cd000a71ea2d439974883e495"
    },
    {
     "file": "entries/0088.jsonl",
@@ -1096,8 +1096,8 @@
     "last_seq": 44000,
     "first_key": "καρπάλιμος",
     "last_key": "καταζαίνω",
-    "bytes": 619049,
-    "sha256": "a067d9a19034ccd47592fcfdcd030ec4fb3bd9db155191e6ed1f051f0b362f3a"
+    "bytes": 620789,
+    "sha256": "86673ddec636d8c807898177c266cab462e20621a13cecdca1ce08b9c56947f0"
    },
    {
     "file": "entries/0089.jsonl",
@@ -1106,8 +1106,8 @@
     "last_seq": 44500,
     "first_key": "καταζάω",
     "last_key": "καταμεγαλύνομαι",
-    "bytes": 568214,
-    "sha256": "54dd0126684a5bee5fd66ac656c19d67ea87bad797a0963f1335a7eff18d502c"
+    "bytes": 568866,
+    "sha256": "30f9bf16b846c757c12c24800ab7002accf44b334240cd03e555bb88eeccb270"
    },
    {
     "file": "entries/0090.jsonl",
@@ -1116,8 +1116,8 @@
     "last_seq": 45000,
     "first_key": "καταμεθοδεύω",
     "last_key": "καταρραντίζω",
-    "bytes": 530823,
-    "sha256": "678bc6f026fdcf09f5ea5e0bbcc17a2c62f8b6669c46c07e35effda71128a7f4"
+    "bytes": 531707,
+    "sha256": "dbd3501b12f6a95e5645cfb3ffa5b92d366c419571d1e5d54dc85515346fb66a"
    },
    {
     "file": "entries/0091.jsonl",
@@ -1126,8 +1126,8 @@
     "last_seq": 45500,
     "first_key": "καταρραπιστέον",
     "last_key": "καταφοιτάω",
-    "bytes": 570538,
-    "sha256": "647537d40400e99e2e0f4ea3f4327005b3e585f2f8631131dca6d54bbfa8a39f"
+    "bytes": 572090,
+    "sha256": "c1f80d9e6a057e205b40604f7417253e540e9d7907e270f5568b4aff229083ee"
    },
    {
     "file": "entries/0092.jsonl",
@@ -1136,8 +1136,8 @@
     "last_seq": 46000,
     "first_key": "καταφονεύω",
     "last_key": "κατολολύζω",
-    "bytes": 565263,
-    "sha256": "0f05d6ceab4c976c914e9b9fa145a730f93216807eddff86c2802d0f2d6c827f"
+    "bytes": 567489,
+    "sha256": "3b409d1847b6f5e9a1f7a8dba0b1c41cdd4194ae70b7667ef841d792069fe652"
    },
    {
     "file": "entries/0093.jsonl",
@@ -1146,8 +1146,8 @@
     "last_seq": 46500,
     "first_key": "κατολοφύρομαι",
     "last_key": "κέντησις",
-    "bytes": 574269,
-    "sha256": "90afd05085132b6c99997c66d28a1eb5bdea07d2b90f0a5018ce27a71b4b2b8b"
+    "bytes": 574707,
+    "sha256": "5619efe91b3df3affa59190f0cdce3ef5509d6c3e41cf6e368b542f8d60fa879"
    },
    {
     "file": "entries/0094.jsonl",
@@ -1156,8 +1156,8 @@
     "last_seq": 47000,
     "first_key": "κεντητήριον",
     "last_key": "κηρέσιος",
-    "bytes": 603660,
-    "sha256": "f5a5c5243cfd5104012c08e9e97ae6741297ba05b46acd877d6c905774ea2e34"
+    "bytes": 603882,
+    "sha256": "eea25f42cb9d8d75dce6ade433ad5f819f8e7a16ff94bcbca8efb78420b4a163"
    },
    {
     "file": "entries/0095.jsonl",
@@ -1166,8 +1166,8 @@
     "last_seq": 47500,
     "first_key": "κηρεσιφόρος",
     "last_key": "κλεῖτος",
-    "bytes": 592449,
-    "sha256": "878d6171ec04eda05d1e8cb772c57464f30f8372fa67501bf77112bdf038917f"
+    "bytes": 592671,
+    "sha256": "7e5d0b8450c80f36941f1880b9056edd0d8da9e70205baa3939b5a84786b63b4"
    },
    {
     "file": "entries/0096.jsonl",
@@ -1176,8 +1176,8 @@
     "last_seq": 48000,
     "first_key": "κλείω",
     "last_key": "κοίλωμα",
-    "bytes": 632137,
-    "sha256": "afd089c97c8230132cfe9208bf88725dcd35f97c2cc0c7e57b6c0584fe0b6a58"
+    "bytes": 632359,
+    "sha256": "833955ce4853bdd26de9297ad467d2ba57be39157f6336c831629039b2b66317"
    },
    {
     "file": "entries/0097.jsonl",
@@ -1186,8 +1186,8 @@
     "last_seq": 48500,
     "first_key": "κοιλῶνυξ",
     "last_key": "κοπάς",
-    "bytes": 602268,
-    "sha256": "a95eff51f9e998dd532144c760b83baaea0d381e43d1db98195169e03c8886f1"
+    "bytes": 603150,
+    "sha256": "5393ce6b9ec2fe871cd4bb4c4c90f0e8496087ff1466625e0b64c08612cf2fa9"
    },
    {
     "file": "entries/0098.jsonl",
@@ -1206,8 +1206,8 @@
     "last_seq": 49500,
     "first_key": "κραιπαλάω",
     "last_key": "κρουσμός",
-    "bytes": 608804,
-    "sha256": "93913e69c9bc82d725435f40b349c6eadbd9242f1db1bdf517a05851a68a12ec"
+    "bytes": 609896,
+    "sha256": "ffdb4dab60bdbcdc6e0a6bf201695acf9a11b4501796f354f4b38a59f9ecdbef"
    },
    {
     "file": "entries/0100.jsonl",
@@ -1216,8 +1216,8 @@
     "last_seq": 50000,
     "first_key": "κρουστέον",
     "last_key": "κυμινοπρίστης",
-    "bytes": 604597,
-    "sha256": "42726e48f35bbc53a0e3bcd0ba5f2f6a12d957cb97134af943a3ff622d52f27b"
+    "bytes": 605039,
+    "sha256": "a3fd8323dbf0941ec9a1995913bd51750a4b8ef64f0f58ea9b57edff7c2f5cf4"
    },
    {
     "file": "entries/0101.jsonl",
@@ -1226,8 +1226,8 @@
     "last_seq": 50500,
     "first_key": "κυμινοπριστία",
     "last_key": "κωρυκίς",
-    "bytes": 609952,
-    "sha256": "b0378791aebf0f1d06e6e6b5119d98c47e0da8f61c6335fab196e2f041d09fa0"
+    "bytes": 610390,
+    "sha256": "552fb53d98155e0ac5418d7596397dd46dd5d73cd7db3c453f72edc654dc4063"
    },
    {
     "file": "entries/0102.jsonl",
@@ -1236,8 +1236,8 @@
     "last_seq": 51000,
     "first_key": "κώρυκος",
     "last_key": "λαρυγγισμός",
-    "bytes": 667450,
-    "sha256": "b2b312cdba1820818a2615e95ee03227f5117c6f3f3dfbb17c17c4f2ffb172de"
+    "bytes": 668982,
+    "sha256": "ce9441c40a7fdf1fdcb1b6c0fe3b67d0b28bfcb609380e391be989ee74c57c64"
    },
    {
     "file": "entries/0103.jsonl",
@@ -1246,8 +1246,8 @@
     "last_seq": 51500,
     "first_key": "λαρυγγός",
     "last_key": "λέσχημα",
-    "bytes": 599054,
-    "sha256": "08a507f44dc426ae580865f596df153edd679386a73ad2e0e02e903d9d9868dc"
+    "bytes": 600392,
+    "sha256": "6870226e3895f748b65d6b1c8bea64cd82c8cb5a4219a487a573ab59575e0915"
    },
    {
     "file": "entries/0104.jsonl",
@@ -1256,8 +1256,8 @@
     "last_seq": 52000,
     "first_key": "λεσχηνεία",
     "last_key": "λιθοποιός",
-    "bytes": 570999,
-    "sha256": "dddb764d1b7fb4c44fa764bf6a3263068b46ecd6deab238cb0236999709ad8fc"
+    "bytes": 571219,
+    "sha256": "a02a8316a4b93bc3003643b3e4807950ea33c5399bbc1a4fda0aa404f7ad1afe"
    },
    {
     "file": "entries/0105.jsonl",
@@ -1266,8 +1266,8 @@
     "last_seq": 52500,
     "first_key": "λιθοπρίστης",
     "last_key": "λοιβεῖον",
-    "bytes": 619085,
-    "sha256": "e2c2abf692e8d859bbb0b2a91789a957adafd289e08236ef6e0b0a72f8f322f8"
+    "bytes": 620651,
+    "sha256": "3239b7447ffd3290abfccea38bb8316105b87f349847e8f23afbab3f71535248"
    },
    {
     "file": "entries/0106.jsonl",
@@ -1276,8 +1276,8 @@
     "last_seq": 53000,
     "first_key": "λοιβή",
     "last_key": "μᾶ",
-    "bytes": 660889,
-    "sha256": "dfe95085ed8720268077c2d8d54c7d0c3272d7416383ea9b70f2bdf1ceeaad15"
+    "bytes": 661545,
+    "sha256": "5de8af753c45ce7698f264bb830021a352bf8a72f80e35b30adb4e3c048aa863"
    },
    {
     "file": "entries/0107.jsonl",
@@ -1286,8 +1286,8 @@
     "last_seq": 53500,
     "first_key": "μαγάδης",
     "last_key": "μάργης",
-    "bytes": 636420,
-    "sha256": "21526b1ed9933ae0eec130092dbe74e8709a9d22347136e9e877bcc404d55afd"
+    "bytes": 637298,
+    "sha256": "687adc502937e281c2bf9712c6a41fe289bb1c7efa07ce0de117111cb5a247db"
    },
    {
     "file": "entries/0108.jsonl",
@@ -1296,8 +1296,8 @@
     "last_seq": 54000,
     "first_key": "μαργίτης",
     "last_key": "μεθέμεν",
-    "bytes": 620751,
-    "sha256": "5279d56f3e91a781d9f3354b24183f495a7fd0d8d0a6cb69b93f83cafe04cff8"
+    "bytes": 623169,
+    "sha256": "02ce232347a6451534897a113307a66be86377bd41161e6717fe4769757d6e7e"
    },
    {
     "file": "entries/0109.jsonl",
@@ -1306,8 +1306,8 @@
     "last_seq": 54500,
     "first_key": "μέθεν",
     "last_key": "μελοκόπος",
-    "bytes": 580929,
-    "sha256": "bcf137a59fef9fcced4ba90a79662ef1789e21c1e9a7e2e4cd112c07dc892561"
+    "bytes": 581373,
+    "sha256": "f9f4ef1667f637ee1285b8542b75b6b123d035912ca531ddb617f3b502aff97a"
    },
    {
     "file": "entries/0110.jsonl",
@@ -1316,8 +1316,8 @@
     "last_seq": 55000,
     "first_key": "μέλομαι",
     "last_key": "μεταλλουργέω",
-    "bytes": 676686,
-    "sha256": "5594aad004d2e2acc7443dbdb9ac7768991727c9de62fdc7084b03e77f2488a7"
+    "bytes": 677784,
+    "sha256": "53e998f105bb4bff93d74ac1237c005a48bfb1d58eb54c4c08a00e4916ff42cc"
    },
    {
     "file": "entries/0111.jsonl",
@@ -1326,8 +1326,8 @@
     "last_seq": 55500,
     "first_key": "μεταλλόχρυσος",
     "last_key": "μηλιαυθμός",
-    "bytes": 637303,
-    "sha256": "fbbc5d44e412f177673d9b2216d6c6813fc745da3041211c8f4b04a5731f6abe"
+    "bytes": 638625,
+    "sha256": "348c80d7cfe9fb86ad394b2d4910205963b256985a3efe9ddf7ab45d11d83793"
    },
    {
     "file": "entries/0112.jsonl",
@@ -1336,8 +1336,8 @@
     "last_seq": 56000,
     "first_key": "μηλιεύς",
     "last_key": "μισγόνομος γῆ",
-    "bytes": 639959,
-    "sha256": "c18984aa5ef1b9befd2c4489315896d3b4c9743d05c1ab363beafacbc2c11748"
+    "bytes": 640619,
+    "sha256": "19dbcbf1d498b778c9bd7120673a6b1ca966ab1397b495efa5b0e0c7082dca6c"
    },
    {
     "file": "entries/0113.jsonl",
@@ -1346,8 +1346,8 @@
     "last_seq": 56500,
     "first_key": "μίσγω",
     "last_key": "μονοκράτωρ",
-    "bytes": 546342,
-    "sha256": "0769f469e310700dcd00d2d4fd6278a3b767e960beb0a58101121a68687c74d5"
+    "bytes": 546994,
+    "sha256": "ff94274f5aa6863cf10245ab096d132e27a1a4120e115b48ea46fedb615528d9"
    },
    {
     "file": "entries/0114.jsonl",
@@ -1356,8 +1356,8 @@
     "last_seq": 57000,
     "first_key": "μονοκρήπις",
     "last_key": "μυννάκια",
-    "bytes": 552230,
-    "sha256": "1eae52e43425c90e0e613368dbe5ce5ab66d41aac2fbba6addfd90d3a4366d6f"
+    "bytes": 552672,
+    "sha256": "c5fb2e79d5e935bf4edc2e6a5107be1cde3a6d43fa3ce7b6ddd2bdca20670157"
    },
    {
     "file": "entries/0115.jsonl",
@@ -1376,8 +1376,8 @@
     "last_seq": 58000,
     "first_key": "νάσσω",
     "last_key": "νεόπνευστος",
-    "bytes": 570621,
-    "sha256": "8ea41cb3cfa600908a73036a055f0fb91312702819ece14fa3b5e2a890c35412"
+    "bytes": 570837,
+    "sha256": "a4e0e02baee495e0b27f93751a2813d62dcf481cebd9beb6be0d0cfae22275f0"
    },
    {
     "file": "entries/0117.jsonl",
@@ -1386,8 +1386,8 @@
     "last_seq": 58500,
     "first_key": "νεόποδες",
     "last_key": "νοθευτής",
-    "bytes": 616338,
-    "sha256": "7f24a4fa095086a31311db937d98ba7c80c5a9728a96bd2fbc24faea8821e66f"
+    "bytes": 616776,
+    "sha256": "bb9a8aed92f19f2a27671939bffffd5f7044d1158e079a163c6d47cc26316cdd"
    },
    {
     "file": "entries/0118.jsonl",
@@ -1396,8 +1396,8 @@
     "last_seq": 59000,
     "first_key": "νοθεύω",
     "last_key": "ξενοκοπέω",
-    "bytes": 634456,
-    "sha256": "049d115bab67db70f764ffec8908cc47c3e723a6824b394d9e4db257513b1dd6"
+    "bytes": 635116,
+    "sha256": "70ee457158a1ec3110edd3f55c6633c4e0c78c4a1567d2398a42be73e6dae6af"
    },
    {
     "file": "entries/0119.jsonl",
@@ -1416,8 +1416,8 @@
     "last_seq": 60000,
     "first_key": "οἷ",
     "last_key": "ὀκνητέον",
-    "bytes": 748670,
-    "sha256": "069fac6d4be60607182e23571ee450fad25f5f729d99a1f8bdc8120bf7bb2074"
+    "bytes": 749770,
+    "sha256": "f3c1ad55533e0c0afc34205c07952c6b0c2528c352a712a8d69059eaccaae69f"
    },
    {
     "file": "entries/0121.jsonl",
@@ -1426,8 +1426,8 @@
     "last_seq": 60500,
     "first_key": "ὄκνος",
     "last_key": "ὅμαυλος",
-    "bytes": 645850,
-    "sha256": "68dd56c7621e111420388b0dd82cd0d2b892e65432b47e1e0a4895dda6ce4608"
+    "bytes": 647618,
+    "sha256": "4ed174ed630329d1331f030eaf68d426922850be562ba45a154dbe4547926480"
    },
    {
     "file": "entries/0122.jsonl",
@@ -1436,8 +1436,8 @@
     "last_seq": 61000,
     "first_key": "ὀμβρέω",
     "last_key": "ὁμώνυμος",
-    "bytes": 651151,
-    "sha256": "b29c0f10c8029e52590b3a1d768bf936e3b6e4f49e846c9b8b5b1b9a4e3fc396"
+    "bytes": 652939,
+    "sha256": "a4002dc2cc3b1d452dfc02ac2d82ae471e394023a0b208021640eb87299f84dc"
    },
    {
     "file": "entries/0123.jsonl",
@@ -1446,8 +1446,8 @@
     "last_seq": 61500,
     "first_key": "ὁμωροφέω",
     "last_key": "ὀποβάλσαμον",
-    "bytes": 737419,
-    "sha256": "708c8d5cafd8ea814e7e8dd129c04035002e009db65ea2a156da5b4c1017f915"
+    "bytes": 737653,
+    "sha256": "64c617697fa613c3963d064e9b8ae11f80183147d644d45dad4678e4df89a756"
    },
    {
     "file": "entries/0124.jsonl",
@@ -1456,8 +1456,8 @@
     "last_seq": 62000,
     "first_key": "ὁποδαπός",
     "last_key": "ὀρνεόμορφος",
-    "bytes": 865214,
-    "sha256": "bf2d15367d4c7538bd203a56591fe2769b86dbf4d3e358463bafb30d70bd95b2"
+    "bytes": 867385,
+    "sha256": "8107177f36aabec4e265d9c108733fa7ba096346d9cdca79fe9adda2a3265b79"
    },
    {
     "file": "entries/0125.jsonl",
@@ -1476,8 +1476,8 @@
     "last_seq": 63000,
     "first_key": "οὐδέτερος",
     "last_key": "ὀψιτέλεστος",
-    "bytes": 843918,
-    "sha256": "38b5ea02d3c75b5f8022a233a6da9f3491f13d77a6bfcef88806cc85c7cb881d"
+    "bytes": 844140,
+    "sha256": "6cec26e7a34685117c66d2388ce733bf801f5ff7a93203fd9b992180c0177976"
    },
    {
     "file": "entries/0127.jsonl",
@@ -1486,8 +1486,8 @@
     "last_seq": 63500,
     "first_key": "ὀψιτέλευτος",
     "last_key": "παλινδρομέω",
-    "bytes": 646134,
-    "sha256": "c71aee7f3de35fb8f0d5d1a448aba21740a5df43426b60a1f966954851bc311d"
+    "bytes": 647061,
+    "sha256": "922bd3677f633e6ad99904646f34a07be14a8722819bc99748aaa8890e7f5369"
    },
    {
     "file": "entries/0128.jsonl",
@@ -1506,8 +1506,8 @@
     "last_seq": 64500,
     "first_key": "πανθοινί",
     "last_key": "παραδραμεῖν",
-    "bytes": 624124,
-    "sha256": "e31f1841050d398dc7a4c63327fa60b9851661dd47be346e3932e00e5bae1bd3"
+    "bytes": 625454,
+    "sha256": "b98eae3cbb9b0d1bb82dbd8d0ed7fbc4af45c87d0f9be4bb7e2bc523e9f477a3"
    },
    {
     "file": "entries/0130.jsonl",
@@ -1516,8 +1516,8 @@
     "last_seq": 65000,
     "first_key": "παραδράω",
     "last_key": "παράπαιστος",
-    "bytes": 581261,
-    "sha256": "5aa528a695c7b01b638c4f4d2e5647bfa4dd97a3cdddf9852c93fe78dedb76d3"
+    "bytes": 584087,
+    "sha256": "42f00e94dc4100804f87699d613f4111ba4763145749d3d3ddcdab9d28403dee"
    },
    {
     "file": "entries/0131.jsonl",
@@ -1526,8 +1526,8 @@
     "last_seq": 65500,
     "first_key": "παραπαίω",
     "last_key": "παραφώτισμα",
-    "bytes": 583048,
-    "sha256": "989c52d7ddb9e6714e456c15b7552b067d5a8318d4d90b076d2e7eadef16b84a"
+    "bytes": 584556,
+    "sha256": "bcdfdc7e8d13c1cd8db42611eba8fcca8331526e8c1fda930eca51ad64f5be6f"
    },
    {
     "file": "entries/0132.jsonl",
@@ -1536,8 +1536,8 @@
     "last_seq": 66000,
     "first_key": "παραφωτισμός",
     "last_key": "παρθενών",
-    "bytes": 569911,
-    "sha256": "6fbd13248a7d8fc48bb31953f7a3713e3163ab73ce28de1489da11e80116b7c3"
+    "bytes": 571241,
+    "sha256": "6bbc686e6760e287c2232c55bcf5adc4b1c23fbe49ba89aa425066cfa5e0237b"
    },
    {
     "file": "entries/0133.jsonl",
@@ -1546,8 +1546,8 @@
     "last_seq": 66500,
     "first_key": "παρθενωπός",
     "last_key": "παχύρριζος",
-    "bytes": 673216,
-    "sha256": "81295147b1e61d674050035ae29fa121833886c26de76f8c81e335b56148cde8"
+    "bytes": 674964,
+    "sha256": "d52d0ada8a7ba2f9983658468daed19797def2cb93b68ccb81d8bfe7ad04ccd7"
    },
    {
     "file": "entries/0134.jsonl",
@@ -1556,8 +1556,8 @@
     "last_seq": 67000,
     "first_key": "παχύρρυγχος",
     "last_key": "πεντεκαιδεκέρετμος",
-    "bytes": 661651,
-    "sha256": "07b18edacb067fc01d4763236f4c5a9f9d4a4e4a9827ebff47b0ea01ec0b4f41"
+    "bytes": 661873,
+    "sha256": "3412db4aedba90cad869786cfb6a1cd0bcef46ddb2a8f29ee6e678081d73461d"
    },
    {
     "file": "entries/0135.jsonl",
@@ -1566,8 +1566,8 @@
     "last_seq": 67500,
     "first_key": "πεντεκαιδεκήρης",
     "last_key": "περιέργω",
-    "bytes": 684414,
-    "sha256": "f8f2f799420282ecf607d52d7250605a282d9df00d9d3e93313be9e64ae477a6"
+    "bytes": 689274,
+    "sha256": "1b28a8a2cc9a38bf3f1579214fffa198be41f38eb6d6b1cc772241517645a1c4"
    },
    {
     "file": "entries/0136.jsonl",
@@ -1576,8 +1576,8 @@
     "last_seq": 68000,
     "first_key": "περιερέσσω",
     "last_key": "περιπάτησις",
-    "bytes": 535833,
-    "sha256": "bae8f8a04bee3681ff1a98da0abf298f5f62c315258f77ef89925724830e5856"
+    "bytes": 536049,
+    "sha256": "a89382f220454b9bc49cef115e49ad875a9222b0242b25e389b613423a9fa390"
    },
    {
     "file": "entries/0137.jsonl",
@@ -1586,8 +1586,8 @@
     "last_seq": 68500,
     "first_key": "περιπατητής",
     "last_key": "περίτριψις",
-    "bytes": 545746,
-    "sha256": "d515a9e9a9502045a687902a388cb42b06e121446510250d695346ed5d1afadc"
+    "bytes": 545962,
+    "sha256": "9e9c4cc6ba2fe202b1cb52ba2639f1c1cb119048a4237a9fbec50e27d332bb29"
    },
    {
     "file": "entries/0138.jsonl",
@@ -1596,8 +1596,8 @@
     "last_seq": 69000,
     "first_key": "περιτρομέω",
     "last_key": "πηός",
-    "bytes": 607196,
-    "sha256": "50d767d606858f2facc1c24ffb3ee71a3ff50ac893b59d81b965bcec44af5199"
+    "bytes": 608086,
+    "sha256": "7801e9dbe9b8e9c2ec9b34107168eabd72bb6d0c6a96b8730d6d24b005e4fb2d"
    },
    {
     "file": "entries/0139.jsonl",
@@ -1606,8 +1606,8 @@
     "last_seq": 69500,
     "first_key": "πηοσύνη",
     "last_key": "πλατυόφθαλμος",
-    "bytes": 702679,
-    "sha256": "f0144f43c0eb3a069326fe277ef15ff607a15c1d75f9c46671ec22e907e29b08"
+    "bytes": 704211,
+    "sha256": "4061b1d7ac8bb2a5bddd93b72a4e8b18a4da792c03f6b91a7344659a0cf3388c"
    },
    {
     "file": "entries/0140.jsonl",
@@ -1616,8 +1616,8 @@
     "last_seq": 70000,
     "first_key": "πλατύοψις",
     "last_key": "ποηφόρος",
-    "bytes": 706276,
-    "sha256": "26016ddbd298eeb58f83751f1df1adbe5669868a2e9b5d54d5ccc69951bcb92a"
+    "bytes": 707364,
+    "sha256": "9f0061b357a6d79d6537022da44c9fc4e96c568294bd4c8ba0b8517d67a1d397"
    },
    {
     "file": "entries/0141.jsonl",
@@ -1626,8 +1626,8 @@
     "last_seq": 70500,
     "first_key": "ποθεινοποιός",
     "last_key": "πολύδονος",
-    "bytes": 654273,
-    "sha256": "21da7e4b3fa56005abb45f8e67b5e52c303f8d327ecd33fc5567d8e3be5c053b"
+    "bytes": 655147,
+    "sha256": "4e98931f6bc4453e8a73bdb26204b622a124bb3dfcacfd91d73390f531771920"
    },
    {
     "file": "entries/0142.jsonl",
@@ -1636,8 +1636,8 @@
     "last_seq": 71000,
     "first_key": "πολυδόξαστος",
     "last_key": "πολύσεπτος",
-    "bytes": 521449,
-    "sha256": "7dbec7ab4da08162e3f76679c504d2837cd6838d10ee4ecec29bbc49cd02fc9c"
+    "bytes": 521883,
+    "sha256": "6f3501a46d6c9f1fd14564b66a7131e5f21aef6b281a7d7f9d53de55f7a6dc88"
    },
    {
     "file": "entries/0143.jsonl",
@@ -1656,8 +1656,8 @@
     "last_seq": 72000,
     "first_key": "πορφυρομιγής",
     "last_key": "προαναγυμνάζω",
-    "bytes": 810355,
-    "sha256": "70e5ce562162721b885bb195e3e0dd7289dbd7006545106513e3a2a1a8b77f01"
+    "bytes": 813654,
+    "sha256": "4835372d2b930f27da0b47e10f07fbaf78ecf1000b5d55ccf5a32e0eed42edaa"
    },
    {
     "file": "entries/0145.jsonl",
@@ -1666,8 +1666,8 @@
     "last_seq": 72500,
     "first_key": "προανάγω",
     "last_key": "προδιασύρω",
-    "bytes": 487051,
-    "sha256": "74eddd5dfb7f6e7d6147483543671a72e31cb5918e6cf026fbf1b84ca30c32ef"
+    "bytes": 488173,
+    "sha256": "47e6acc28eb662167975598f83fa6cd20205ae44df41d833e0b379e0b1eedd8c"
    },
    {
     "file": "entries/0146.jsonl",
@@ -1676,8 +1676,8 @@
     "last_seq": 73000,
     "first_key": "προδιασχίζω",
     "last_key": "πρόθυμα",
-    "bytes": 484720,
-    "sha256": "b15382f0783e5a7c85d4f959056c83333469c1d3869145274e2a37d065a7952a"
+    "bytes": 484938,
+    "sha256": "d57fea457482ea6be10ea02b04277e223be0b0ad2dfcd1fc14f3b044223795ca"
    },
    {
     "file": "entries/0147.jsonl",
@@ -1686,8 +1686,8 @@
     "last_seq": 73500,
     "first_key": "προθυμέομαι",
     "last_key": "προνύξ",
-    "bytes": 567515,
-    "sha256": "527947ad267ab666c9ec13002eac9fd00d34032076bd4503a9083438162b864e"
+    "bytes": 569289,
+    "sha256": "2f1328b548ab614e22f49180f62e21b95efaf5135a09af083b213627ccdea958"
    },
    {
     "file": "entries/0148.jsonl",
@@ -1696,8 +1696,8 @@
     "last_seq": 74000,
     "first_key": "προνύττω",
     "last_key": "προσαποζημιόομαι",
-    "bytes": 591510,
-    "sha256": "03e8b60e744e120414a3b8a7bbcf8235042aeede4edab972669851895bda57ca"
+    "bytes": 597692,
+    "sha256": "d1ef94c81157faa7d2f8f80384c9c72b6f33dc1864683fc7f63cbe28bada4475"
    },
    {
     "file": "entries/0149.jsonl",
@@ -1706,8 +1706,8 @@
     "last_seq": 74500,
     "first_key": "προσαποθαυμάζω",
     "last_key": "προσεπικηρύσσω",
-    "bytes": 507090,
-    "sha256": "626e1d803d2ac5ab3b5cebaf9710404a50b35c23dd67d2fa8a11d8e7cd2a8f67"
+    "bytes": 508852,
+    "sha256": "abdb53f9344b95555b9a318a73e96441d0ee063c6c7693e2da6361a2be50efd4"
    },
    {
     "file": "entries/0150.jsonl",
@@ -1716,8 +1716,8 @@
     "last_seq": 75000,
     "first_key": "προσεπικλύζω",
     "last_key": "προσμαρτυρέω",
-    "bytes": 547546,
-    "sha256": "d1c180d6d00e47ed8cd86cd680cf0dfe802dcb88eb9641a2d7e78f83739b0d1f"
+    "bytes": 549958,
+    "sha256": "5132f6dbbae807c1e135ffbd6a79ddfb4bd67b71239df0ed1b296f3a79378855"
    },
    {
     "file": "entries/0151.jsonl",
@@ -1726,8 +1726,8 @@
     "last_seq": 75500,
     "first_key": "προσμαρτύρομαι",
     "last_key": "προσφαντάζω",
-    "bytes": 553543,
-    "sha256": "db514cb1d1205e8f14ebd6d8ebfd0173554b244776eb73b47917aa6caffcabb7"
+    "bytes": 554845,
+    "sha256": "9c60e7e55014964ec3bb1469999c858d9be9c83ccbef8b98b83b5c128f252ea0"
    },
    {
     "file": "entries/0152.jsonl",
@@ -1736,8 +1736,8 @@
     "last_seq": 76000,
     "first_key": "προσφάσθαι",
     "last_key": "πρώιμος",
-    "bytes": 708135,
-    "sha256": "fb7f4df7bdcbecf000f5196ce2f413af2d0b8939dde33e29f9ca336d11189dc5"
+    "bytes": 711417,
+    "sha256": "367c85fadc818c4f76fefbd3712553e6e32181dd5b87c0054f1b5ee59d8630e9"
    },
    {
     "file": "entries/0153.jsonl",
@@ -1746,8 +1746,8 @@
     "last_seq": 76500,
     "first_key": "πρωινός",
     "last_key": "πυθμενέω",
-    "bytes": 566791,
-    "sha256": "1a90d955f8c25766bb307577e9599eabfb3e0e0fb4eced97a431b65a44b9a0c7"
+    "bytes": 567659,
+    "sha256": "1e65abcfc24be8c9e980a445deb596bc1b02ec0c825a9a1e4d7af6794861da09"
    },
    {
     "file": "entries/0154.jsonl",
@@ -1756,8 +1756,8 @@
     "last_seq": 77000,
     "first_key": "πυθμενίζομαι",
     "last_key": "πωλητήριον",
-    "bytes": 613228,
-    "sha256": "44a92af4b237b9f9b98631f82fb8410a66f436e6f78e46739cda16bc010e8688"
+    "bytes": 613888,
+    "sha256": "2c130a47cb59159aab389505615377132460d0d5eb4e68945185ef393d0f8fb6"
    },
    {
     "file": "entries/0155.jsonl",
@@ -1766,8 +1766,8 @@
     "last_seq": 77500,
     "first_key": "πωλητής",
     "last_key": "ῥινόσιμος",
-    "bytes": 740238,
-    "sha256": "939b8eefcc51495ffb7eacea18f61cdbdd72eb88d13fffe9704a0da3cb5e3c41"
+    "bytes": 741114,
+    "sha256": "2f36c79674bb8d342613478e1131e4d3a853018f8d39a47a12af378c3e169c79"
    },
    {
     "file": "entries/0156.jsonl",
@@ -1776,8 +1776,8 @@
     "last_seq": 78000,
     "first_key": "ῥινότμητος",
     "last_key": "σακκοπήρα",
-    "bytes": 674656,
-    "sha256": "cb11d2f5d4668cb0b48323e7a8036d7db5572fe1568a2586c2bfc3c2c0a921af"
+    "bytes": 675096,
+    "sha256": "0131c804ec17d0a9b60dbb7bba62d7f360b62fa168d11242ef8bdcfdf7a6c83e"
    },
    {
     "file": "entries/0157.jsonl",
@@ -1786,8 +1786,8 @@
     "last_seq": 78500,
     "first_key": "σακκοπλόκος",
     "last_key": "σεμνολογικός",
-    "bytes": 597591,
-    "sha256": "985d5007eb54775e33d51136c31200a7b53a4fc88d5f5e93494e99254342ff20"
+    "bytes": 597809,
+    "sha256": "335f70f94bb1be8ce2f429491daf6201eaa7237db262f86d1e899740abd118b5"
    },
    {
     "file": "entries/0158.jsonl",
@@ -1796,8 +1796,8 @@
     "last_seq": 79000,
     "first_key": "σεμνολόγος",
     "last_key": "σισυρνοδύτης",
-    "bytes": 603483,
-    "sha256": "eb16712767ae02ee2e5a219f63f54e1e90ad564a856c74af1045b72a8db8b48c"
+    "bytes": 604131,
+    "sha256": "a62961bf53570e0019f2d915198005d90fd3a9fc63669ef9b101f899952b91fa"
    },
    {
     "file": "entries/0159.jsonl",
@@ -1806,8 +1806,8 @@
     "last_seq": 79500,
     "first_key": "σισυρνοφόρος",
     "last_key": "σκίνδαφος",
-    "bytes": 644273,
-    "sha256": "83a780e5715dc0c11aded080082e6a819b14115ae371ffc288b1c6b6dc225be5"
+    "bytes": 645593,
+    "sha256": "b2177f6da797f5401c670c33674a5e70b9f058da222bef5197ae9bc592875b4a"
    },
    {
     "file": "entries/0160.jsonl",
@@ -1816,8 +1816,8 @@
     "last_seq": 80000,
     "first_key": "σκινδαψός",
     "last_key": "σμαλερός",
-    "bytes": 568894,
-    "sha256": "16f467ef87cc2344ccb54ee210a7967c94ab6fd5e9a6a3577a909f5a2a8e651d"
+    "bytes": 569770,
+    "sha256": "b2a7872fbfc71ceb87ba2324e45742dfea3a130acf70491b1dc9c087f626e0be"
    },
    {
     "file": "entries/0161.jsonl",
@@ -1826,8 +1826,8 @@
     "last_seq": 80500,
     "first_key": "σμαράγδειος",
     "last_key": "σπογγοθήρας",
-    "bytes": 629906,
-    "sha256": "dbdc505ddb7fec1c73bc5bea2c3c0c40c5a38d2b67bfdc0d0da4313aa7d43975"
+    "bytes": 631222,
+    "sha256": "7dc76fc0737a048ee331db81dbf3b63fb49609ace48b2ab8340ca319d9ca28fb"
    },
    {
     "file": "entries/0162.jsonl",
@@ -1836,8 +1836,8 @@
     "last_seq": 81000,
     "first_key": "σπογγοκολυμβητής",
     "last_key": "στερεωτικός",
-    "bytes": 673221,
-    "sha256": "f2935fc126b89188b2beddfd03caa8a3d8e7bc36b7e0871de13063f3df6b5e36"
+    "bytes": 676715,
+    "sha256": "5605e8fe48b03b197f64e3e9abf64412d8705c0844081611ed95e08132ee7f0c"
    },
    {
     "file": "entries/0163.jsonl",
@@ -1846,8 +1846,8 @@
     "last_seq": 81500,
     "first_key": "στέρημα",
     "last_key": "στρεβλότης",
-    "bytes": 668066,
-    "sha256": "397d800b8f84ce4cd1f790f8f9f1f52096d620b34f208ebf5b28f41ec0d16650"
+    "bytes": 669154,
+    "sha256": "1ba64dee55ef95b50d5aaea2da866aa883f926aadf22663042ca29c311629bcd"
    },
    {
     "file": "entries/0164.jsonl",
@@ -1856,8 +1856,8 @@
     "last_seq": 82000,
     "first_key": "στρεβλόχειλος",
     "last_key": "συγκατασκηνόω",
-    "bytes": 603369,
-    "sha256": "cc44e597ee4dff1850155866251a0f95b79148e9dc12962aac7813bbac236ba7"
+    "bytes": 604905,
+    "sha256": "8eb04fdb2e61e795594da9ae741b290135bd8faa8df1de65dbd7058214c8392c"
    },
    {
     "file": "entries/0165.jsonl",
@@ -1866,8 +1866,8 @@
     "last_seq": 82500,
     "first_key": "συγκατασκήπτω",
     "last_key": "συλλοιδορέω",
-    "bytes": 608653,
-    "sha256": "739f09fd5ec6649ae8cde95ff83214344f3e7eea8445d38ba578f7ea116a6469"
+    "bytes": 611975,
+    "sha256": "7777ef20c0198f8e50786e702211150abddd2d21e43441f2d841cf58d6aa89a6"
    },
    {
     "file": "entries/0166.jsonl",
@@ -1876,8 +1876,8 @@
     "last_seq": 83000,
     "first_key": "συλλοξοβλεπτέω",
     "last_key": "συμπεριτυγχάνω",
-    "bytes": 560872,
-    "sha256": "c05fcd32338dc4df9e247ea4438ea6203b17307e70eea68913498096518177c4"
+    "bytes": 565268,
+    "sha256": "8f0e0ae264f1bfd371b641b6f2d8122642d8b7117410d3c14515a831ed12bf87"
    },
    {
     "file": "entries/0167.jsonl",
@@ -1886,8 +1886,8 @@
     "last_seq": 83500,
     "first_key": "συμπεριφαντάζομαι",
     "last_key": "συναλλαγματικός",
-    "bytes": 609894,
-    "sha256": "e94b40ba95334e824e8fe7cf71eb9212fbaf775bfd1f54cf5347ed4476839b1f"
+    "bytes": 613652,
+    "sha256": "7cf546e2668c52f56e8028d3afd797d93172af646a6cef9e984ee46d64a36b99"
    },
    {
     "file": "entries/0168.jsonl",
@@ -1896,8 +1896,8 @@
     "last_seq": 84000,
     "first_key": "συναλλαγμός",
     "last_key": "σύνδενδρος",
-    "bytes": 485618,
-    "sha256": "e4bfd5b955268d9bc0c8da1127105efd23b1637531df743da34c1b9c84e540ac"
+    "bytes": 487406,
+    "sha256": "85fe92accad745f03a0d69cb7f704290f1378f4f7c5ee93811c7ef9d038411b7"
    },
    {
     "file": "entries/0169.jsonl",
@@ -1906,8 +1906,8 @@
     "last_seq": 84500,
     "first_key": "συνδέομαι",
     "last_key": "συνεξακολουθέω",
-    "bytes": 483486,
-    "sha256": "e47db44443d8c7226d4d3d67a5cab0070fe8beaea8cd92d42894074080edb060"
+    "bytes": 485056,
+    "sha256": "4acedbb9fa20e43873e7c26f3a63567afea8601c34dc368ad8ee36134a4424fc"
    },
    {
     "file": "entries/0170.jsonl",
@@ -1916,8 +1916,8 @@
     "last_seq": 85000,
     "first_key": "συνεξακοντίζομαι",
     "last_key": "συνθετέον",
-    "bytes": 506078,
-    "sha256": "21ae2e44a0c1a82dd398985c0e7c60dc40787fc3c94bf2eb34c9dae14fb8cdc6"
+    "bytes": 508718,
+    "sha256": "e48c880d13f8cdc7f3729170129f480026e3510af27f3d1c6197b7a1174cd344"
    },
    {
     "file": "entries/0171.jsonl",
@@ -1926,8 +1926,8 @@
     "last_seq": 85500,
     "first_key": "συνθέτης",
     "last_key": "συνυποδείκνυμι",
-    "bytes": 634299,
-    "sha256": "e3bc003dad3ffe355357a4b7be975d269b1cc0e8a9594ce21d1b196cbabbe8c9"
+    "bytes": 636991,
+    "sha256": "722cbe7abc8bc83c67c16149bb70ad18470d4fcc25fe5338487fb4f6265258d9"
    },
    {
     "file": "entries/0172.jsonl",
@@ -1936,8 +1936,8 @@
     "last_seq": 86000,
     "first_key": "συνυποδύομαι",
     "last_key": "σφηνάριον",
-    "bytes": 602567,
-    "sha256": "4780aa785a7bfdc6449aee4c269e4a8762ce993184cd4e93a0dcd496ffaaa886"
+    "bytes": 604097,
+    "sha256": "38a6b16d0ea29835400d342ec28703570e5d6e0397c0c3812fdfb14cc0843e7f"
    },
    {
     "file": "entries/0173.jsonl",
@@ -1946,8 +1946,8 @@
     "last_seq": 86500,
     "first_key": "σφηνεύς",
     "last_key": "τάλας",
-    "bytes": 699515,
-    "sha256": "ff6253ad5a4829053578ee5d8aff580a1eaf422e4887416b5696c3335a72f5c9"
+    "bytes": 702551,
+    "sha256": "279bed349c65ef112768e683688405db959adcd66e1de4513d0af1d5cfd786b0"
    },
    {
     "file": "entries/0174.jsonl",
@@ -1956,8 +1956,8 @@
     "last_seq": 87000,
     "first_key": "ταλάσειος",
     "last_key": "τειχοδόμος",
-    "bytes": 700294,
-    "sha256": "c3c950433e2c1f1412e7242f97337792aa46f1dde97a7ae2ba067a1c54b447f7"
+    "bytes": 702466,
+    "sha256": "ea125a1979cf0e0217cd1e9e18094093ff962811e3b6bec3694a8b40eff23abb"
    },
    {
     "file": "entries/0175.jsonl",
@@ -1966,8 +1966,8 @@
     "last_seq": 87500,
     "first_key": "τειχοκαταλύτης",
     "last_key": "τετραπαλαιστιαῖος",
-    "bytes": 676344,
-    "sha256": "396dcbb75cf8d225b7411d7945169288c4cd83f773dbb9a8fb9024b7d5354f6a"
+    "bytes": 677222,
+    "sha256": "34fb27e0bb7912ecc4d9a092fe249c57c7049a0e8348d507d45bee70bbc2462d"
    },
    {
     "file": "entries/0176.jsonl",
@@ -1976,8 +1976,8 @@
     "last_seq": 88000,
     "first_key": "τετραπάλαστος",
     "last_key": "τιτῆνες",
-    "bytes": 805211,
-    "sha256": "0e81e6c578a06e6d1672962117c3a563098ae9d5fa785b1c8f61aa5bcc92e836"
+    "bytes": 807185,
+    "sha256": "09cd0edf18589234a02b7be476f196ed86ebf7488770a28c1b117ccebd5e402c"
    },
    {
     "file": "entries/0177.jsonl",
@@ -1986,8 +1986,8 @@
     "last_seq": 88500,
     "first_key": "τιτήνη",
     "last_key": "τραφερός",
-    "bytes": 661209,
-    "sha256": "76a32bd0998e77942d88067929f84a22d94ce2eba518ec1a246ab1ce5332c077"
+    "bytes": 661865,
+    "sha256": "40ed7674303b6ab6c3a3dc02540f5bc012853209499f7a459dfda1c4567788be"
    },
    {
     "file": "entries/0178.jsonl",
@@ -1996,8 +1996,8 @@
     "last_seq": 89000,
     "first_key": "τράφηξ",
     "last_key": "τρισαρειοπαγίτης",
-    "bytes": 624198,
-    "sha256": "18f88a361d3d30fd98dc4ecd667f9506a420ca77027633b9808e1510aeeb4364"
+    "bytes": 625072,
+    "sha256": "ac833b710a2fb4966f8ac462dd6e05c618840fb25f1821aa5ffcfdfda1e08809"
    },
    {
     "file": "entries/0179.jsonl",
@@ -2006,8 +2006,8 @@
     "last_seq": 89500,
     "first_key": "τρισάριθμος",
     "last_key": "τρυσσός",
-    "bytes": 581940,
-    "sha256": "8565c825d177347fff08298d325b26481bed67a04f060964997dd1f6edf5f6c1"
+    "bytes": 582154,
+    "sha256": "04a53f74ae4690d19bea95c03ed3b82c422ac12273ae844b42ecea83e9dec3eb"
    },
    {
     "file": "entries/0180.jsonl",
@@ -2016,8 +2016,8 @@
     "last_seq": 90000,
     "first_key": "τρυτάνη",
     "last_key": "ὑγροφυής",
-    "bytes": 707007,
-    "sha256": "c3211c400b409223263276579049399b36b1a3b4cc53f2febe9f3953298d6936"
+    "bytes": 707881,
+    "sha256": "c34f08422069c2aef3d8ac0598cf4101806787f894b21d3905575ec52c30ebc9"
    },
    {
     "file": "entries/0181.jsonl",
@@ -2036,8 +2036,8 @@
     "last_seq": 91000,
     "first_key": "ὑπαναλίσκω",
     "last_key": "ὑπερδεκαπλάσιος",
-    "bytes": 575752,
-    "sha256": "aadace632d61ff9f7fbfb29e05df247957140756d65c58d86ada7996a4a5ecb3"
+    "bytes": 577552,
+    "sha256": "8f53b00edda64185cbea553444886b370905a26cf5d854956e2cfff773a45b5e"
    },
    {
     "file": "entries/0183.jsonl",
@@ -2046,8 +2046,8 @@
     "last_seq": 91500,
     "first_key": "ὑπερδεκατάλαντος",
     "last_key": "ὑπερσυντελικός χρόνος",
-    "bytes": 492857,
-    "sha256": "7297e04b650eadb33b67a8beaf6628701b02146ed076f24a15bbd012196b413f"
+    "bytes": 493069,
+    "sha256": "fb8dfbddc897191dad73c0e3e01cd18d76c047bce37b591a061e064d63662d7f"
    },
    {
     "file": "entries/0184.jsonl",
@@ -2056,8 +2056,8 @@
     "last_seq": 92000,
     "first_key": "ὑπερσφριγάω",
     "last_key": "ὑποζυγόω",
-    "bytes": 607538,
-    "sha256": "f795b841f87fb19911d7518e134eaeedc43751561b2650d0a4bff44abc0218cf"
+    "bytes": 610588,
+    "sha256": "84febd9f4e1e660eaf896fb7e2f089bb8e6a04c9a17c0d0108735f424a50f7c4"
    },
    {
     "file": "entries/0185.jsonl",
@@ -2066,8 +2066,8 @@
     "last_seq": 92500,
     "first_key": "ὑποζυμόομαι",
     "last_key": "ὑπόπετρος",
-    "bytes": 516711,
-    "sha256": "4119716ac87c528f1e9312f392b110d12efc916559e91b0c15c5b110854d3296"
+    "bytes": 517369,
+    "sha256": "2cdcb09ad494f9297e60e98f1bfe97738c0f104d3aa00ac2a846b601a5ed2fc5"
    },
    {
     "file": "entries/0186.jsonl",
@@ -2076,8 +2076,8 @@
     "last_seq": 93000,
     "first_key": "ὑποπέττευμα",
     "last_key": "ὑποφέρω",
-    "bytes": 537310,
-    "sha256": "bc35a6f992257a8c137ff4749c4c4aaff5f8731f46e78e0f0b1a9bf7cd0b6558"
+    "bytes": 537752,
+    "sha256": "3433cb47f511b0b69db0b0dfdd86f9efa600ab2516ce67781b4b3870278eb601"
    },
    {
     "file": "entries/0187.jsonl",
@@ -2086,8 +2086,8 @@
     "last_seq": 93500,
     "first_key": "ὑποφεύγω",
     "last_key": "ὕψωσις",
-    "bytes": 607116,
-    "sha256": "64d6c48bc1a62ad6641b42e9ee57bf6e126b8c619691f1e727a3825b8e06985f"
+    "bytes": 607562,
+    "sha256": "954bcf7d310d7e63c71667a3aaed8721f9314d7a2047d6aa046b8b216c479ee8"
    },
    {
     "file": "entries/0188.jsonl",
@@ -2096,8 +2096,8 @@
     "last_seq": 94000,
     "first_key": "ὕω",
     "last_key": "φηγών",
-    "bytes": 753786,
-    "sha256": "45bcf550eea2c6f4563c4ba2525063d7be7c338845e1fb5230e65f34759195eb"
+    "bytes": 755542,
+    "sha256": "ae9c2800aed00f21700b4301dfe879ca52844a844cbce58413845228698cb7c7"
    },
    {
     "file": "entries/0189.jsonl",
@@ -2106,8 +2106,8 @@
     "last_seq": 94500,
     "first_key": "φήῃ",
     "last_key": "φιλοθεάμων",
-    "bytes": 679161,
-    "sha256": "9f8a4027f46a8de9744a5d785e663e34acd8006d59c3783b24e4a881d09de7d9"
+    "bytes": 681793,
+    "sha256": "d5db0db02a6a985bea11eec438dddb3c1cc4482ac373b08f9fe408c8887913d8"
    },
    {
     "file": "entries/0190.jsonl",
@@ -2116,8 +2116,8 @@
     "last_seq": 95000,
     "first_key": "φιλοθεέω",
     "last_key": "φιλύρα",
-    "bytes": 572308,
-    "sha256": "12a59b406bd00cb8c2f636ea046268269da7bdf4989f7380b1a69a2a932fb860"
+    "bytes": 577120,
+    "sha256": "e5a416e494399dc43ca5074a9aba36dec15031b12bb2c047772f8523a8a94d8f"
    },
    {
     "file": "entries/0191.jsonl",
@@ -2126,8 +2126,8 @@
     "last_seq": 95500,
     "first_key": "φιλυρέα",
     "last_key": "φράσδω",
-    "bytes": 625257,
-    "sha256": "b67ea4020c4805ea743bbf297696d39c5f78d37a38b1cad3ac0ef2ccef8dc26f"
+    "bytes": 627887,
+    "sha256": "bf39407704635c2bcc9135fcf55bc7c4528e95ed7eab396e9f0a89b0029a4be3"
    },
    {
     "file": "entries/0192.jsonl",
@@ -2136,8 +2136,8 @@
     "last_seq": 96000,
     "first_key": "φρασίν",
     "last_key": "φυτοτροφέομαι",
-    "bytes": 739029,
-    "sha256": "5ab1860928fda1c8a7a1f92f29dcaf5ecd68cc150b675582b1ac2aefbabc7f0d"
+    "bytes": 741653,
+    "sha256": "3f62d29326392bcb1410c8dca4f6aba76afe67342e09b7eec988fe8dba713662"
    },
    {
     "file": "entries/0193.jsonl",
@@ -2146,8 +2146,8 @@
     "last_seq": 96500,
     "first_key": "φυτοτροφία",
     "last_key": "χαμεύρετος",
-    "bytes": 658714,
-    "sha256": "00c97b20d2a3369319e8ed5bff622713167e6f91d315409d5c3420381b146aaa"
+    "bytes": 661116,
+    "sha256": "a6b7f0f51d52939b57b14ab8198ae1681da1328830b91e214a6e3d8717fab0e1"
    },
    {
     "file": "entries/0194.jsonl",
@@ -2156,8 +2156,8 @@
     "last_seq": 97000,
     "first_key": "χαμηλός",
     "last_key": "χέρσος",
-    "bytes": 690025,
-    "sha256": "4239070a9270692eb36c3c8aded27ff7a6c442afc6bc1a6120248da9181b5354"
+    "bytes": 691339,
+    "sha256": "f56026a6458689109e877f6cd93361dc86743566dadfc7f1ba0ff883735086ff"
    },
    {
     "file": "entries/0195.jsonl",
@@ -2176,8 +2176,8 @@
     "last_seq": 98000,
     "first_key": "χόρδευμα",
     "last_key": "χρυσοκόσμητος",
-    "bytes": 748759,
-    "sha256": "3b8347a2cd50fa0dccc841524bb3aa0aef9574036121f9ffbdca9bc27e1b93a9"
+    "bytes": 750937,
+    "sha256": "d38b9d988a6d725e68163aa394b8aae5d378f8d9f233922864a81f9893058d72"
    },
    {
     "file": "entries/0197.jsonl",
@@ -2186,8 +2186,8 @@
     "last_seq": 98500,
     "first_key": "χρυσοκρόταλος",
     "last_key": "ψευδαρέσκεια",
-    "bytes": 608378,
-    "sha256": "0992488678324499909d5a0d055c3903df537ed73613287cebae0cab4afd23dd"
+    "bytes": 608808,
+    "sha256": "f8372ba1b7446175d25173ad485a4ae79574af6c30fd58342c203b91f8f117a3"
    },
    {
     "file": "entries/0198.jsonl",
@@ -2196,8 +2196,8 @@
     "last_seq": 99000,
     "first_key": "ψευδάριθμος",
     "last_key": "ψυχρία",
-    "bytes": 556401,
-    "sha256": "597b9bec9929f222e200bc37251e282e3ecc95b72226bd15ccf98dbe320464a2"
+    "bytes": 557511,
+    "sha256": "03fc2b740a5b00249eb3393fd54a6419ecb548bcb8290048a7852a545e19e2c0"
    },
    {
     "file": "entries/0199.jsonl",
@@ -2206,8 +2206,8 @@
     "last_seq": 99500,
     "first_key": "ψυχρίζω",
     "last_key": "ὠτοθλαδίας",
-    "bytes": 898819,
-    "sha256": "1ff6e5b8c5031d68c7cbc9cd23a42fb7ce4ba8134913ad4e424ba4a2bd9867de"
+    "bytes": 899039,
+    "sha256": "7ff2116a33de86bb3a30c8dfe5bb8ae173c38cf5470d7d8dda0ef13d22cdcdc7"
    },
    {
     "file": "entries/0200.jsonl",
@@ -2216,8 +2216,8 @@
     "last_seq": 99844,
     "first_key": "ὠτοκάταξις",
     "last_key": "ὠιδεῖον",
-    "bytes": 296154,
-    "sha256": "5c44e0fb8bd5527a5ad975307109bf2e42bc1c4ffc1142fecc84614cf208840b"
+    "bytes": 297250,
+    "sha256": "e4fc850cfaff313c3002142e177948dd15fdec38f87a8bb5af8e3c86cbd656e0"
    }
   ],
   "keys": {
@@ -2227,8 +2227,8 @@
   },
   "readme": {
    "file": "README.md",
-   "bytes": 44601,
-   "sha256": "8f0bfda9908b0346502a42c333be6e2c4c70555ec2c88a24296d8f700f2c8bb9"
+   "bytes": 48317,
+   "sha256": "87a9b1ee602997604fce6cb974737e3229ca0af71db78a47ffeb936e908ba77f"
   },
   "corrections": {
    "file": "corrections.json",
@@ -2255,19 +2255,19 @@
    },
    {
     "file": "corrections-3.json",
-    "bytes": 23732540,
-    "sha256": "d707f5f4b6ae06d5b4ac1ca9c68ed8e4d3eb64a67961cd9deee9d1235d18a69b"
+    "bytes": 24762912,
+    "sha256": "9c6eddc1837b4e856e5912c55be440f59a1b176e799109619aa98279d9598f5c"
    }
   ]
  },
  "publication": {
   "repository": "https://github.com/open-greek/lexicon-lsj8",
-  "release": "lsj8-2026-12-13.1",
+  "release": "lsj8-2026-12-13.2",
   "date": "2026-12-13",
   "license_text": "LICENSE",
-  "build_manifest_sha256": "31304d074bbae0e08595e2b337d15620a8cc648b448f37e874f9fe4b8d7ce1f6",
+  "build_manifest_sha256": "123b5d7238a6de587900c561f2cdba1b2ef036763ba2adfa59c48abf1445dc9e",
   "corrections": {
-   "build_sha256": "046aa4af83bd3c2dc1bf279ebb833601e1455aaeae415c785bf46213f6354642",
+   "build_sha256": "01514c7413289fa1b9c3575365f66e5b0038d589fca71bf59ee1f0153e70047b",
    "withheld_fields": [
     "evidence"
    ]

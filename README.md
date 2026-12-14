@@ -11,7 +11,7 @@ edition, revised throughout (Oxford: Clarendon Press, 1897), in the
 printing of 1901: the lexicon, pages 1 to 1774, and the Addenda, pages
 1774 to 1776, as structured data. Every entry is a JSON object with its
 text, its sense labels, its cross-references and the page, column and line
-where it is printed. This is release `lsj8-2026-12-13.1`, with 99,844
+where it is printed. This is release `lsj8-2026-12-13.2`, with 99,844
 entries: 99,552 from the lexicon and 292
 from the Addenda.
 
@@ -380,14 +380,14 @@ serves them).
      The other places questioned, and the other places of the first
      kind, stay as the text has them: some are closed at its form, and
      the others wait for a reading, a further editorial decision or a
-     source that decides them. The rule for each of the other three
-     kinds failed in a check of a sample, so the rule of none of them
-     set a place, and their places were left as the text has them too,
-     but for 5 accent places that were also among the places questioned
-     and are set above (`ὤν` at 4 places and `ἀνορθοῦσθαι` for
-     `ἄνρθοῦσθαι` at 134-b-93), until narrower rules for the same kinds
-     were checked (below). None of the 19 places held (Known problems)
-     ends.
+     source that decides them (3 of them have since been set: below).
+     The rule for each of the other three kinds failed in a check of a
+     sample, so the rule of none of them set a place, and their places
+     were left as the text has them too, but for 5 accent places that
+     were also among the places questioned and are set above (`ὤν` at 4
+     places and `ἀνορθοῦσθαι` for `ἄνρθοῦσθαι` at 134-b-93), until
+     narrower rules for the same kinds were checked (below). None of the
+     19 places held (Known problems) ends.
    - **Set by editorial decision on narrower rules** (`c145897` to
      `c146110`). An AI model then split each of those three kinds into
      narrow rules, 28 in all, each written before the text was swept for
@@ -398,13 +398,14 @@ serves them).
      one on the files and the text, and one on the criteria, each over
      all the records the rule proposed, or 100 of them where it proposed
      more. A rule passed only where at least two of the three found it
-     sound and none found a failure of any kind, in a record or in its
-     evidence. 10 passed at first, and 4 more, whose checks had found
-     faults in the evidence their records give, not in the changes,
-     passed when the evidence was corrected and checked again. By
-     editorial decision, 214 records set all the places of 13 of these
-     rules, under the rule above; for each of the 13, all three reviews
-     found it sound. No scan was read for this. They set:
+     sound and none found a failure of any kind in the records of its
+     sample, their evidence included. 10 passed at first, and 4 more,
+     whose checks had found faults in the evidence their records give,
+     not in the changes, passed when the evidence was corrected and
+     checked again. By editorial decision, 214 records set all the
+     places of 13 of these rules, under the rule above; for each of the
+     13, all three reviews found it sound. No scan was read for this.
+     They set:
      - 171 stray quotation marks, deleted: 168 before a capital that has
        its own breathing, a word or abbreviation the lexicon prints
        elsewhere without the mark (`"Ἕκτωρ` for `Ἕκτωρ`, 4-b-83), and 3
@@ -432,13 +433,13 @@ serves them).
        (`ἐὐσσελμος` for `ἐΰσσελμος`, 1380-b-78).
 
      Of the other 15 rules, 11 failed their checks and 3 found no place,
-     and they set nothing. The fifteenth passed but is not set: a grave
-     on a preposition before an unaccented indefinite (`πρὸς τι` for
-     `πρός τι`), at 1,428 places, may be the 1901 print's own
-     convention, and it waits for a reading of the print at a sample of
-     those places. Their places, and the other places of the three
-     kinds, stay as the text has them. None of the 19 places held
-     (Known problems) ends.
+     and they set nothing; their places, and the other places of the
+     three kinds, stay as the text has them. The fifteenth passed but
+     was not set then: a grave on a preposition before an unaccented
+     indefinite (`πρὸς τι` for `πρός τι`), at 1,428 places, might be the
+     1901 print's own convention, so it waited for a reading of the
+     print at a sample of those places, which showed the acute (below).
+     None of the 19 places held (Known problems) ends.
    - **Set by editorial decision on two more kinds** (`c146111` to
      `c146422`). Two more kinds of fault were then sought over the whole
      text in the same way: the form of sigma (σ at the end of a word, ς
@@ -462,10 +463,13 @@ serves them).
      each time by three further reviews, which found no failure in these
      records; that of the fourth, 10 abbreviations, was made again after
      the decision, to list every form of their letters. The other 21
-     failed and 4 found no place; they set nothing, and their places
-     stay as the text has them. By editorial decision, 312 records set
-     all the places of the 4 rules and 3 of the single places, under the
-     rule above. No scan was read for this. They set:
+     failed and 4 found no place; they set nothing, and their places,
+     and the other places of the two kinds, stay as the text has them
+     (about half of the spacing breathings before a capital, and most σ
+     at the end of a word before a comma, a closing bracket or a
+     semicolon). By editorial decision, 312 records set all the places
+     of the 4 rules and 3 of the single places, under the rule above. No
+     scan was read for this. They set:
      - 278 marks before a capital, taken onto the capital as its
        breathing: 267 spacing smooth breathings before a bare capital
        (`᾿Ακαδημείας` for `Ἀκαδημείας`, 13-b-50), 256 of them before Α,
@@ -488,8 +492,58 @@ serves them).
 
      Of the other 5 single places, 4 stay as the text has them, and one
      is no error. None of the 19 places held (Known problems) ends.
+   - **Set by editorial decision after a reading of the print**
+     (`c146423` to `c147853`). The rule held above, a grave on a
+     preposition before an unaccented indefinite, was then put to the
+     print. Under a rule posted before any reading, 40 of its places
+     were read blind on both copies, with only the word visible, in two
+     passes, one by each of the two models, with places of known accent
+     among them to test each pass: 10 with the grave (before an
+     article), 10 with the acute (before a comma or a stop) and 4 where
+     an earlier record had set the acute over the OCR's grave. Each pass
+     read every one of these with its accent, all sure, and both read
+     the acute at all 40 places, all sure, and the grave at none. By
+     editorial decision, 1,428 records set all the places of the rule,
+     under the rule of the criteria above, each giving the preposition
+     its acute before the enclitic (`πρὸς τι` for `πρός τι`, 2-b-6):
+     πρός at 774 places, περί at 439, ἐπί at 68, ὑπό at 52, παρά at 34,
+     ἀπό at 31, ὑπέρ at 17, μετά at 11 and ἀντί at 2. With no grave
+     among the 40, the share of the places printed with the grave is
+     under about 7.9% (about 113 places; a one-sided 95% bound, a little
+     above the 7.2% a simple random sample of 40 would give, since the
+     sample took more of the seven small prepositions than their share
+     of the class), if the places dropped from the sample, where the box
+     around the word failed its checks or could not be placed (24 of the
+     64 places tried, among them 15 of the 26 of περί), were dropped
+     without regard to the accent; where the print has the grave, the
+     text corrects a misprint there.
 
-   There are 146,422 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
+     Of the places above that waited for a reading, 14 (11 of the places
+     questioned and 3 of the first kind) were also read blind under a
+     rule posted before the readings, in passes of their own by the two
+     models, in the same configurations as above, on both copies where
+     both have the line (one of them on one copy only, since its box on
+     the other was not confirmed). One is set by a record on the
+     readings, where both passes are sure of the same form on both
+     copies, a further blind reading upholds it, two reviewers (AI
+     models) find it possible and the text's form impossible, and the
+     language excludes the text's form, although the tests had not
+     measured such a question: `ἁδῆω` for `ᾰῐδεω` (21-a-54), whose
+     summary says "read on the scans". Two more were set by editorial
+     decision, on readings that the rule allowed only to report: `ῥχος`
+     for `ῠχος` (380-b-61), the genitive ending of `διῶρυξ`, which both
+     passes read, sure, on the only copy that has the line, where the
+     language excludes the text's form; and `Pind. P. O. 13. 123` for
+     `Pind. O. 13. 123` (1109-a-23), an evident misprint, since the
+     lexicon cites the passage as `Pind. O. 13. 123` at 484-a-74; both
+     passes read `P. O.`, sure, on both copies. The text already had the
+     printed form there, so it is one record, with `error_in` `print`
+     and the printed form as `print_reading`, and its summary says
+     "Evident misprint of the print, corrected". The other 11 stay as
+     the text has them. None of the 19 places held (Known problems)
+     ends.
+
+   There are 147,853 corrections, all in `corrections.json`, `corrections-2.json` and `corrections-3.json`.
    Each one that changes an entry's text or references is marked at that place in the entry, with the reading before it and the reason. The 23 that change no entry's text (23 entry starts set or removed: c16833-c16843, c17547-c17552, c18442-c18443, c20253-c20254, c87681, c87686) have no mark.
 4. Each entry of the lexicon is matched to its entry in the Perseus
    encoding of LSJ9 where one can be found in the same alphabetical place
@@ -631,7 +685,7 @@ of this repository.
 Cite the release you used, by its tag:
 
 > Henry George Liddell and Robert Scott, A Greek-English Lexicon, 8th
-> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-13.1`
+> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-13.2`
 > (2026-12-13), https://github.com/open-greek/lexicon-lsj8.
 
 `CITATION.cff` has the same in machine-readable form. Cite an entry by its

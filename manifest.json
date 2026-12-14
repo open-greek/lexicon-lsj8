@@ -2227,8 +2227,8 @@
   },
   "readme": {
    "file": "README.md",
-   "bytes": 48317,
-   "sha256": "87a9b1ee602997604fce6cb974737e3229ca0af71db78a47ffeb936e908ba77f"
+   "bytes": 48367,
+   "sha256": "b03cce8b77c595cdfb4e8295fc213b2af9fcee7007fd145725596785686dddb6"
   },
   "corrections": {
    "file": "corrections.json",
@@ -2262,10 +2262,10 @@
  },
  "publication": {
   "repository": "https://github.com/open-greek/lexicon-lsj8",
-  "release": "lsj8-2026-12-13.2",
-  "date": "2026-12-13",
+  "release": "lsj8-2026-12-14",
+  "date": "2026-12-14",
   "license_text": "LICENSE",
-  "build_manifest_sha256": "123b5d7238a6de587900c561f2cdba1b2ef036763ba2adfa59c48abf1445dc9e",
+  "build_manifest_sha256": "9da0c2bfb5c9db6e39e3671b6e59d2c82f5f6bb8169770ff334be1685d501654",
   "corrections": {
    "build_sha256": "01514c7413289fa1b9c3575365f66e5b0038d589fca71bf59ee1f0153e70047b",
    "withheld_fields": [

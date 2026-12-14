@@ -11,7 +11,7 @@ edition, revised throughout (Oxford: Clarendon Press, 1897), in the
 printing of 1901: the lexicon, pages 1 to 1774, and the Addenda, pages
 1774 to 1776, as structured data. Every entry is a JSON object with its
 text, its sense labels, its cross-references and the page, column and line
-where it is printed. This is release `lsj8-2026-12-13.2`, with 99,844
+where it is printed. This is release `lsj8-2026-12-14`, with 99,844
 entries: 99,552 from the lexicon and 292
 from the Addenda.
 
@@ -509,10 +509,11 @@ serves them).
      πρός at 774 places, περί at 439, ἐπί at 68, ὑπό at 52, παρά at 34,
      ἀπό at 31, ὑπέρ at 17, μετά at 11 and ἀντί at 2. With no grave
      among the 40, the share of the places printed with the grave is
-     under about 7.9% (about 113 places; a one-sided 95% bound, a little
-     above the 7.2% a simple random sample of 40 would give, since the
-     sample took more of the seven small prepositions than their share
-     of the class), if the places dropped from the sample, where the box
+     under about 8.3% (about 119 places; a one-sided 95% bound that
+     holds however the graves fall among the prepositions, above the
+     7.2% a simple random sample of 40 would give, since the sample took
+     more of the seven small prepositions than their share of the
+     class), if the places dropped from the sample, where the box
      around the word failed its checks or could not be placed (24 of the
      64 places tried, among them 15 of the 26 of περί), were dropped
      without regard to the accent; where the print has the grave, the
@@ -685,8 +686,8 @@ of this repository.
 Cite the release you used, by its tag:
 
 > Henry George Liddell and Robert Scott, A Greek-English Lexicon, 8th
-> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-13.2`
-> (2026-12-13), https://github.com/open-greek/lexicon-lsj8.
+> edition (1901 printing), Open Greek OCR edition, release `lsj8-2026-12-14`
+> (2026-12-14), https://github.com/open-greek/lexicon-lsj8.
 
 `CITATION.cff` has the same in machine-readable form. Cite an entry by its
 id and the release.
